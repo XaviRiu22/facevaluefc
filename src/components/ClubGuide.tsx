@@ -11,8 +11,18 @@ import {
   p1TravelUrl,
   stadiumTourUrl,
 } from "@/config/affiliates";
-import { clubs, countryLabel, formatCapacity, formatVerifiedDate, typicalOdds } from "@/lib/clubs";
-import { idLabel, oddsLabel, tierLabel } from "@/lib/i18n";
+import {
+  clubs,
+  countryLabel,
+  formatCapacity,
+  formatEurRange,
+  formatVerifiedDate,
+  membershipChip,
+  membershipCost,
+  saleDropSummary,
+  typicalOdds,
+} from "@/lib/clubs";
+import { idLabel, membershipChipLabel, oddsLabel, saleOddsLabel, tierLabel } from "@/lib/i18n";
 import { getClubMedia } from "@/lib/media";
 import type { Club, MatchTier } from "@/lib/types";
 
@@ -25,6 +35,10 @@ export function ClubGuide({ club }: { club: Club }) {
   const tour = stadiumTourUrl(club, locale);
   const hotels = hotelsNearStadiumUrl(club, locale);
   const related = clubs.filter((item) => item.league === club.league && item.id !== club.id).slice(0, 4);
+  const chip = membershipChip(club);
+  const cost = membershipCost(club, locale);
+  const normalPrice = formatEurRange(club.face_value_range_eur.normal_match, locale);
+  const bigPrice = formatEurRange(club.face_value_range_eur.big_match, locale);
 
   return (
     <article className="club-guide">
@@ -53,11 +67,62 @@ export function ClubGuide({ club }: { club: Club }) {
 
         <section className="quick-answer">
           <h2>{copy.quickAnswer}</h2>
-          <p>
-            {locale === "es"
-              ? `${club.name} vende entradas solo en el portal oficial ${club.official_ticket_url}. La venta general: ${club.general_sale_window.es} Membresía: ${club.membership_required.required ? "obligatoria" : "no obligatoria"}${club.membership_required.annual_cost_approx ? `; ${club.membership_required.annual_cost_approx}` : ""}. El rango a precio oficial es ${club.face_value_range_eur.normal_match} en partidos normales y ${club.face_value_range_eur.big_match} en partidos grandes.`
-              : `${club.name} tickets are sold only through the official portal at ${club.official_ticket_url}. General sale: ${club.general_sale_window.en} Membership: ${club.membership_required.required ? "required" : "not mandatory"}${club.membership_required.annual_cost_approx ? `; ${club.membership_required.annual_cost_approx}` : ""}. Face-value prices typically run ${club.face_value_range_eur.normal_match} for normal matches and ${club.face_value_range_eur.big_match} for big matches.`}
-          </p>
+          <div className="kpi-grid club-kpi-grid">
+            <div className="kpi-tile kpi-hero">
+              <p className="kpi-label">{copy.officialPrice}</p>
+              <p className="kpi-price">{normalPrice}</p>
+            </div>
+            <div className="kpi-tile">
+              <p className="kpi-label">{copy.saleOdds}</p>
+              <span className={`odds-pill odds-${typicalOdds(club)}`}>{saleOddsLabel(locale, typicalOdds(club))}</span>
+            </div>
+            <div className="kpi-tile">
+              <p className="kpi-label">{copy.ticketsDrop}</p>
+              <p className="kpi-value">{saleDropSummary(club, locale)}</p>
+            </div>
+            <div className="kpi-tile">
+              <p className="kpi-label">{copy.membershipAsk}</p>
+              <span className={`member-chip member-${chip}`}>{membershipChipLabel(locale, chip)}</span>
+            </div>
+          </div>
+          <div className="buy-block">
+            <a className="lime-btn buy-primary" href={officialTicketUrl(club)} target="_blank" rel="noopener noreferrer">
+              {copy.officialPortal}
+            </a>
+            <div className="matchday-options">
+              {p1 ? (
+                <a className="matchday-option" href={p1} target="_blank" rel="noopener noreferrer sponsored">
+                  <strong>{copy.p1Travel}</strong>
+                  <span>{copy.p1TravelHint}</span>
+                </a>
+              ) : null}
+              {tour ? (
+                <a className="matchday-option" href={tour} target="_blank" rel="noopener noreferrer sponsored">
+                  <strong>{copy.stadiumTour}</strong>
+                  <span>{copy.stadiumTourHint}</span>
+                </a>
+              ) : null}
+              <a className="matchday-option" href={hotels} target="_blank" rel="noopener noreferrer sponsored">
+                <strong>{copy.hotels}</strong>
+                <span>{copy.hotelsHint}</span>
+              </a>
+            </div>
+            <p className="fine-print affiliate-line">{copy.affiliateNote}</p>
+          </div>
+          <details className="stadium-tips">
+            <summary>{copy.matchdayTips}</summary>
+            <div className="stadium-tips-body">
+              <p>
+                {locale === "es"
+                  ? `${club.name} vende entradas solo en el portal oficial. La venta general: ${club.general_sale_window.es} Membresía: ${club.membership_required.required ? "obligatoria" : "no obligatoria"}${cost ? `; ${cost}` : ""}. ${club.membership_required.note.es}`
+                  : `${club.name} tickets are sold only through the official portal. General sale: ${club.general_sale_window.en} Membership: ${club.membership_required.required ? "required" : "not mandatory"}${cost ? `; ${cost}` : ""}. ${club.membership_required.note.en}`}
+              </p>
+              <p>
+                {idLabel(locale, club.id_check_strictness.level)} — {club.id_check_strictness.note[locale]}
+              </p>
+              <p>{club.best_neutral_sections[locale]}</p>
+            </div>
+          </details>
         </section>
 
         <FixtureExplorer clubId={club.id} showStrip />
@@ -83,7 +148,7 @@ export function ClubGuide({ club }: { club: Club }) {
                 <td>
                   {club.membership_required.required ? copy.membershipRequired : copy.membershipOptional}
                   {" · "}
-                  {club.membership_required.annual_cost_approx ?? copy.membershipNone}
+                  {cost ?? copy.membershipNone}
                   <br />
                   {club.membership_required.note[locale]}
                 </td>
@@ -97,7 +162,7 @@ export function ClubGuide({ club }: { club: Club }) {
               <tr>
                 <th>{copy.priceRange}</th>
                 <td>
-                  {club.face_value_range_eur.normal_match} / {club.face_value_range_eur.big_match}
+                  {normalPrice} / {bigPrice}
                 </td>
               </tr>
               <tr>

@@ -21,7 +21,7 @@ export type Club = {
   official_ticket_url: string;
   membership_required: {
     required: boolean;
-    annual_cost_approx: string | null;
+    annual_cost_approx: Localized | null;
     note: Localized;
   };
   general_sale_window: Localized;

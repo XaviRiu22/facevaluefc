@@ -39,15 +39,23 @@ export const copy = {
     memberWindow: "Member Window",
     hospitalityOnly: "Hospitality Only",
     oddsEasy: "Easy",
+    oddsHigh: "High",
     oddsModerate: "Moderate",
     oddsHard: "Hard",
     oddsVeryHard: "Very Hard",
     faceValueOdds: "Face-value odds",
+    saleOdds: "General-sale odds",
     saleWindow: "Release window",
+    ticketsDrop: "When tickets drop",
     membership: "Membership",
     membershipRequired: "Required",
     membershipOptional: "Not mandatory",
     membershipNone: "No paid membership listed",
+    membershipAsk: "Membership required?",
+    membershipChipNo: "No",
+    membershipChipOptional: "Optional",
+    membershipChipYes: "Yes (Ballot)",
+    officialPrice: "Official price",
     idCheck: "ID / passport check",
     idStandard: "Standard",
     idModerate: "Moderate",
@@ -55,12 +63,18 @@ export const copy = {
     priceRange: "Face-value range",
     sittingTogether: "Sitting together & neutral sections",
     warnings: "Card, ID, and scam warnings",
-    officialPortal: "Official Club Ticket Portal",
-    p1Travel: "Authorized Package via P1 Travel",
-    stadiumTour: "Official Stadium Tour (GetYourGuide)",
+    matchdayTips: "Stadium tips, ID check & seating",
+    whereToBuy: "Where to buy",
+    matchdayOptions: "Matchday options",
+    officialPortal: "Buy on Official Club Portal",
+    p1Travel: "Official Hospitality (P1 Travel)",
+    p1TravelHint: "Guaranteed seats",
+    stadiumTour: "Stadium Tour (GetYourGuide)",
+    stadiumTourHint: "Museum & pitch",
     hotels: "Hotels near Stadium (Booking.com)",
+    hotelsHint: "Matchday stays",
     affiliateNote: "Partner links may earn FaceValueFC a commission. They never replace the official club portal.",
-    viewGuide: "Club guide",
+    viewGuide: "Full club guide",
     directoryTitle: "Clubs & stadiums",
     directoryLead: "Real stadium photos, crests, and tourist ticket difficulty for all 25 clubs.",
     searchClubs: "Search clubs",
@@ -175,15 +189,23 @@ export const copy = {
     memberWindow: "Ventana de socio",
     hospitalityOnly: "Solo hospitality",
     oddsEasy: "Fácil",
+    oddsHigh: "Alta",
     oddsModerate: "Moderada",
     oddsHard: "Difícil",
     oddsVeryHard: "Muy difícil",
     faceValueOdds: "Opciones a precio oficial",
+    saleOdds: "Opciones venta general",
     saleWindow: "Plazo de venta",
+    ticketsDrop: "Cuándo salen",
     membership: "Membresía",
     membershipRequired: "Obligatoria",
     membershipOptional: "No obligatoria",
     membershipNone: "Sin membresía de pago indicada",
+    membershipAsk: "¿Membresía obligatoria?",
+    membershipChipNo: "No obligatoria",
+    membershipChipOptional: "Opcional",
+    membershipChipYes: "Sí",
+    officialPrice: "Precio oficial",
     idCheck: "Control de DNI / pasaporte",
     idStandard: "Estándar",
     idModerate: "Moderado",
@@ -191,12 +213,18 @@ export const copy = {
     priceRange: "Rango a precio oficial",
     sittingTogether: "Sentarse juntos y zonas neutrales",
     warnings: "Avisos de tarjeta, DNI y estafas",
-    officialPortal: "Portal oficial de entradas del club",
-    p1Travel: "Paquete autorizado vía P1 Travel",
-    stadiumTour: "Tour oficial del estadio (GetYourGuide)",
+    matchdayTips: "Ver consejos de estadio, DNI y gradas",
+    whereToBuy: "Dónde comprar",
+    matchdayOptions: "Opciones del día de partido",
+    officialPortal: "Comprar en taquilla oficial",
+    p1Travel: "Hospitality oficial (P1 Travel)",
+    p1TravelHint: "Asientos garantizados",
+    stadiumTour: "Tour del estadio (GetYourGuide)",
+    stadiumTourHint: "Tour y museo",
     hotels: "Hoteles cerca del estadio (Booking.com)",
+    hotelsHint: "Cerca del estadio",
     affiliateNote: "Los enlaces de partners pueden generar comisión para FaceValueFC. Nunca sustituyen el portal oficial del club.",
-    viewGuide: "Guía del club",
+    viewGuide: "Guía completa",
     directoryTitle: "Clubes y estadios",
     directoryLead: "Fotos reales de estadios, escudos y dificultad para turistas en los 25 clubes.",
     searchClubs: "Buscar clubes",
@@ -288,6 +316,21 @@ export function oddsLabel(locale: Locale, level: OddsLevel): string {
   if (level === "moderate") return c.oddsModerate;
   if (level === "hard") return c.oddsHard;
   return c.oddsVeryHard;
+}
+
+export function saleOddsLabel(locale: Locale, level: OddsLevel): string {
+  const c = copy[locale];
+  if (level === "easy") return c.oddsHigh;
+  if (level === "moderate") return c.oddsModerate;
+  if (level === "hard") return c.oddsHard;
+  return c.oddsVeryHard;
+}
+
+export function membershipChipLabel(locale: Locale, chip: "no" | "optional" | "yes_ballot"): string {
+  const c = copy[locale];
+  if (chip === "yes_ballot") return c.membershipChipYes;
+  if (chip === "optional") return c.membershipChipOptional;
+  return c.membershipChipNo;
 }
 
 export function idLabel(locale: Locale, level: IdCheckLevel): string {

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
-import { clubs, formatCapacity, leagues, oddsRank, typicalOdds } from "@/lib/clubs";
+import { clubs, formatCapacity, formatEurRange, leagues, oddsRank, typicalOdds } from "@/lib/clubs";
 import { idLabel, oddsLabel } from "@/lib/i18n";
 import { getClubMedia } from "@/lib/media";
 import type { Club, IdCheckLevel, OddsLevel } from "@/lib/types";
@@ -142,7 +142,7 @@ export function ClubDirectory({ showTable = true, initialQuery = "" }: { showTab
                   </td>
                   <td>{idLabel(locale, club.id_check_strictness.level)}</td>
                   <td>{club.membership_required.required ? copy.membershipRequired : copy.membershipOptional}</td>
-                  <td>{club.face_value_range_eur.normal_match}</td>
+                  <td>{formatEurRange(club.face_value_range_eur.normal_match, locale)}</td>
                 </tr>
               );
             })}

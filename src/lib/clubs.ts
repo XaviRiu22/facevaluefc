@@ -28,6 +28,59 @@ export function priceForTier(club: Club, tier: MatchTier): string {
     : club.face_value_range_eur.big_match;
 }
 
+export function formatEurRange(range: string, locale: Locale): string {
+  if (locale !== "es") return range;
+  return range
+    .replace(/€\s?(\d+(?:[.,]\d+)?)\s*[–-]\s*€\s?(\d+(?:[.,]\d+)?)/g, "$1 € – $2 €")
+    .replace(/€\s?(\d+(?:[.,]\d+)?)/g, "$1 €");
+}
+
+export function membershipCost(club: Club, locale: Locale): string | null {
+  const cost = club.membership_required.annual_cost_approx;
+  if (!cost) return null;
+  return cost[locale];
+}
+
+export type MembershipChip = "no" | "optional" | "yes_ballot";
+
+export function membershipChip(club: Club): MembershipChip {
+  if (club.membership_required.required) return "yes_ballot";
+  if (club.membership_required.annual_cost_approx) return "optional";
+  return "no";
+}
+
+const saleDropShort: Record<string, { en: string; es: string }> = {
+  "real-madrid": { en: "3–5 days before", es: "3–5 días antes" },
+  "fc-barcelona": { en: "1–2 weeks before", es: "1–2 sem. antes" },
+  "atletico-madrid": { en: "3–6 weeks ahead", es: "3–6 sem. antes" },
+  "sevilla-fc": { en: "2–4 weeks before", es: "2–4 sem. antes" },
+  "real-betis": { en: "1–3 weeks before", es: "1–3 sem. antes" },
+  "athletic-club": { en: "1–2 weeks before", es: "1–2 sem. antes" },
+  "valencia-cf": { en: "2–4 weeks before", es: "2–4 sem. antes" },
+  "real-sociedad": { en: "2–3 weeks before", es: "2–3 sem. antes" },
+  arsenal: { en: "Member ballot ~6 wks", es: "Sorteo socios ~6 sem." },
+  liverpool: { en: "Member ballots only", es: "Solo sorteos de socios" },
+  "manchester-city": { en: "July member sale", es: "Venta socios en julio" },
+  "manchester-united": { en: "2–4 weeks, members", es: "2–4 sem., socios" },
+  chelsea: { en: "4–6 weeks, members", es: "4–6 sem., socios" },
+  "tottenham-hotspur": { en: "6–8 weeks, members", es: "6–8 sem., socios" },
+  "newcastle-united": { en: "Member ballot 4–5 wks", es: "Sorteo socios 4–5 sem." },
+  "aston-villa": { en: "4–5 weeks, members", es: "4–5 sem., socios" },
+  "ac-milan": { en: "2–4 weeks before", es: "2–4 sem. antes" },
+  "inter-milan": { en: "2–4 weeks before", es: "2–4 sem. antes" },
+  juventus: { en: "2–4 weeks before", es: "2–4 sem. antes" },
+  "as-roma": { en: "3–6 weeks before", es: "3–6 sem. antes" },
+  napoli: { en: "7–14 days before", es: "7–14 días antes" },
+  "bayern-munich": { en: "Ballot months ahead", es: "Sorteo meses antes" },
+  "borussia-dortmund": { en: "4–5 weeks, members", es: "4–5 sem., socios" },
+  psg: { en: "3–6 weeks ahead", es: "3–6 sem. antes" },
+  ajax: { en: "Summer & winter waves", es: "Oleadas verano/invierno" },
+};
+
+export function saleDropSummary(club: Club, locale: Locale): string {
+  return saleDropShort[club.id]?.[locale] ?? club.general_sale_window[locale];
+}
+
 export function searchClubs(query: string): Club[] {
   const q = query.trim().toLowerCase();
   if (!q) return clubs;

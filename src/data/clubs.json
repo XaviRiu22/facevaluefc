@@ -15,7 +15,10 @@
       "official_ticket_url": "https://www.realmadrid.com/en-US/tickets",
       "membership_required": {
         "required": false,
-        "annual_cost_approx": "€35/year (Madridista Premium, optional for earlier access)",
+        "annual_cost_approx": {
+          "en": "€35/year (Madridista Premium, optional for earlier access)",
+          "es": "35 €/año (Madridista Premium, opcional para acceso anticipado)"
+        },
         "note": {
           "en": "Not mandatory for general sale, but Madridista Premium (€35/yr) opens a 24–48h priority window before the public.",
           "es": "No es obligatoria para venta general, pero Madridista Premium (35 €/año) da acceso prioritario 24–48 h antes que al público general."
@@ -106,7 +109,10 @@
       "official_ticket_url": "https://www.fcbarcelona.com/en/tickets/football",
       "membership_required": {
         "required": false,
-        "annual_cost_approx": "€39.99/year (Culers Premium, optional)",
+        "annual_cost_approx": {
+          "en": "€39.99/year (Culers Premium, optional)",
+          "es": "39,99 €/año (Culers Premium, opcional)"
+        },
         "note": {
           "en": "No membership required for general sale, though Culers Premium gives occasional priority windows and small discounts.",
           "es": "No exige membresía para venta general, aunque Culers Premium ofrece algunas preventas y pequeños descuentos."
@@ -197,7 +203,10 @@
       "official_ticket_url": "https://www.atleticodemadrid.com/listado-de-entradas",
       "membership_required": {
         "required": false,
-        "annual_cost_approx": "€68/year (Socio No Abonado, optional)",
+        "annual_cost_approx": {
+          "en": "€68/year (Socio No Abonado, optional)",
+          "es": "68 €/año (Socio No Abonado, opcional)"
+        },
         "note": {
           "en": "No membership needed; general sale opens early for most matches, though Socios get 48h priority and discounts.",
           "es": "No requiere membresía; la venta general abre con bastante antelación en la mayoría de partidos, aunque los socios tienen 48 h de prioridad."
@@ -458,7 +467,10 @@
       "official_ticket_url": "https://www.athletic-club.eus/en/tickets",
       "membership_required": {
         "required": false,
-        "annual_cost_approx": "€50/year (Club Athletic, optional priority)",
+        "annual_cost_approx": {
+          "en": "€50/year (Club Athletic, optional priority)",
+          "es": "50 €/año (Club Athletic, prioridad opcional)"
+        },
         "note": {
           "en": "No membership required for general sale, though Club Athletic members get priority access before the public.",
           "es": "No exige membresía para venta general, pero los miembros de Club Athletic acceden antes que el público general."
@@ -719,7 +731,10 @@
       "official_ticket_url": "https://www.arsenal.com/tickets",
       "membership_required": {
         "required": true,
-        "annual_cost_approx": "£38/year (~€45, Red Membership)",
+        "annual_cost_approx": {
+          "en": "£38/year (~€45, Red Membership)",
+          "es": "38 £/año (~45 €, Red Membership)"
+        },
         "note": {
           "en": "Mandatory for Premier League games: Red Membership (£38/yr) gives access to the match ballot and the official Ticket Exchange.",
           "es": "Obligatoria para Premier League: Red Membership (38 £/año) da acceso al sorteo (ballot) y al Ticket Exchange oficial."
@@ -810,7 +825,10 @@
       "official_ticket_url": "https://www.liverpoolfc.com/tickets",
       "membership_required": {
         "required": true,
-        "annual_cost_approx": "£42.99/year (~€51, All Red Full Membership)",
+        "annual_cost_approx": {
+          "en": "£42.99/year (~€51, All Red Full Membership)",
+          "es": "42,99 £/año (~51 €, All Red Full Membership)"
+        },
         "note": {
           "en": "Mandatory: All Red Membership (£42.99/yr) is required to enter twice-yearly member ballots, and big games also require prior match credits.",
           "es": "Obligatoria: All Red Membership (42,99 £/año) para entrar en los sorteos semestrales; los partidos grandes exigen además créditos previos."
@@ -897,7 +915,10 @@
       "official_ticket_url": "https://www.mancity.com/tickets/mens",
       "membership_required": {
         "required": true,
-        "annual_cost_approx": "£38/year (~€45, Matchday Membership)",
+        "annual_cost_approx": {
+          "en": "£38/year (~€45, Matchday Membership)",
+          "es": "38 £/año (~45 €, Matchday Membership)"
+        },
         "note": {
           "en": "Matchday Membership (£38/yr) is required for almost all Premier League matches; some domestic cup or midweek games occasionally reach general sale.",
           "es": "La Matchday Membership (38 £/año) es necesaria para casi toda la Premier; solo algunos partidos de copa o entre semana llegan a venta general."
@@ -984,7 +1005,10 @@
       "official_ticket_url": "https://www.manutd.com/en/matches/tickets",
       "membership_required": {
         "required": true,
-        "annual_cost_approx": "£37.50/year (~€44, Official Membership)",
+        "annual_cost_approx": {
+          "en": "£37.50/year (~€44, Official Membership)",
+          "es": "37,50 £/año (~44 €, Official Membership)"
+        },
         "note": {
           "en": "Official Membership (£37.50/yr) is mandatory for Premier League home tickets; ballots apply to top fixtures.",
           "es": "La Official Membership (37,50 £/año) es obligatoria para partidos de Premier; hay sorteos para los grandes duelos."
@@ -1071,7 +1095,10 @@
       "official_ticket_url": "https://www.chelseafc.com/en/tickets/mens-tickets",
       "membership_required": {
         "required": true,
-        "annual_cost_approx": "£35–£40/year (~€42–€47, True Blue Membership)",
+        "annual_cost_approx": {
+          "en": "£35–£40/year (~€42–€47, True Blue Membership)",
+          "es": "35–40 £/año (~42–47 €, True Blue Membership)"
+        },
         "note": {
           "en": "Strict members-only rule for Premier League home games; True Blue Membership is required, plus loyalty points for top fixtures.",
           "es": "Regla estricta solo para socios en Premier League: exige True Blue Membership y puntos de fidelidad en partidos grandes."
@@ -1158,7 +1185,10 @@
       "official_ticket_url": "https://www.tottenhamhotspur.com/tickets/mens-home-tickets/",
       "membership_required": {
         "required": true,
-        "annual_cost_approx": "£45/year (~€53, One Hotspur Membership)",
+        "annual_cost_approx": {
+          "en": "£45/year (~€53, One Hotspur Membership)",
+          "es": "45 £/año (~53 €, One Hotspur Membership)"
+        },
         "note": {
           "en": "One Hotspur Membership (£45/yr) is effectively mandatory for Premier League matches; club states league games are not expected to reach general sale.",
           "es": "One Hotspur Membership (45 £/año) es prácticamente obligatoria para la Premier; el club avisa de que no suele haber venta general."
@@ -1245,7 +1275,10 @@
       "official_ticket_url": "https://www.newcastleunited.com/en/tickets",
       "membership_required": {
         "required": true,
-        "annual_cost_approx": "£37/year (~€44, Mags Membership)",
+        "annual_cost_approx": {
+          "en": "£37/year (~€44, Mags Membership)",
+          "es": "37 £/año (~44 €, Mags Membership)"
+        },
         "note": {
           "en": "Mags or Mags+ Membership is required to enter the home match ballot; league games do not reach general sale.",
           "es": "Exige membresía Mags o Mags+ para entrar en el sorteo de entradas; los partidos de Premier no llegan a venta general."
@@ -1332,7 +1365,10 @@
       "official_ticket_url": "https://tickets.avfc.co.uk/",
       "membership_required": {
         "required": true,
-        "annual_cost_approx": "£40/year (~€47, Claret Membership)",
+        "annual_cost_approx": {
+          "en": "£40/year (~€47, Claret Membership)",
+          "es": "40 £/año (~47 €, Claret Membership)"
+        },
         "note": {
           "en": "Claret Membership is needed for priority access to Premier League games; occasional lower-demand fixtures reach limited general sale.",
           "es": "La Claret Membership es necesaria para acceso prioritario en Premier; solo algunos partidos menores llegan a venta general limitada."
@@ -1419,7 +1455,10 @@
       "official_ticket_url": "https://booking.acmilan.com/en/",
       "membership_required": {
         "required": false,
-        "annual_cost_approx": "€20/4 years (CRN Card, optional for priority/resale)",
+        "annual_cost_approx": {
+          "en": "€20/4 years (CRN Card, optional for priority/resale)",
+          "es": "20 €/4 años (tarjeta CRN, opcional para prioridad/reventa)"
+        },
         "note": {
           "en": "No membership needed for general sale, though a CRN (Cuore Rossonero) card gives priority windows for big games and derby access.",
           "es": "No exige membresía para venta general, aunque la tarjeta CRN (Cuore Rossonero) da acceso prioritario en derbis y partidos grandes."
@@ -1510,7 +1549,10 @@
       "official_ticket_url": "https://www.inter.it/en/tickets",
       "membership_required": {
         "required": false,
-        "annual_cost_approx": "€15/10 years (Siamo Noi Card, optional for priority)",
+        "annual_cost_approx": {
+          "en": "€15/10 years (Siamo Noi Card, optional for priority)",
+          "es": "15 €/10 años (tarjeta Siamo Noi, opcional para prioridad)"
+        },
         "note": {
           "en": "No membership required for general sale, though Siamo Noi cardholders and Inter Club members get early windows for top matches.",
           "es": "No exige membresía para venta general, pero la tarjeta Siamo Noi e Inter Club dan preventa en partidos grandes."
@@ -1597,7 +1639,10 @@
       "official_ticket_url": "https://www.juventus.com/en/tickets/standard/first-team-men/",
       "membership_required": {
         "required": false,
-        "annual_cost_approx": "€50–€75/year (Juventus Membership, optional priority)",
+        "annual_cost_approx": {
+          "en": "€50–€75/year (Juventus Membership, optional priority)",
+          "es": "50–75 €/año (Juventus Membership, prioridad opcional)"
+        },
         "note": {
           "en": "Not mandatory for general sale, but Juventus Membership or Juventus Card gives priority access that is often decisive for big matches.",
           "es": "No es obligatoria para venta general, pero Juventus Membership o Juventus Card dan prioridad decisiva en partidos grandes."
@@ -1775,7 +1820,10 @@
       "official_ticket_url": "https://sscnapoli.ticketone.it/catalog",
       "membership_required": {
         "required": false,
-        "annual_cost_approx": "€20/3 years (Fidelity Card, strongly recommended)",
+        "annual_cost_approx": {
+          "en": "€20/3 years (Fidelity Card, strongly recommended)",
+          "es": "20 €/3 años (Fidelity Card, muy recomendable)"
+        },
         "note": {
           "en": "General sale exists for most games, but a Napoli Fidelity Card (€20/3 yrs, usable immediately online) unlocks priority phases before tickets sell out.",
           "es": "Hay venta general en muchos partidos, pero la Fidelity Card (20 €/3 años, válida al instante online) abre la preventa antes de que se agoten."
@@ -1866,7 +1914,10 @@
       "official_ticket_url": "https://fcbayern.com/en/tickets/info/matchday-tickets",
       "membership_required": {
         "required": false,
-        "annual_cost_approx": "€65/year (FC Bayern Membership, strongly recommended)",
+        "annual_cost_approx": {
+          "en": "€65/year (FC Bayern Membership, strongly recommended)",
+          "es": "65 €/año (FC Bayern Membership, muy recomendable)"
+        },
         "note": {
           "en": "Non-members can submit ticket requests, but FC Bayern members get huge priority in the matchday ballot and exclusive access to the official Zweitmarkt resale.",
           "es": "Los no socios pueden pedir entradas, pero los socios del Bayern tienen gran prioridad en el sorteo y acceso al mercado oficial Zweitmarkt."
@@ -1953,7 +2004,10 @@
       "official_ticket_url": "https://www.bvb.de/de/en/service/tickets-and-season-tickets.html",
       "membership_required": {
         "required": false,
-        "annual_cost_approx": "€62/year (BVB Membership, strongly recommended)",
+        "annual_cost_approx": {
+          "en": "€62/year (BVB Membership, strongly recommended)",
+          "es": "62 €/año (BVB Membership, muy recomendable)"
+        },
         "note": {
           "en": "Membership is not technically mandatory if a game reaches public sale, but BVB members buy out almost every Bundesliga match before general sale opens.",
           "es": "No es obligatoria en teoría, pero los socios del BVB agotan casi todos los partidos de Bundesliga antes de abrirse al público general."
@@ -2040,7 +2094,10 @@
       "official_ticket_url": "https://billetterie.psg.fr/en/",
       "membership_required": {
         "required": false,
-        "annual_cost_approx": "€35/year (MyParis, optional priority)",
+        "annual_cost_approx": {
+          "en": "€35/year (MyParis, optional priority)",
+          "es": "35 €/año (MyParis, prioridad opcional)"
+        },
         "note": {
           "en": "No membership required; PSG operates Ticketplace, its own official 100% legal face-value/capped resale marketplace open to everyone.",
           "es": "No exige membresía; el PSG gestiona Ticketplace, su propia plataforma oficial y legal de reventa abierta a todo el público."
@@ -2127,7 +2184,10 @@
       "official_ticket_url": "https://www.ajax.nl/tickets/",
       "membership_required": {
         "required": false,
-        "annual_cost_approx": "Free verified Ajax Account (SVA Membership €32.50/yr for priority)",
+        "annual_cost_approx": {
+          "en": "Free verified Ajax Account (SVA Membership €32.50/yr for priority)",
+          "es": "Cuenta Ajax verificada gratis (SVA Membership 32,50 €/año para prioridad)"
+        },
         "note": {
           "en": "Free ID-verified Ajax Account is mandatory to buy online or use the official Ajax Resale platform; SVA membership gives priority for big games.",
           "es": "Requiere cuenta gratuita de Ajax verificada con identidad para comprar online o usar Ajax Resale; ser socio SVA da prioridad en duelos grandes."
