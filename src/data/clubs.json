@@ -58,7 +58,7 @@
           "level": "very_hard",
           "reason": {
             "en": "Knockout Champions League nights rarely leave general-sale inventory; official VIP/hospitality or authorized partners are the realistic legal route.",
-            "es": "Las eliminatorias de Champions apenas dejan cupo en venta general; la vía legal realista es VIP oficial o partner autorizado."
+            "es": "Las eliminatorias de Champions apenas dejan cupo en venta general; la vía legal realista es VIP oficial o colaborador autorizado."
           }
         }
       },
@@ -246,7 +246,7 @@
           "level": "hard",
           "reason": {
             "en": "Strong socio take-up in Champions League knockouts; book the hour general sale opens or use authorized packages.",
-            "es": "Alta demanda de socios en eliminatorias de Champions; hay que comprar nada más abrir venta general o usar partner oficial."
+            "es": "Alta demanda de socios en eliminatorias de Champions; hay que comprar nada más abrir venta general o usar colaborador oficial."
           }
         }
       },
@@ -767,14 +767,14 @@
           "level": "very_hard",
           "reason": {
             "en": "North London Derby (Spurs) and visits from Liverpool/Man City are virtually impossible without official Club Level hospitality or authorized partners.",
-            "es": "El derbi del norte de Londres y duelos ante Liverpool/City son casi imposibles sin hospitality oficial o partner autorizado."
+            "es": "El derbi del norte de Londres y duelos ante Liverpool/City son casi imposibles sin hospitalidad oficial o colaborador autorizado."
           }
         },
         "ucl_knockout": {
           "level": "very_hard",
           "reason": {
             "en": "Category A+ pricing (up to £168) and massive member demand mean ballot odds are tiny; authorized hospitality is the reliable legal route.",
-            "es": "Precios Categoría A+ (hasta 168 £) y demanda altísima de socios; la vía legal fiable es hospitality autorizado."
+            "es": "Precios Categoría A+ (hasta 168 £) y demanda altísima de socios; la vía legal fiable es hospitalidad autorizada."
           }
         }
       },
@@ -854,7 +854,7 @@
           "level": "very_hard",
           "reason": {
             "en": "Even lower-tier league games sell out to members via ballot; tourists without credits realistically rely on official LFC Hospitality or authorized partners.",
-            "es": "Incluso los partidos menores se agotan en el sorteo de socios; sin créditos previos, la vía realista es hospitality oficial o partner autorizado."
+            "es": "Incluso los partidos menores se agotan en el sorteo de socios; sin créditos previos, la vía realista es hospitalidad oficial o colaborador autorizado."
           }
         },
         "big_derby": {
@@ -868,7 +868,7 @@
           "level": "very_hard",
           "reason": {
             "en": "Restricted to Auto Cup Scheme and high-credit members; official hospitality is the only reliable legal option for visitors.",
-            "es": "Reservado al Auto Cup Scheme y socios con muchos créditos; el hospitality oficial es la única opción legal fiable."
+            "es": "Reservado al Auto Cup Scheme y socios con muchos créditos; la hospitalidad oficial es la única opción legal fiable."
           }
         }
       },
@@ -1041,14 +1041,14 @@
           "level": "very_hard",
           "reason": {
             "en": "Liverpool, Man City, and Arsenal are ballot-only for members with steep odds; official hospitality or P1 Travel packages are the realistic legal route.",
-            "es": "Liverpool, Man City y Arsenal son solo por sorteo con pocas plazas; hospitality oficial o P1 Travel son la opción legal realista."
+            "es": "Liverpool, Man City y Arsenal son solo por sorteo con pocas plazas; hospitalidad oficial o P1 Travel son la opción legal realista."
           }
         },
         "ucl_knockout": {
           "level": "hard",
           "reason": {
             "en": "High season-ticket and member demand for European knockout nights; book official hospitality early if visiting.",
-            "es": "Demanda altísima de abonados y socios en eliminatorias europeas; conviene reservar hospitality oficial con tiempo."
+            "es": "Demanda altísima de abonados y socios en eliminatorias europeas; conviene reservar hospitalidad oficial con tiempo."
           }
         }
       },
@@ -1131,20 +1131,20 @@
           "level": "very_hard",
           "reason": {
             "en": "Arsenal, Tottenham, Liverpool, and Man Utd require loyalty points that new tourist members will not have; use official Club Chelsea hospitality or P1 Travel.",
-            "es": "Arsenal, Spurs, Liverpool y Man Utd exigen puntos de fidelidad; para turistas la vía legal es Club Chelsea hospitality o P1 Travel."
+            "es": "Arsenal, Spurs, Liverpool y Man Utd exigen puntos de fidelidad; para turistas la vía legal es la hospitalidad del Club Chelsea o P1 Travel."
           }
         },
         "ucl_knockout": {
           "level": "very_hard",
           "reason": {
             "en": "High loyalty-point thresholds for big European nights; official hospitality packages are the reliable legal path.",
-            "es": "Umbrales altos de puntos en noches europeas; los paquetes oficiales de hospitality son la ruta legal fiable."
+            "es": "Umbrales altos de puntos en noches europeas; los paquetes oficiales de hospitalidad son la ruta legal fiable."
           }
         }
       },
       "best_neutral_sections": {
         "en": "East Stand Upper or West Stand Upper (central views; Westview hospitality is especially popular with international visitors).",
-        "es": "East Stand Upper o West Stand Upper (buena visibilidad; el hospitality Westview es muy popular entre viajeros)."
+        "es": "East Stand Upper o West Stand Upper (buena visibilidad; la hospitalidad Westview es muy popular entre viajeros)."
       },
       "scam_and_gotcha_warnings": [
         {
@@ -1228,7 +1228,7 @@
           "level": "hard",
           "reason": {
             "en": "Strong member demand for European knockouts; early member access or official hospitality is needed.",
-            "es": "Fuerte demanda de socios en eliminatorias europeas; se necesita acceso temprano de socio o hospitality oficial."
+            "es": "Fuerte demanda de socios en eliminatorias europeas; se necesita acceso temprano de socio u hospitalidad oficial."
           }
         }
       },
@@ -1304,7 +1304,7 @@
           "level": "hard",
           "reason": {
             "en": "Every home Premier League match sells out via ballot due to intense local demand; tourists without luck in the ballot need official hospitality.",
-            "es": "Todos los partidos en casa se agotan por sorteo por la enorme afición local; sin suerte en el sorteo hace falta hospitality oficial."
+            "es": "Todos los partidos en casa se agotan por sorteo por la enorme afición local; sin suerte en el sorteo hace falta hospitalidad oficial."
           }
         },
         "big_derby": {
@@ -1318,13 +1318,13 @@
           "level": "very_hard",
           "reason": {
             "en": "European nights under the lights at St James' Park are bucket-list sellouts; official hospitality packages are the reliable legal option.",
-            "es": "Las noches europeas en St James' Park se agotan al instante; el hospitality oficial es la vía legal fiable."
+            "es": "Las noches europeas en St James' Park se agotan al instante; la hospitalidad oficial es la vía legal fiable."
           }
         }
       },
       "best_neutral_sections": {
         "en": "Milburn Stand or Leazes Stand (central/hospitality areas) for sweeping views over the pitch and city.",
-        "es": "Milburn Stand o Leazes Stand (zonas centrales/hospitality) por sus vistas al campo y a la ciudad."
+        "es": "Milburn Stand o Leazes Stand (zonas centrales/hospitalidad) por sus vistas al campo y a la ciudad."
       },
       "scam_and_gotcha_warnings": [
         {
@@ -1408,7 +1408,7 @@
           "level": "very_hard",
           "reason": {
             "en": "Villa Park's ~43k capacity sells out instantly for big European nights; official hospitality or P1 Travel packages are the safest legal route.",
-            "es": "Las ~43.000 plazas de Villa Park vuelan en noches europeas; hospitality oficial o P1 Travel son la vía legal segura."
+            "es": "Las ~43.000 plazas de Villa Park vuelan en noches europeas; hospitalidad oficial o P1 Travel son la vía legal segura."
           }
         }
       },
@@ -1491,14 +1491,14 @@
           "level": "hard",
           "reason": {
             "en": "Derby della Madonnina (Inter) and Juventus sell fast during CRN/member phases; tourists often need CRN early or authorized partners.",
-            "es": "El derbi contra el Inter y la Juventus se agotan rápido en preventa; sin tarjeta CRN conviene usar partner oficial."
+            "es": "El derbi contra el Inter y la Juventus se agotan rápido en preventa; sin tarjeta CRN conviene usar colaborador oficial."
           }
         },
         "ucl_knockout": {
           "level": "hard",
           "reason": {
             "en": "Season-ticket and CRN phases absorb most lower tiers, leaving limited upper-tier public seats or hospitality.",
-            "es": "Abonados y socios CRN copan los anillos bajos, dejando pocas plazas públicas en tercer anillo o hospitality."
+            "es": "Abonados y socios CRN copan los anillos bajos, dejando pocas plazas públicas en tercer anillo u hospitalidad."
           }
         }
       },
@@ -1682,7 +1682,7 @@
           "level": "very_hard",
           "reason": {
             "en": "Small stadium capacity makes Champions League knockouts tough without membership or official hospitality.",
-            "es": "El aforo reducido hace difíciles las eliminatorias de Champions sin membresía o hospitality oficial."
+            "es": "El aforo reducido hace difíciles las eliminatorias de Champions sin membresía u hospitalidad oficial."
           }
         }
       },
@@ -1762,7 +1762,7 @@
           "level": "hard",
           "reason": {
             "en": "Derby della Capitale (vs Lazio) is one of Europe's fiercest sellouts—buy the day general sale opens or via authorized partners.",
-            "es": "El Derby della Capitale (contra la Lazio) se agota rapidísimo; compra el primer día de taquilla o mediante partner oficial."
+            "es": "El Derby della Capitale (contra la Lazio) se agota rapidísimo; compra el primer día de taquilla o mediante colaborador oficial."
           }
         },
         "ucl_knockout": {
@@ -1863,7 +1863,7 @@
           "level": "very_hard",
           "reason": {
             "en": "Electric European nights at the Maradona sell out fast in priority windows; Fidelity Card or authorized partners are essential.",
-            "es": "Las noches europeas en el Maradona vuelan en preventa; hace falta Fidelity Card o partner autorizado."
+            "es": "Las noches europeas en el Maradona vuelan en preventa; hace falta Fidelity Card o colaborador autorizado."
           }
         }
       },
@@ -2047,7 +2047,7 @@
           "level": "very_hard",
           "reason": {
             "en": "Massive member demand for Champions League knockouts under the Yellow Wall; official hospitality/packages are required for tourists.",
-            "es": "Demanda masiva en eliminatorias de Champions; para turistas hace falta paquete oficial o hospitality."
+            "es": "Demanda masiva en eliminatorias de Champions; para turistas hace falta paquete oficial u hospitalidad."
           }
         }
       },
@@ -2137,7 +2137,7 @@
           "level": "hard",
           "reason": {
             "en": "High demand on primary and Ticketplace, with steep official resale prices—buy early or use authorized packages.",
-            "es": "Alta demanda en venta primaria y Ticketplace con precios elevados; conviene comprar pronto o usar partner autorizado."
+            "es": "Alta demanda en venta primaria y Ticketplace con precios elevados; conviene comprar pronto o usar colaborador autorizado."
           }
         }
       },
@@ -2227,7 +2227,7 @@
           "level": "very_hard",
           "reason": {
             "en": "High member priority for European knockouts; check official Ajax hospitality packages early.",
-            "es": "Prioridad muy alta de socios en eliminatorias europeas; conviene mirar hospitality oficial con antelación."
+            "es": "Prioridad muy alta de socios en eliminatorias europeas; conviene mirar hospitalidad oficial con antelación."
           }
         }
       },

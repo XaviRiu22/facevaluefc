@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
-import { clubs, formatCapacity, formatEurRange, leagues, oddsRank, typicalOdds } from "@/lib/clubs";
+import { cityLabel, clubs, formatCapacity, formatEurRange, leagues, oddsRank, typicalOdds } from "@/lib/clubs";
 import { idLabel, oddsLabel } from "@/lib/i18n";
 import { getClubMedia } from "@/lib/media";
 import type { Club, IdCheckLevel, OddsLevel } from "@/lib/types";
@@ -24,7 +24,7 @@ export function ClubDirectory({ showTable = true, initialQuery = "" }: { showTab
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     const rows = clubs.filter((club) => {
-      const hay = `${club.name} ${club.city} ${club.stadium} ${club.league}`.toLowerCase();
+      const hay = `${club.name} ${club.city} ${cityLabel(club.city, locale)} ${club.stadium} ${club.league}`.toLowerCase();
       if (q && !hay.includes(q)) return false;
       if (league !== "all" && club.league !== league) return false;
       if (difficulty !== "all" && typicalOdds(club) !== difficulty) return false;
@@ -33,7 +33,7 @@ export function ClubDirectory({ showTable = true, initialQuery = "" }: { showTab
     });
     const dir = sortDir === "asc" ? 1 : -1;
     return [...rows].sort((a, b) => compare(a, b, sortKey) * dir);
-  }, [query, league, difficulty, idCheck, sortKey, sortDir]);
+  }, [query, league, difficulty, idCheck, sortKey, sortDir, locale]);
 
   function toggleSort(next: SortKey) {
     if (sortKey === next) setSortDir((value) => (value === "asc" ? "desc" : "asc"));
@@ -48,7 +48,7 @@ export function ClubDirectory({ showTable = true, initialQuery = "" }: { showTab
       <div className="filters club-filters">
         <label>
           <span>{copy.searchClubs}</span>
-          <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder={copy.searchPlaceholder} />
+          <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder={copy.searchClubsPlaceholder} />
         </label>
         <label>
           <span>{copy.filterLeague}</span>
@@ -97,7 +97,7 @@ export function ClubDirectory({ showTable = true, initialQuery = "" }: { showTab
                 <SafeImage src={media?.crest_url ?? ""} alt="" kind="crest" className="crest-md" width={36} height={36} />
                 <strong>{club.name}</strong>
                 <em>
-                  {club.city} · {club.stadium}
+                  {cityLabel(club.city, locale)} · {club.stadium}
                 </em>
                 <span className={`odds-pill odds-${typicalOdds(club)}`}>{oddsLabel(locale, typicalOdds(club))}</span>
               </span>
@@ -134,7 +134,7 @@ export function ClubDirectory({ showTable = true, initialQuery = "" }: { showTab
                     </Link>
                   </td>
                   <td>{club.league}</td>
-                  <td>{club.city}</td>
+                  <td>{cityLabel(club.city, locale)}</td>
                   <td>{club.stadium}</td>
                   <td>{formatCapacity(club.capacity, locale)}</td>
                   <td>

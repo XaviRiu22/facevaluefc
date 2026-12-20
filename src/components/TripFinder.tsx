@@ -2,6 +2,7 @@
 
 import { FormEvent } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
+import { cityLabel } from "@/lib/clubs";
 import { fixtureCities, fixtureCompetitions, type FixtureFilters } from "@/lib/media";
 
 export function TripFinder({
@@ -15,7 +16,7 @@ export function TripFinder({
   onSubmit?: () => void;
   compact?: boolean;
 }) {
-  const { copy } = useLanguage();
+  const { locale, copy } = useLanguage();
 
   function update<K extends keyof FixtureFilters>(key: K, value: FixtureFilters[K]) {
     onChange({ ...filters, [key]: value });
@@ -42,7 +43,7 @@ export function TripFinder({
           <option value="all">{copy.filterAll}</option>
           {fixtureCities.map((city) => (
             <option key={city} value={city}>
-              {city}
+              {cityLabel(city, locale)}
             </option>
           ))}
         </select>

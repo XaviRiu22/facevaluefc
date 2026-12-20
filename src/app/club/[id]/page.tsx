@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { ClubRedirectView } from "@/components/ClubRedirectView";
 import { clubs, getClub } from "@/lib/clubs";
 import { canonicalUrl } from "@/lib/seo";
 
@@ -32,12 +33,7 @@ export default async function Page({ params }: Props) {
     <>
       <meta httpEquiv="refresh" content={`0;url=${target}`} />
       <link rel="canonical" href={canonical} />
-      <main id="content" className="wrap page-pad">
-        <h1>{club.name} tickets</h1>
-        <p>
-          This guide has moved to <a href={target}>{canonical}</a>.
-        </p>
-      </main>
+      <ClubRedirectView name={club.name} target={target} canonical={canonical} />
     </>
   );
 }

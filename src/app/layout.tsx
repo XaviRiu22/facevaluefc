@@ -4,6 +4,7 @@ import { CrestTicker } from "@/components/CrestTicker";
 import { LanguageProvider } from "@/components/LanguageProvider";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import { SkipLink } from "@/components/SkipLink";
 import { affiliateConfig, travelpayoutsDriveScript } from "@/config/affiliates";
 import { canonicalUrl, ogImage } from "@/lib/seo";
 import { site } from "@/lib/site";
@@ -74,9 +75,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body className={jakarta.variable}>
         <LanguageProvider>
-          <a className="skip-link" href="#content">
-            Skip to content
-          </a>
+          <SkipLink />
           <CrestTicker />
           <SiteHeader />
           {children}

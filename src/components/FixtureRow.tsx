@@ -3,7 +3,7 @@
 import { AccessPill } from "@/components/AccessPill";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
-import { getClub } from "@/lib/clubs";
+import { cityLabel, getClub } from "@/lib/clubs";
 import { formatFixtureDay, formatFixtureWhen, type Fixture } from "@/lib/media";
 import { accessStatus } from "@/lib/verdict";
 
@@ -44,7 +44,7 @@ export function FixtureRow({
       <span className="fixture-meta">
         <strong>{fixture.competition}</strong>
         <em>
-          {fixture.stadium} · {fixture.city}
+          {fixture.stadium} · {cityLabel(fixture.city, locale)}
         </em>
         <em>
           {formatFixtureWhen(fixture.date_iso, locale)} {copy.utc}

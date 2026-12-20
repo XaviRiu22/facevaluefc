@@ -1,6 +1,7 @@
 "use client";
 
 import { useLanguage } from "@/components/LanguageProvider";
+import { forumPain } from "@/lib/i18n";
 import { forumIntents } from "@/lib/media";
 
 export function ScamCheckPage() {
@@ -16,7 +17,7 @@ export function ScamCheckPage() {
           <article key={intent.id} className="intent-card">
             <p className="eyebrow">#{intent.rank}</p>
             <h2>{locale === "es" ? intent.query_pattern_es : intent.query_pattern_en}</h2>
-            <p>{intent.real_user_pain}</p>
+            <p>{forumPain(locale, intent.id, intent.real_user_pain)}</p>
             <p className="fine-print">
               {copy.observedIn}: {intent.observed_in.join(", ")}
             </p>

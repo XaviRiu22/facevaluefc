@@ -3,15 +3,12 @@
 import Link from "next/link";
 import { AlertSignup } from "@/components/AlertSignup";
 import { FixtureExplorer } from "@/components/FixtureExplorer";
+import { MatchdayOptions } from "@/components/MatchdayOptions";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
+import { officialTicketUrl } from "@/config/affiliates";
 import {
-  hotelsNearStadiumUrl,
-  officialTicketUrl,
-  p1TravelUrl,
-  stadiumTourUrl,
-} from "@/config/affiliates";
-import {
+  cityLabel,
   clubs,
   countryLabel,
   formatCapacity,
@@ -31,9 +28,6 @@ const tiers: MatchTier[] = ["normal_league", "big_derby", "ucl_knockout"];
 export function ClubGuide({ club }: { club: Club }) {
   const { locale, copy } = useLanguage();
   const media = getClubMedia(club.id);
-  const p1 = p1TravelUrl(club, locale);
-  const tour = stadiumTourUrl(club, locale);
-  const hotels = hotelsNearStadiumUrl(club, locale);
   const related = clubs.filter((item) => item.league === club.league && item.id !== club.id).slice(0, 4);
   const chip = membershipChip(club);
   const cost = membershipCost(club, locale);
@@ -52,7 +46,7 @@ export function ClubGuide({ club }: { club: Club }) {
           </p>
           <h1>{club.name}</h1>
           <p>
-            {club.stadium} · {club.city}
+            {club.stadium} · {cityLabel(club.city, locale)}
           </p>
           <span className={`odds-pill odds-${typicalOdds(club)}`}>{oddsLabel(locale, typicalOdds(club))}</span>
         </div>
@@ -89,24 +83,8 @@ export function ClubGuide({ club }: { club: Club }) {
             <a className="lime-btn buy-primary" href={officialTicketUrl(club)} target="_blank" rel="noopener noreferrer">
               {copy.officialPortal}
             </a>
-            <div className="matchday-options">
-              {p1 ? (
-                <a className="matchday-option" href={p1} target="_blank" rel="noopener noreferrer sponsored">
-                  <strong>{copy.p1Travel}</strong>
-                  <span>{copy.p1TravelHint}</span>
-                </a>
-              ) : null}
-              {tour ? (
-                <a className="matchday-option" href={tour} target="_blank" rel="noopener noreferrer sponsored">
-                  <strong>{copy.stadiumTour}</strong>
-                  <span>{copy.stadiumTourHint}</span>
-                </a>
-              ) : null}
-              <a className="matchday-option" href={hotels} target="_blank" rel="noopener noreferrer sponsored">
-                <strong>{copy.hotels}</strong>
-                <span>{copy.hotelsHint}</span>
-              </a>
-            </div>
+            <p className="kpi-label matchday-label">{copy.matchdayOptions}</p>
+            <MatchdayOptions club={club} />
             <p className="fine-print affiliate-line">{copy.affiliateNote}</p>
           </div>
           <details className="stadium-tips">
@@ -222,23 +200,11 @@ export function ClubGuide({ club }: { club: Club }) {
             {club.has_stadium_tour.available ? copy.tourAvailable : copy.tourUnavailable}:{" "}
             {club.has_stadium_tour.tour_name[locale]}
           </p>
-          <div className="cta-row">
-            <a className="lime-btn" href={officialTicketUrl(club)} target="_blank" rel="noopener noreferrer">
+          <div className="buy-block">
+            <a className="lime-btn buy-primary" href={officialTicketUrl(club)} target="_blank" rel="noopener noreferrer">
               {copy.officialPortal}
             </a>
-            {p1 ? (
-              <a className="ghost-btn" href={p1} target="_blank" rel="noopener noreferrer sponsored">
-                {copy.p1Travel}
-              </a>
-            ) : null}
-            {tour ? (
-              <a className="ghost-btn" href={tour} target="_blank" rel="noopener noreferrer sponsored">
-                {copy.stadiumTour}
-              </a>
-            ) : null}
-            <a className="ghost-btn" href={hotels} target="_blank" rel="noopener noreferrer sponsored">
-              {copy.hotels}
-            </a>
+            <MatchdayOptions club={club} />
           </div>
           <p className="fine-print">{copy.affiliateNote}</p>
           {media ? (

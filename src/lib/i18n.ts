@@ -17,7 +17,7 @@ export const copy = {
     heroLead:
       "Search a club, opponent, city, or stadium, then set your travel dates. Every verdict uses the real fixture and the verified club rules.",
     searchLabel: "Search",
-    searchPlaceholder: "Club, opponent, city, or stadium",
+    searchPlaceholder: "Club, opponent, city, stadium",
     cityLabel: "City",
     fromLabel: "From",
     toLabel: "To",
@@ -27,6 +27,9 @@ export const copy = {
     accessFace: "Tourists can buy face value",
     accessMember: "Member window",
     accessHospitality: "Hospitality only",
+    ctaCheck: "Check",
+    opensNewTab: "opens in a new tab",
+    redirectLead: "This guide has moved to",
     findMatches: "Find matches",
     upcoming: "Upcoming fixtures",
     matchSpotlight: "Match spotlight",
@@ -37,7 +40,7 @@ export const copy = {
     quickAnswer: "Quick Answer",
     faceValueLikely: "Face Value Likely",
     memberWindow: "Member Window",
-    hospitalityOnly: "Hospitality Only",
+    hospitalityOnly: "Hospitality only",
     oddsEasy: "Easy",
     oddsHigh: "High",
     oddsModerate: "Moderate",
@@ -54,7 +57,7 @@ export const copy = {
     membershipAsk: "Membership required?",
     membershipChipNo: "No",
     membershipChipOptional: "Optional",
-    membershipChipYes: "Yes (Ballot)",
+    membershipChipYes: "Yes (ballot)",
     officialPrice: "Official price",
     idCheck: "ID / passport check",
     idStandard: "Standard",
@@ -67,17 +70,18 @@ export const copy = {
     whereToBuy: "Where to buy",
     matchdayOptions: "Matchday options",
     officialPortal: "Buy on Official Club Portal",
-    p1Travel: "Official Hospitality (P1 Travel)",
+    p1Travel: "Official hospitality (P1 Travel)",
     p1TravelHint: "Guaranteed seats",
-    stadiumTour: "Stadium Tour (GetYourGuide)",
-    stadiumTourHint: "Museum & pitch",
-    hotels: "Hotels near Stadium (Booking.com)",
-    hotelsHint: "Matchday stays",
+    stadiumTour: "Stadium tour (GetYourGuide)",
+    stadiumTourHint: "Museum and pitch access",
+    hotels: "Hotels near the stadium (Booking.com)",
+    hotelsHint: "Matchday stays nearby",
     affiliateNote: "Partner links may earn FaceValueFC a commission. They never replace the official club portal.",
     viewGuide: "Full club guide",
     directoryTitle: "Clubs & stadiums",
     directoryLead: "Real stadium photos, crests, and tourist ticket difficulty for all 25 clubs.",
     searchClubs: "Search clubs",
+    searchClubsPlaceholder: "Club, city, or stadium",
     filterLeague: "League",
     filterDifficulty: "Tourist difficulty",
     filterId: "ID check",
@@ -167,7 +171,7 @@ export const copy = {
     heroLead:
       "Busca club, rival, ciudad o estadio y marca tus fechas de viaje. Cada veredicto usa el partido real y las normas verificadas del club.",
     searchLabel: "Buscar",
-    searchPlaceholder: "Club, rival, ciudad o estadio",
+    searchPlaceholder: "Club, rival, ciudad, estadio",
     cityLabel: "Ciudad",
     fromLabel: "Desde",
     toLabel: "Hasta",
@@ -176,7 +180,10 @@ export const copy = {
     filterAll: "Todos",
     accessFace: "El turista puede comprar a precio oficial",
     accessMember: "Ventana de socio",
-    accessHospitality: "Solo hospitality",
+    accessHospitality: "Solo hospitalidad",
+    ctaCheck: "Ver",
+    opensNewTab: "se abre en una pestaña nueva",
+    redirectLead: "Esta guía se ha movido a",
     findMatches: "Buscar partidos",
     upcoming: "Próximos partidos",
     matchSpotlight: "Partido destacado",
@@ -187,7 +194,7 @@ export const copy = {
     quickAnswer: "Respuesta rápida",
     faceValueLikely: "Precio oficial probable",
     memberWindow: "Ventana de socio",
-    hospitalityOnly: "Solo hospitality",
+    hospitalityOnly: "Solo hospitalidad",
     oddsEasy: "Fácil",
     oddsHigh: "Alta",
     oddsModerate: "Moderada",
@@ -204,7 +211,7 @@ export const copy = {
     membershipAsk: "¿Membresía obligatoria?",
     membershipChipNo: "No obligatoria",
     membershipChipOptional: "Opcional",
-    membershipChipYes: "Sí",
+    membershipChipYes: "Sí (sorteo)",
     officialPrice: "Precio oficial",
     idCheck: "Control de DNI / pasaporte",
     idStandard: "Estándar",
@@ -217,17 +224,18 @@ export const copy = {
     whereToBuy: "Dónde comprar",
     matchdayOptions: "Opciones del día de partido",
     officialPortal: "Comprar en taquilla oficial",
-    p1Travel: "Hospitality oficial (P1 Travel)",
+    p1Travel: "Hospitalidad oficial (P1 Travel)",
     p1TravelHint: "Asientos garantizados",
     stadiumTour: "Tour del estadio (GetYourGuide)",
-    stadiumTourHint: "Tour y museo",
+    stadiumTourHint: "Museo y acceso al césped",
     hotels: "Hoteles cerca del estadio (Booking.com)",
-    hotelsHint: "Cerca del estadio",
-    affiliateNote: "Los enlaces de partners pueden generar comisión para FaceValueFC. Nunca sustituyen el portal oficial del club.",
+    hotelsHint: "Estancias junto al estadio",
+    affiliateNote: "Los enlaces de colaboradores pueden generar comisión para FaceValueFC. Nunca sustituyen el portal oficial del club.",
     viewGuide: "Guía completa",
     directoryTitle: "Clubes y estadios",
     directoryLead: "Fotos reales de estadios, escudos y dificultad para turistas en los 25 clubes.",
     searchClubs: "Buscar clubes",
+    searchClubsPlaceholder: "Club, ciudad o estadio",
     filterLeague: "Liga",
     filterDifficulty: "Dificultad turista",
     filterId: "Control de DNI",
@@ -245,17 +253,17 @@ export const copy = {
     colPrice: "Partido normal €",
     alertsTitle: "Alertas de venta general",
     alertsHomeLead: "Avísame cuando un club abra la venta general + resumen semanal de jornadas europeas.",
-    emailLabel: "Email",
-    emailPlaceholder: "tu@email.com",
+    emailLabel: "Correo",
+    emailPlaceholder: "tu@correo.com",
     clubAlertLabel: "Alerta de club",
     anyClub: "Solo el resumen semanal",
     signup: "Quiero alertas",
     signupSending: "Guardando…",
-    signupOk: "Estás en la lista. Usaremos este email solo para alertas de venta de FaceValueFC y el resumen semanal.",
+    signupOk: "Estás en la lista. Usaremos este correo solo para alertas de venta de FaceValueFC y el resumen semanal.",
     signupMail: "Escribe a hello@facevaluefc.com si quieres una confirmación directa.",
-    signupBad: "Introduce un email válido.",
+    signupBad: "Introduce un correo válido.",
     signupErr: "No se pudo guardar el alta. Inténtalo de nuevo en un momento.",
-    privacyNote: "Guardamos el email, el club elegido y el idioma en este dispositivo. No vendemos la lista.",
+    privacyNote: "Guardamos el correo, el club elegido y el idioma en este dispositivo. No vendemos la lista.",
     quickFacts: "Datos rápidos",
     stadium: "Estadio",
     capacity: "Aforo",
@@ -273,9 +281,9 @@ export const copy = {
     selectFixture: "Elige un partido para ver el veredicto concreto.",
     faqTitle: "Preguntas habituales",
     footerBlurb:
-      "FaceValueFC es una guía independiente. Enlazamos solo a portales oficiales de los clubes y partners autorizados — nunca a reventa no autorizada.",
+      "FaceValueFC es una guía independiente. Enlazamos solo a portales oficiales de los clubes y colaboradores autorizados — nunca a reventa no autorizada.",
     footerAffiliate:
-      "Algunos enlaces de hoteles, tours y paquetes son de afiliado. FaceValueFC puede cobrar comisión si reservas, sin coste extra para ti.",
+      "Algunos enlaces de hoteles, tours y paquetes son de afiliación. FaceValueFC puede cobrar comisión si reservas, sin coste extra para ti.",
     footerData:
       "Las normas de club salen del dataset verificado el 20 de diciembre de 2026. Partidos, escudos y fotos cubren del 21 de diciembre de 2026 al 28 de febrero de 2027.",
     footerLegal: "Confirma siempre precios, plazos y normas de identidad en el portal oficial del club antes de viajar.",
@@ -287,11 +295,11 @@ export const copy = {
     scamLead:
       "Lo que de verdad preguntan los aficionados antes de viajar: plazos de venta, sentarse juntos, tarjetas extranjeras, control de DNI y reventa no autorizada.",
     observedIn: "Visto en",
-    officialVsPartner: "Taquilla oficial frente a partner autorizado",
+    officialVsPartner: "Taquilla oficial frente a colaborador autorizado",
     officialBox: "Portal oficial del club",
     officialBoxBody: "Entradas a precio oficial, normas de membresía y la única venta primaria. Ten una tarjeta de respaldo para el 3-D Secure.",
-    partnerBox: "Partner autorizado",
-    partnerBoxBody: "Los paquetes de P1 Travel son la alternativa legal cuando la venta general está cerrada o el hospitality es la vía realista.",
+    partnerBox: "Colaborador autorizado",
+    partnerBoxBody: "Los paquetes de P1 Travel son la alternativa legal cuando la venta general está cerrada o la hospitalidad es la vía realista.",
     toutBox: "Reventa no autorizada",
     toutBoxBody: "StubHub, Viagogo, reventa callejera y cuentas compartidas pueden dejarte con un código anulado. FaceValueFC no enlaza a ellos.",
     crestBar: "Top 25 clubes",
@@ -345,6 +353,24 @@ export function accessLabel(locale: Locale, access: AccessStatus): string {
   if (access === "face_value") return c.faceValueLikely;
   if (access === "member_window") return c.memberWindow;
   return c.hospitalityOnly;
+}
+
+const forumPainEs: Record<string, string> = {
+  "city-and-travel-dates":
+    "Quien viaja casi nunca busca por categorías abstractas como «normal o derbi»; empieza por la ciudad de destino (Londres, Madrid, Barcelona, Milán, Múnich) y las fechas exactas del fin de semana para ver los partidos reales mientras está allí.",
+  "specific-fixture-release-window":
+    "Los plazos de cada club cambian mucho (de 3–5 días antes del saque en el Real Madrid a 6–8 semanas más sorteo o membresía en Arsenal o Liverpool), y el turista suele perder la ventana o pagar una membresía innecesaria.",
+  "sitting-together-and-neutral-sections":
+    "Parejas y familias temen asientos separados en los intercambios oficiales o comprar en zonas de ultras o visitante, donde un aficionado neutral puede ser rechazado o increpado.",
+  "avoiding-resale-scams-and-card-blocks":
+    "El turista se quema con recargos de reventa no autorizada, códigos anulados o tarjetas extranjeras bloqueadas por 3-D Secure o geolocalización, y necesita saber qué colaboradores de hospitalidad y entradas están realmente autorizados por el club.",
+  "id-passport-and-matchday-entry":
+    "Las normas estrictas de coincidencia de nombre en Italia (Tessera / control de DNI en Serie A) y los controles esporádicos en España o Champions pillan desprevenido al turista si compra a nombre de otra persona.",
+};
+
+export function forumPain(locale: Locale, intentId: string, fallback: string): string {
+  if (locale === "es") return forumPainEs[intentId] ?? fallback;
+  return fallback;
 }
 
 export function tierLabel(locale: Locale, tier: "normal_league" | "big_derby" | "ucl_knockout"): string {

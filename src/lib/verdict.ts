@@ -36,7 +36,7 @@ export function sittingAdvice(club: Club, locale: Locale): string {
     return [
       `Zona neutral recomendada: ${neutral}`,
       groupWarnings[0] ??
-        "Compra en el portal oficial o en un partner autorizado para pedir asientos juntos; no uses reventa no autorizada.",
+        "Compra en el portal oficial o en un colaborador autorizado para pedir asientos juntos; no uses reventa no autorizada.",
     ].join(" ");
   }
   return [

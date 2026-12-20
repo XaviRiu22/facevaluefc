@@ -118,3 +118,19 @@ const countryEs: Record<string, string> = {
 export function countryLabel(country: string, locale: Locale): string {
   return locale === "es" ? (countryEs[country] ?? country) : country;
 }
+
+const cityEs: Record<string, string> = {
+  Seville: "Sevilla",
+  London: "Londres",
+  Milan: "Milán",
+  Turin: "Turín",
+  Rome: "Roma",
+  Naples: "Nápoles",
+  Munich: "Múnich",
+  Paris: "París",
+  "Newcastle upon Tyne": "Newcastle",
+};
+
+export function cityLabel(city: string, locale: Locale): string {
+  return locale === "es" ? (cityEs[city] ?? city) : city;
+}

@@ -1,15 +1,11 @@
 "use client";
 
 import Link from "next/link";
+import { MatchdayOptions } from "@/components/MatchdayOptions";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
-import {
-  hotelsNearStadiumUrl,
-  officialTicketUrl,
-  p1TravelUrl,
-  stadiumTourUrl,
-} from "@/config/affiliates";
-import { formatEurRange, membershipChip, membershipCost, saleDropSummary } from "@/lib/clubs";
+import { officialTicketUrl } from "@/config/affiliates";
+import { cityLabel, formatEurRange, membershipChip, membershipCost, saleDropSummary } from "@/lib/clubs";
 import { getClubMedia, formatFixtureWhen, type Fixture } from "@/lib/media";
 import { idLabel, membershipChipLabel, saleOddsLabel } from "@/lib/i18n";
 import { buildVerdict } from "@/lib/verdict";
@@ -19,9 +15,6 @@ export function FixtureVerdict({ fixture }: { fixture: Fixture }) {
   const verdict = buildVerdict(fixture, locale);
   if (!verdict) return null;
   const media = getClubMedia(fixture.home_club_id);
-  const p1 = p1TravelUrl(verdict.club, locale);
-  const tour = stadiumTourUrl(verdict.club, locale);
-  const hotels = hotelsNearStadiumUrl(verdict.club, locale);
   const chip = membershipChip(verdict.club);
   const cost = membershipCost(verdict.club, locale);
 
@@ -50,7 +43,7 @@ export function FixtureVerdict({ fixture }: { fixture: Fixture }) {
             {formatFixtureWhen(fixture.date_iso, locale)} {copy.utc}
           </p>
           <p>
-            {fixture.stadium} · {fixture.city}
+            {fixture.stadium} · {cityLabel(fixture.city, locale)}
           </p>
         </div>
       </div>
@@ -80,24 +73,7 @@ export function FixtureVerdict({ fixture }: { fixture: Fixture }) {
             {copy.officialPortal}
           </a>
           <p className="kpi-label matchday-label">{copy.matchdayOptions}</p>
-          <div className="matchday-options">
-            {p1 ? (
-              <a className="matchday-option" href={p1} target="_blank" rel="noopener noreferrer sponsored">
-                <strong>{copy.p1Travel}</strong>
-                <span>{copy.p1TravelHint}</span>
-              </a>
-            ) : null}
-            {tour ? (
-              <a className="matchday-option" href={tour} target="_blank" rel="noopener noreferrer sponsored">
-                <strong>{copy.stadiumTour}</strong>
-                <span>{copy.stadiumTourHint}</span>
-              </a>
-            ) : null}
-            <a className="matchday-option" href={hotels} target="_blank" rel="noopener noreferrer sponsored">
-              <strong>{copy.hotels}</strong>
-              <span>{copy.hotelsHint}</span>
-            </a>
-          </div>
+          <MatchdayOptions club={verdict.club} />
           <p className="fine-print affiliate-line">{copy.affiliateNote}</p>
         </div>
 

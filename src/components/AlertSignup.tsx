@@ -97,7 +97,7 @@ export function AlertSignup({
     locale === "es" ? "Alerta FaceValueFC" : "FaceValueFC alert signup",
   )}&body=${encodeURIComponent(
     locale === "es"
-      ? `Quiero confirmar mi alta de alertas.\nEmail: ${email.trim()}\nClub: ${club?.name ?? "Resumen semanal"}`
+      ? `Quiero confirmar mi alta de alertas.\nCorreo: ${email.trim()}\nClub: ${club?.name ?? "Resumen semanal"}`
       : `Please confirm my FaceValueFC alert signup.\nEmail: ${email.trim()}\nClub: ${club?.name ?? "Weekly digest"}`,
   )}`;
 

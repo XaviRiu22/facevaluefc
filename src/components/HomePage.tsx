@@ -8,6 +8,7 @@ import { FixtureExplorer } from "@/components/FixtureExplorer";
 import { SafeImage } from "@/components/SafeImage";
 import { TripFinder } from "@/components/TripFinder";
 import { useLanguage } from "@/components/LanguageProvider";
+import { forumPain } from "@/lib/i18n";
 import { emptyFilters, forumIntents, media, type FixtureFilters } from "@/lib/media";
 
 export function HomePage() {
@@ -57,7 +58,7 @@ export function HomePage() {
               <article key={intent.id} className="intent-card">
                 <p className="eyebrow">#{intent.rank}</p>
                 <h3>{locale === "es" ? intent.query_pattern_es : intent.query_pattern_en}</h3>
-                <p>{intent.real_user_pain}</p>
+                <p>{forumPain(locale, intent.id, intent.real_user_pain)}</p>
               </article>
             ))}
           </div>

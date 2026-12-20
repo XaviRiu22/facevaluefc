@@ -1,4 +1,4 @@
-import { getClub } from "@/lib/clubs";
+import { cityLabel, getClub } from "@/lib/clubs";
 import { fixtureDate, type Fixture, type FixtureFilters } from "@/lib/media";
 import { accessStatus } from "@/lib/verdict";
 
@@ -15,6 +15,7 @@ export function filterFixtures(fixtures: Fixture[], filters: FixtureFilters): Fi
         fixture.home_team,
         fixture.away_team,
         fixture.city,
+        cityLabel(fixture.city, "es"),
         fixture.stadium,
         fixture.competition,
         fixture.home_club_id,
