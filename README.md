@@ -6,7 +6,7 @@ Independent bilingual guide to official face-value football tickets and matchday
 - Dataset: verified 20 December 2026, season 2026/27 (`src/data/clubs.json`)
 - English is the default language; Spanish is available from the header toggle
 
-This repository is a Next.js static export for Cloudflare Pages. `npm run build` writes the site to `out/`.
+This repository is a Next.js static export for Cloudflare Workers Static Assets. `npm run build` writes the site to `out/`.
 
 ## Local development
 
@@ -15,11 +15,11 @@ npm install
 npm run dev
 ```
 
-## Cloudflare Pages
+## Cloudflare Workers Builds
 
 - Build command: `npm run build`
-- Build output directory: `out`
-- Root directory: `/`
+- Deploy command: `npx wrangler deploy`
+- Static assets directory: `out`
 - Production URL: `https://facevaluefc.com`
 
 Alert signups are validated in the browser and saved in `localStorage`. There is no server API on the static host.
