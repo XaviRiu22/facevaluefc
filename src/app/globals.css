@@ -273,7 +273,7 @@ img { max-width: 100%; display: block; }
 .fixture-teams, .fixture-meta { display: grid; gap: 4px; }
 .fixture-teams span { display: flex; align-items: center; gap: 8px; font-weight: 700; }
 
-.spotlight-card { overflow: hidden; border-radius: 24px; background: var(--dark); color: white; box-shadow: var(--shadow); }
+.spotlight-card { overflow: hidden; border-radius: 24px; background: var(--dark); color: white; box-shadow: var(--shadow); scroll-margin-top: 92px; }
 .spotlight-photo { position: relative; min-height: 188px; }
 .spotlight-img { position: absolute; inset: 0; }
 .spotlight-photo-copy { position: relative; z-index: 1; padding: 16px 16px 14px; min-height: 188px; display: flex; flex-direction: column; justify-content: flex-end; }
@@ -516,7 +516,8 @@ img { max-width: 100%; display: block; }
   .fixture-meta { grid-column: 2; }
   .fixture-row .access-pill { grid-column: 2; }
   .match-chip { min-width: 210px; }
-  .spotlight-photo, .spotlight-photo-copy { min-height: 156px; }
+  .spotlight-card { scroll-margin-top: 124px; }
+  .spotlight-photo, .spotlight-photo-copy { min-height: 168px; }
   .spotlight-photo-copy h2 { font-size: 1.18rem; }
   .kpi-price { font-size: 1.28rem; }
   .matchday-option { align-items: flex-start; flex-direction: column; gap: 2px; }
