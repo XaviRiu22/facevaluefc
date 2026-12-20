@@ -1,0 +1,46 @@
+import { site } from "@/lib/site";
+
+export const ogImage = {
+  url: "https://facevaluefc.com/og-default.png",
+  width: 1200,
+  height: 630,
+  alt: "FaceValueFC — Official European Football Tickets",
+} as const;
+
+export function canonicalUrl(path = "/"): string {
+  if (!path || path === "/") return `${site.url}/`;
+  const withSlash = path.startsWith("/") ? path : `/${path}`;
+  return `${site.url}${withSlash.endsWith("/") ? withSlash : `${withSlash}/`}`;
+}
+
+export function clampMetaDescription(text: string, max = 155): string {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= max) return clean;
+  const slice = clean.slice(0, max + 1);
+  const breakAt = Math.max(
+    slice.lastIndexOf(" "),
+    slice.lastIndexOf(","),
+    slice.lastIndexOf(";"),
+    slice.lastIndexOf(":"),
+    slice.lastIndexOf("—"),
+    slice.lastIndexOf("-"),
+  );
+  const cut = (breakAt >= 90 ? slice.slice(0, breakAt) : clean.slice(0, max)).replace(/[.,;:!?—–-]+$/u, "").trim();
+  return cut.length <= max ? cut : cut.slice(0, max).replace(/\s+\S*$/, "").trim();
+}
+
+export function parseEurRange(value: string): { lowPrice: number; highPrice: number } {
+  const amounts = [...value.matchAll(/(\d+(?:[.,]\d+)?)/g)].map((match) => Number(match[1].replace(",", ".")));
+  if (amounts.length === 0) return { lowPrice: 0, highPrice: 0 };
+  return { lowPrice: Math.min(...amounts), highPrice: Math.max(...amounts) };
+}
+
+export function clubMetaDescription(club: {
+  name: string;
+  stadium: string;
+  city: string;
+}): string {
+  return clampMetaDescription(
+    `Official ${club.name} face-value tickets in ${club.city}: sale window, membership, ID checks, and upcoming home fixtures.`,
+  );
+}

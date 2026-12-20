@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { FixtureRow } from "@/components/FixtureRow";
 import { FixtureVerdict } from "@/components/FixtureVerdict";
 import { MatchdayStrip } from "@/components/MatchdayStrip";
@@ -8,6 +8,8 @@ import { TripFinder } from "@/components/TripFinder";
 import { useLanguage } from "@/components/LanguageProvider";
 import { filterFixtures } from "@/lib/filterFixtures";
 import { emptyFilters, fixtures as allFixtures, type Fixture, type FixtureFilters } from "@/lib/media";
+
+const INITIAL_FIXTURE_COUNT = 24;
 
 function monthHeading(iso: string, locale: "en" | "es") {
   return new Intl.DateTimeFormat(locale === "es" ? "es-ES" : "en-GB", {
@@ -44,22 +46,31 @@ export function FixtureExplorer({
     [clubId],
   );
   const visible = useMemo(() => filterFixtures(scoped, filters), [scoped, filters]);
+  const [showAll, setShowAll] = useState(false);
+  const listed = showAll ? visible : visible.slice(0, INITIAL_FIXTURE_COUNT);
   const [selectedId, setSelectedId] = useState(visible[0]?.id ?? scoped[0]?.id ?? "");
   const selected = visible.find((fixture) => fixture.id === selectedId) ?? visible[0] ?? null;
 
+  useEffect(() => {
+    setShowAll(false);
+  }, [filters.query, filters.city, filters.from, filters.to, filters.competition, filters.access, clubId]);
+
   const groups = useMemo(() => {
     const map = new Map<string, Fixture[]>();
-    for (const fixture of visible) {
+    for (const fixture of listed) {
       const key = fixture.date_iso.slice(0, 7);
       const list = map.get(key) ?? [];
       list.push(fixture);
       map.set(key, list);
     }
     return [...map.entries()];
-  }, [visible]);
+  }, [listed]);
 
   function selectFixture(fixture: Fixture) {
     setSelectedId(fixture.id);
+    if (!showAll && visible.findIndex((item) => item.id === fixture.id) >= INITIAL_FIXTURE_COUNT) {
+      setShowAll(true);
+    }
   }
 
   return (
@@ -100,6 +111,11 @@ export function FixtureExplorer({
               </div>
             ))}
           </div>
+          {visible.length > INITIAL_FIXTURE_COUNT ? (
+            <button type="button" className="ghost-btn show-all-fixtures" onClick={() => setShowAll((value) => !value)}>
+              {showAll ? copy.showFewerFixtures : copy.showAllFixtures}
+            </button>
+          ) : null}
         </section>
         <aside className="spotlight-aside">
           {selected ? <FixtureVerdict fixture={selected} /> : <p>{copy.selectFixture}</p>}

@@ -4,7 +4,7 @@ import { ClubGuide } from "@/components/ClubGuide";
 import { JsonLd } from "@/components/JsonLd";
 import { clubs, getClub } from "@/lib/clubs";
 import { fixturesForClub } from "@/lib/media";
-import { site } from "@/lib/site";
+import { canonicalUrl, clubMetaDescription, ogImage, parseEurRange } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -17,11 +17,26 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const club = getClub(slug);
   if (!club) return { title: "Club not found" };
   const title = `${club.name} tickets, fixtures, and matchday guide`;
-  const description = `${club.name} at ${club.stadium} in ${club.city}: upcoming home fixtures, face-value odds, membership, ID checks, and the official ticket portal.`;
+  const description = clubMetaDescription(club);
+  const url = canonicalUrl(`/clubs/${club.id}/`);
   return {
     title,
     description,
-    alternates: { canonical: `/clubs/${club.id}` },
+    alternates: { canonical: url },
+    openGraph: {
+      type: "website",
+      siteName: "FaceValueFC",
+      url,
+      title,
+      description,
+      images: [ogImage],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [ogImage.url],
+    },
   };
 }
 
@@ -30,6 +45,7 @@ export default async function Page({ params }: Props) {
   const club = getClub(slug);
   if (!club) notFound();
   const upcoming = fixturesForClub(club.id);
+  const clubUrl = canonicalUrl(`/clubs/${club.id}/`);
 
   return (
     <>
@@ -39,9 +55,9 @@ export default async function Page({ params }: Props) {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "FaceValueFC", item: site.url },
-              { "@type": "ListItem", position: 2, name: "Clubs", item: `${site.url}/clubs` },
-              { "@type": "ListItem", position: 3, name: club.name, item: `${site.url}/clubs/${club.id}` },
+              { "@type": "ListItem", position: 1, name: "FaceValueFC", item: canonicalUrl("/") },
+              { "@type": "ListItem", position: 2, name: "Clubs", item: canonicalUrl("/clubs/") },
+              { "@type": "ListItem", position: 3, name: club.name, item: clubUrl },
             ],
           },
           {
@@ -71,6 +87,42 @@ export default async function Page({ params }: Props) {
               },
             ],
           },
+          ...upcoming.map((fixture) => {
+            const range = parseEurRange(
+              fixture.match_tier === "normal_league"
+                ? club.face_value_range_eur.normal_match
+                : club.face_value_range_eur.big_match,
+            );
+            return {
+              "@context": "https://schema.org",
+              "@type": "SportsEvent",
+              name: `${fixture.home_team} vs ${fixture.away_team}`,
+              startDate: fixture.date_iso,
+              eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+              eventStatus: "https://schema.org/EventScheduled",
+              sport: "Soccer",
+              url: clubUrl,
+              location: {
+                "@type": "StadiumOrArena",
+                name: fixture.stadium,
+                address: {
+                  "@type": "PostalAddress",
+                  addressLocality: fixture.city,
+                  addressCountry: club.country,
+                },
+              },
+              homeTeam: { "@type": "SportsTeam", name: fixture.home_team },
+              awayTeam: { "@type": "SportsTeam", name: fixture.away_team },
+              offers: {
+                "@type": "Offer",
+                url: club.official_ticket_url,
+                priceCurrency: "EUR",
+                lowPrice: range.lowPrice,
+                highPrice: range.highPrice,
+                availability: "https://schema.org/InStock",
+              },
+            };
+          }),
         ]}
       />
       <main id="content">

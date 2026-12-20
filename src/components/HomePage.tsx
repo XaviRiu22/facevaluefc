@@ -17,7 +17,14 @@ export function HomePage() {
   return (
     <main id="content">
       <section className="hero">
-        <SafeImage src={media.hero_media.stadium_photo_url} alt={media.hero_media.caption} className="hero-img" eager />
+        <SafeImage
+          src={media.hero_media.stadium_photo_url}
+          alt={media.hero_media.caption}
+          className="hero-img"
+          eager
+          width={media.hero_media.width}
+          height={media.hero_media.height}
+        />
         <div className="hero-overlay" />
         <div className="wrap hero-copy">
           <p className="eyebrow">{copy.heroKicker}</p>

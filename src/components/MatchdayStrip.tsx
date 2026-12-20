@@ -30,9 +30,9 @@ export function MatchdayStrip({
             onClick={() => onSelect(fixture)}
           >
             <span className="match-chip-crests">
-              <SafeImage src={fixture.home_crest} alt={fixture.home_team} kind="crest" className="crest-sm" />
+              <SafeImage src={fixture.home_crest} alt={fixture.home_team} kind="crest" className="crest-sm" width={22} height={22} />
               <span>{copy.vs}</span>
-              <SafeImage src={fixture.away_crest} alt={fixture.away_team} kind="crest" className="crest-sm" />
+              <SafeImage src={fixture.away_crest} alt={fixture.away_team} kind="crest" className="crest-sm" width={22} height={22} />
             </span>
             <strong>
               {fixture.home_team} {copy.vs} {fixture.away_team}

@@ -30,14 +30,16 @@ export function FixtureVerdict({ fixture }: { fixture: Fixture }) {
           src={media?.stadium_photo_url ?? ""}
           alt={fixture.stadium}
           className="spotlight-img"
+          width={1600}
+          height={900}
         />
         <div className="spotlight-overlay" />
         <div className="spotlight-photo-copy">
           <p className="eyebrow">{copy.matchSpotlight}</p>
           <div className="spotlight-crests">
-            <SafeImage src={fixture.home_crest} alt={fixture.home_team} kind="crest" className="crest-lg" />
+            <SafeImage src={fixture.home_crest} alt={fixture.home_team} kind="crest" className="crest-lg" width={48} height={48} />
             <span>{copy.vs}</span>
-            <SafeImage src={fixture.away_crest} alt={fixture.away_team} kind="crest" className="crest-lg" />
+            <SafeImage src={fixture.away_crest} alt={fixture.away_team} kind="crest" className="crest-lg" width={48} height={48} />
           </div>
           <h2>
             {fixture.home_team} {copy.vs} {fixture.away_team}

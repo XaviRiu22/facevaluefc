@@ -29,10 +29,10 @@ export function ClubGuide({ club }: { club: Club }) {
   return (
     <article className="club-guide">
       <section className="club-hero">
-        <SafeImage src={media?.stadium_photo_url ?? ""} alt={club.stadium} className="club-hero-img" eager />
+        <SafeImage src={media?.stadium_photo_url ?? ""} alt={club.stadium} className="club-hero-img" eager width={1600} height={900} />
         <div className="club-hero-overlay" />
         <div className="wrap club-hero-copy">
-          <SafeImage src={media?.crest_url ?? ""} alt={club.name} kind="crest" className="crest-xl" eager />
+          <SafeImage src={media?.crest_url ?? ""} alt={club.name} kind="crest" className="crest-xl" eager width={72} height={72} />
           <p className="eyebrow">
             {club.league} · {countryLabel(club.country, locale)}
           </p>
@@ -50,6 +50,15 @@ export function ClubGuide({ club }: { club: Club }) {
           <span>/</span>
           <span>{club.name}</span>
         </p>
+
+        <section className="quick-answer">
+          <h2>{copy.quickAnswer}</h2>
+          <p>
+            {locale === "es"
+              ? `${club.name} vende entradas solo en el portal oficial ${club.official_ticket_url}. La venta general: ${club.general_sale_window.es} Membresía: ${club.membership_required.required ? "obligatoria" : "no obligatoria"}${club.membership_required.annual_cost_approx ? `; ${club.membership_required.annual_cost_approx}` : ""}. El rango a precio oficial es ${club.face_value_range_eur.normal_match} en partidos normales y ${club.face_value_range_eur.big_match} en partidos grandes.`
+              : `${club.name} tickets are sold only through the official portal at ${club.official_ticket_url}. General sale: ${club.general_sale_window.en} Membership: ${club.membership_required.required ? "required" : "not mandatory"}${club.membership_required.annual_cost_approx ? `; ${club.membership_required.annual_cost_approx}` : ""}. Face-value prices typically run ${club.face_value_range_eur.normal_match} for normal matches and ${club.face_value_range_eur.big_match} for big matches.`}
+          </p>
+        </section>
 
         <FixtureExplorer clubId={club.id} showStrip />
 
@@ -182,7 +191,7 @@ export function ClubGuide({ club }: { club: Club }) {
               const relatedMedia = getClubMedia(item.id);
               return (
                 <Link key={item.id} href={`/clubs/${item.id}`} className="related-chip">
-                  <SafeImage src={relatedMedia?.crest_url ?? ""} alt="" kind="crest" className="crest-sm" />
+                  <SafeImage src={relatedMedia?.crest_url ?? ""} alt="" kind="crest" className="crest-sm" width={22} height={22} />
                   {item.name}
                 </Link>
               );

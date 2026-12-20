@@ -5,6 +5,7 @@ import { LanguageProvider } from "@/components/LanguageProvider";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { affiliateConfig, travelpayoutsDriveScript } from "@/config/affiliates";
+import { canonicalUrl, ogImage } from "@/lib/seo";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -14,16 +15,33 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
+const defaultTitle = "FaceValueFC — Official face-value football tickets across Europe";
+const defaultDescription =
+  "Find real upcoming fixtures and the legal face-value ticket route for Europe’s top 25 clubs. Official portals only.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "FaceValueFC — Official face-value football tickets across Europe",
+    default: defaultTitle,
     template: "%s · FaceValueFC",
   },
-  description:
-    "Find real upcoming fixtures and the legal face-value ticket route for Europe’s top 25 clubs. Official portals only.",
+  description: defaultDescription,
   applicationName: "FaceValueFC",
-  alternates: { canonical: "/" },
+  alternates: { canonical: canonicalUrl("/") },
+  openGraph: {
+    type: "website",
+    siteName: "FaceValueFC",
+    url: "https://facevaluefc.com/",
+    title: defaultTitle,
+    description: defaultDescription,
+    images: [ogImage],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: defaultTitle,
+    description: defaultDescription,
+    images: [ogImage.url],
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -47,6 +65,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           data-no-defer="1"
           data-cmp-ab="2"
           dangerouslySetInnerHTML={{ __html: travelpayoutsDriveScript }}
+        />
+        <script
+          defer
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon='{"token": "7477e763f82a49a39d367505a36ece4b"}'
         />
       </head>
       <body className={jakarta.variable}>

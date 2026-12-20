@@ -20,6 +20,8 @@ export function CrestTicker() {
                 alt={club.name}
                 kind="crest"
                 className="crest-ticker-img"
+                width={24}
+                height={24}
               />
             </Link>
           );

@@ -322,6 +322,15 @@ img { max-width: 100%; display: block; }
 .club-hero h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); margin: 8px 0; }
 .club-guide-body { padding: 24px 0 64px; display: grid; gap: 24px; }
 .crumb { display: flex; gap: 8px; color: var(--muted); }
+.quick-answer {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+}
+.quick-answer h2 { margin: 0 0 8px; font-size: 1.15rem; }
+.quick-answer p { margin: 0; max-width: 72ch; }
+.show-all-fixtures { margin-top: 14px; }
 .facts-table { width: 100%; border-collapse: collapse; overflow: hidden; }
 .facts-table th, .facts-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .facts-table th { width: 32%; color: var(--muted); }

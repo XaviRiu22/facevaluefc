@@ -2034,8 +2034,8 @@
     {
       "id": "city-and-travel-dates",
       "rank": 1,
-      "query_pattern_en": "Visiting [City] on [Dates] — which football matches are on and can I get official tickets?",
-      "query_pattern_es": "Viajo a [Ciudad] en [Fechas]: ¿qué partidos hay y dónde consigo entradas oficiales?",
+      "query_pattern_en": "Which football matches are on while I visit a European city, and can I get official tickets?",
+      "query_pattern_es": "¿Qué partidos hay mientras visito una ciudad europea y dónde consigo entradas oficiales?",
       "observed_in": [
         "r/PremierLeague",
         "r/LaLiga",
@@ -2047,8 +2047,8 @@
     {
       "id": "specific-fixture-release-window",
       "rank": 2,
-      "query_pattern_en": "When do general sale tickets drop for [Home Team] vs [Away Team] on [Date], and do I need a membership?",
-      "query_pattern_es": "¿Cuándo sale la venta general para [Local] vs [Visitante] y hace falta hacerse socio/membresía?",
+      "query_pattern_en": "When do general sale tickets drop for a specific home match, and do I need a membership?",
+      "query_pattern_es": "¿Cuándo sale la venta general para un partido en casa y hace falta hacerse socio?",
       "observed_in": [
         "r/realmadrid",
         "r/PremierLeague",

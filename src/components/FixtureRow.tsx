@@ -33,11 +33,11 @@ export function FixtureRow({
       </span>
       <span className="fixture-teams">
         <span>
-          <SafeImage src={fixture.home_crest} alt="" kind="crest" className="crest-sm" />
+          <SafeImage src={fixture.home_crest} alt="" kind="crest" className="crest-sm" width={22} height={22} />
           {fixture.home_team}
         </span>
         <span>
-          <SafeImage src={fixture.away_crest} alt="" kind="crest" className="crest-sm" />
+          <SafeImage src={fixture.away_crest} alt="" kind="crest" className="crest-sm" width={22} height={22} />
           {fixture.away_team}
         </span>
       </span>

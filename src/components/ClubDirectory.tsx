@@ -12,9 +12,9 @@ import type { Club, IdCheckLevel, OddsLevel } from "@/lib/types";
 type SortKey = "name" | "league" | "city" | "capacity" | "odds" | "id";
 const idRank: Record<IdCheckLevel, number> = { standard: 0, moderate: 1, strict: 2 };
 
-export function ClubDirectory({ showTable = true }: { showTable?: boolean }) {
+export function ClubDirectory({ showTable = true, initialQuery = "" }: { showTable?: boolean; initialQuery?: string }) {
   const { locale, copy } = useLanguage();
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(initialQuery);
   const [league, setLeague] = useState("all");
   const [difficulty, setDifficulty] = useState<"all" | OddsLevel>("all");
   const [idCheck, setIdCheck] = useState<"all" | IdCheckLevel>("all");
@@ -91,10 +91,10 @@ export function ClubDirectory({ showTable = true }: { showTable?: boolean }) {
           const media = getClubMedia(club.id);
           return (
             <Link key={club.id} href={`/clubs/${club.id}`} className="club-photo-card">
-              <SafeImage src={media?.stadium_photo_url ?? ""} alt={club.stadium} className="club-photo" />
+              <SafeImage src={media?.stadium_photo_url ?? ""} alt={club.stadium} className="club-photo" width={1600} height={900} />
               <span className="club-photo-overlay" />
               <span className="club-photo-copy">
-                <SafeImage src={media?.crest_url ?? ""} alt="" kind="crest" className="crest-md" />
+                <SafeImage src={media?.crest_url ?? ""} alt="" kind="crest" className="crest-md" width={36} height={36} />
                 <strong>{club.name}</strong>
                 <em>
                   {club.city} · {club.stadium}
@@ -129,7 +129,7 @@ export function ClubDirectory({ showTable = true }: { showTable?: boolean }) {
                 <tr key={club.id}>
                   <td>
                     <Link href={`/clubs/${club.id}`} className="table-club">
-                      <SafeImage src={media?.crest_url ?? ""} alt="" kind="crest" className="crest-sm" />
+                      <SafeImage src={media?.crest_url ?? ""} alt="" kind="crest" className="crest-sm" width={22} height={22} />
                       {club.name}
                     </Link>
                   </td>
