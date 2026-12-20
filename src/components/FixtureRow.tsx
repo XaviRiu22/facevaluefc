@@ -1,0 +1,56 @@
+"use client";
+
+import { AccessPill } from "@/components/AccessPill";
+import { SafeImage } from "@/components/SafeImage";
+import { useLanguage } from "@/components/LanguageProvider";
+import { getClub } from "@/lib/clubs";
+import { formatFixtureDay, formatFixtureWhen, type Fixture } from "@/lib/media";
+import { accessStatus } from "@/lib/verdict";
+
+export function FixtureRow({
+  fixture,
+  selected,
+  onSelect,
+}: {
+  fixture: Fixture;
+  selected?: boolean;
+  onSelect: (fixture: Fixture) => void;
+}) {
+  const { locale, copy } = useLanguage();
+  const club = getClub(fixture.home_club_id);
+  const day = formatFixtureDay(fixture.date_iso, locale);
+  const access = club ? accessStatus(club, fixture.match_tier) : "hospitality";
+
+  return (
+    <button
+      type="button"
+      className={selected ? "fixture-row is-selected" : "fixture-row"}
+      onClick={() => onSelect(fixture)}
+    >
+      <span className="date-badge">
+        <strong>{day.day}</strong>
+        <em>{day.month}</em>
+      </span>
+      <span className="fixture-teams">
+        <span>
+          <SafeImage src={fixture.home_crest} alt="" kind="crest" className="crest-sm" />
+          {fixture.home_team}
+        </span>
+        <span>
+          <SafeImage src={fixture.away_crest} alt="" kind="crest" className="crest-sm" />
+          {fixture.away_team}
+        </span>
+      </span>
+      <span className="fixture-meta">
+        <strong>{fixture.competition}</strong>
+        <em>
+          {fixture.stadium} · {fixture.city}
+        </em>
+        <em>
+          {formatFixtureWhen(fixture.date_iso, locale)} {copy.utc}
+        </em>
+      </span>
+      <AccessPill access={access} locale={locale} />
+    </button>
+  );
+}

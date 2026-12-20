@@ -1,1 +1,42 @@
-# facevaluefc
+# FaceValueFC
+
+Independent bilingual guide to official face-value football tickets and matchday travel for Europe’s top 25 clubs.
+
+- Live site: [facevaluefc.com](https://facevaluefc.com)
+- Dataset: verified 20 December 2026, season 2026/27 (`src/data/clubs.json`)
+- English is the default language; Spanish is available from the header toggle
+
+This repository is a Next.js static export for Cloudflare Pages. `npm run build` writes the site to `out/`.
+
+## Local development
+
+```bash
+npm install
+npm run dev
+```
+
+## Cloudflare Pages
+
+- Build command: `npm run build`
+- Build output directory: `out`
+- Root directory: `/`
+- Production URL: `https://facevaluefc.com`
+
+Alert signups are validated in the browser and saved in `localStorage`. There is no server API on the static host.
+
+## Affiliate IDs
+
+Tracking values live in `src/config/affiliates.ts`:
+
+- GetYourGuide `partner_id=X0OJ6EH`
+- Travelpayouts Drive script `https://emrldtp.com/NjIxMzEx.js?t=621311`
+- P1 Travel UTM / partner id
+- Booking.com `aid`
+
+Official club ticket URLs always come from the verified dataset and are not rewritten.
+
+## Scripts
+
+- `npm run dev` — local server
+- `npm run build` — static export to `out/`
+- `npm start` — preview the static `out/` folder

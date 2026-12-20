@@ -1,0 +1,70 @@
+"use client";
+
+import Link from "next/link";
+import { useState } from "react";
+import { AlertSignup } from "@/components/AlertSignup";
+import { ClubDirectory } from "@/components/ClubDirectory";
+import { FixtureExplorer } from "@/components/FixtureExplorer";
+import { SafeImage } from "@/components/SafeImage";
+import { TripFinder } from "@/components/TripFinder";
+import { useLanguage } from "@/components/LanguageProvider";
+import { emptyFilters, forumIntents, media, type FixtureFilters } from "@/lib/media";
+
+export function HomePage() {
+  const { locale, copy } = useLanguage();
+  const [filters, setFilters] = useState<FixtureFilters>(emptyFilters());
+
+  return (
+    <main id="content">
+      <section className="hero">
+        <SafeImage src={media.hero_media.stadium_photo_url} alt={media.hero_media.caption} className="hero-img" eager />
+        <div className="hero-overlay" />
+        <div className="wrap hero-copy">
+          <p className="eyebrow">{copy.heroKicker}</p>
+          <h1>{copy.heroTitle}</h1>
+          <p>{copy.heroLead}</p>
+          <TripFinder
+            filters={filters}
+            onChange={setFilters}
+            compact
+            onSubmit={() => {
+              document.getElementById("fixture-dashboard")?.scrollIntoView({ behavior: "smooth" });
+            }}
+          />
+        </div>
+      </section>
+
+      <div className="wrap home-stack">
+        <FixtureExplorer filters={filters} onFiltersChange={setFilters} showFinder={false} />
+
+        <section className="intent-strip">
+          <div className="panel-head">
+            <div>
+              <h2>{copy.intentsTitle}</h2>
+              <p className="page-lead">{copy.intentsLead}</p>
+            </div>
+            <Link href="/scam-check">{copy.navScam}</Link>
+          </div>
+          <div className="intent-grid">
+            {forumIntents.map((intent) => (
+              <article key={intent.id} className="intent-card">
+                <p className="eyebrow">#{intent.rank}</p>
+                <h3>{locale === "es" ? intent.query_pattern_es : intent.query_pattern_en}</h3>
+                <p>{intent.real_user_pain}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="home-clubs">
+          <div className="panel-head">
+            <h2>{copy.directoryTitle}</h2>
+            <Link href="/clubs">{copy.navClubs}</Link>
+          </div>
+          <ClubDirectory showTable={false} />
+        </section>
+        <AlertSignup source="home" />
+      </div>
+    </main>
+  );
+}

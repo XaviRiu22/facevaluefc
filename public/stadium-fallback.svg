@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Stadium photo unavailable">
+  <rect width="1280" height="720" fill="#0F172A"/>
+  <rect x="180" y="160" width="920" height="400" rx="24" fill="#1E293B"/>
+  <ellipse cx="640" cy="360" rx="280" ry="120" fill="none" stroke="#84CC16" stroke-width="8"/>
+  <path d="M640 240v240M360 360h560" stroke="#84CC16" stroke-width="4"/>
+</svg>

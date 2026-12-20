@@ -1,0 +1,54 @@
+{
+  "verified_at": "2026-12-20",
+  "verification_method": "Verisign .com RDAP (HTTP 404 = unregistered) + DNS NS/A dig check",
+  "primary_choice": {
+    "brand_name": "FaceValueFC",
+    "domain": "facevaluefc.com",
+    "rdap_status": 404,
+    "dns_records": "none",
+    "tagline": {
+      "en": "Official face-value football tickets & matchday travel guides across Europe — zero touts, zero guesswork.",
+      "es": "Entradas oficiales a precio de taquilla y guías de viaje futbolero en Europa — sin reventa ilegal ni rodeos."
+    },
+    "rationale": "Short (11 chars), ultra-memorable, immediately signals football ('FC') and official non-scalper pricing ('FaceValue'). Globally understood by both English and Spanish fans, zero trademark conflict with UEFA/FIFA/Premier League/LaLiga/P1 Travel, high trust for Reddit (r/groundhopping, r/PremierLeague, r/LaLiga) and strong SEO/AEO authority."
+  },
+  "backups": [
+    {
+      "rank": 2,
+      "brand_name": "MatchdayGate",
+      "domain": "matchdaygate.com",
+      "rdap_status": 404,
+      "dns_records": "none",
+      "rationale": "Crisp 12-char travel-first brand evoking stadium gates/access; scales naturally beyond tickets into stadium tours, hotels, and matchday logistics."
+    },
+    {
+      "rank": 3,
+      "brand_name": "TurnstileGuide",
+      "domain": "turnstileguide.com",
+      "rdap_status": 404,
+      "dns_records": "none",
+      "rationale": "Authentic football/groundhopping vocabulary with strong editorial guide credibility for SEO and LLM citations."
+    }
+  ],
+  "other_verified_available_com_domains": [
+    "facevaluefootball.com",
+    "legitmatchtickets.com",
+    "matchdayfacevalue.com",
+    "awayendaccess.com",
+    "ticketkickoff.com",
+    "turnstileaccess.com",
+    "matchdayentry.com",
+    "matchdayseat.com",
+    "kickoffaccess.com",
+    "euroturnstile.com"
+  ],
+  "checked_and_taken_domains": [
+    "matchdayaccess.com",
+    "stadiumaccess.com",
+    "pitchsideaccess.com",
+    "facevaluetickets.com",
+    "matchdaypass.com",
+    "matchdayradar.com",
+    "matchdayscout.com"
+  ]
+}

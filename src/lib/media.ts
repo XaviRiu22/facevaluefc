@@ -1,0 +1,124 @@
+import mediaDataset from "@/data/media-and-fixtures.json";
+import type { Locale } from "@/lib/types";
+
+export type ClubMedia = {
+  club_id: string;
+  name: string;
+  stadium: string;
+  city: string;
+  crest_url: string;
+  stadium_photo_url: string;
+  stadium_photo_source: string;
+  stadium_photo_license: string;
+};
+
+export type Fixture = {
+  id: string;
+  home_club_id: string;
+  home_team: string;
+  home_crest: string;
+  away_team: string;
+  away_crest: string;
+  competition: string;
+  date_iso: string;
+  city: string;
+  stadium: string;
+  match_tier: "normal_league" | "big_derby" | "ucl_knockout";
+};
+
+export type ForumIntent = {
+  id: string;
+  rank: number;
+  query_pattern_en: string;
+  query_pattern_es: string;
+  observed_in: string[];
+  real_user_pain: string;
+  recommended_ui_flow: string;
+};
+
+export type MediaDataset = {
+  schema_version: string;
+  generated_at: string;
+  season: string;
+  date_window: { from: string; to: string };
+  hero_media: {
+    stadium_photo_url: string;
+    stadium_photo_source: string;
+    stadium_photo_license: string;
+    width: number;
+    height: number;
+    caption: string;
+  };
+  counts: Record<string, number>;
+  club_media: Record<string, ClubMedia>;
+  fixtures: Fixture[];
+  forum_intents: ForumIntent[];
+};
+
+export const media = mediaDataset as MediaDataset;
+export const fixtures = [...media.fixtures].sort((a, b) => a.date_iso.localeCompare(b.date_iso));
+export const clubMedia = media.club_media;
+export const forumIntents = media.forum_intents;
+export const fixtureCities = [...new Set(fixtures.map((fixture) => fixture.city))].sort();
+export const fixtureCompetitions = [...new Set(fixtures.map((fixture) => fixture.competition))].sort();
+
+export function getClubMedia(clubId: string): ClubMedia | undefined {
+  return clubMedia[clubId];
+}
+
+export function fixturesForClub(clubId: string): Fixture[] {
+  return fixtures.filter((fixture) => fixture.home_club_id === clubId);
+}
+
+export function getFixture(id: string): Fixture | undefined {
+  return fixtures.find((fixture) => fixture.id === id);
+}
+
+export function fixtureDate(fixture: Fixture): string {
+  return fixture.date_iso.slice(0, 10);
+}
+
+export type FixtureFilters = {
+  query: string;
+  city: string;
+  from: string;
+  to: string;
+  competition: string;
+  access: string;
+};
+
+export function emptyFilters(): FixtureFilters {
+  return {
+    query: "",
+    city: "all",
+    from: media.date_window.from,
+    to: media.date_window.to,
+    competition: "all",
+    access: "all",
+  };
+}
+
+export function formatFixtureWhen(iso: string, locale: Locale): string {
+  const date = new Date(iso);
+  return new Intl.DateTimeFormat(locale === "es" ? "es-ES" : "en-GB", {
+    weekday: "short",
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+    timeZone: "UTC",
+    hour12: false,
+  }).format(date);
+}
+
+export function formatFixtureDay(iso: string, locale: Locale): { day: string; month: string; weekday: string } {
+  const date = new Date(iso);
+  const fmt = (options: Intl.DateTimeFormatOptions) =>
+    new Intl.DateTimeFormat(locale === "es" ? "es-ES" : "en-GB", { ...options, timeZone: "UTC" }).format(date);
+  return {
+    day: fmt({ day: "2-digit" }),
+    month: fmt({ month: "short" }),
+    weekday: fmt({ weekday: "short" }),
+  };
+}

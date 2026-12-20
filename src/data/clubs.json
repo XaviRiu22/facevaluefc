@@ -1,0 +1,2207 @@
+{
+  "schema_version": "1.0",
+  "season": "2026/27",
+  "last_verified": "2026-12-20",
+  "total_clubs": 25,
+  "clubs": [
+    {
+      "id": "real-madrid",
+      "name": "Real Madrid",
+      "league": "LaLiga",
+      "country": "Spain",
+      "city": "Madrid",
+      "stadium": "Estadio Santiago Bernabéu",
+      "capacity": 81044,
+      "official_ticket_url": "https://www.realmadrid.com/en-US/tickets",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": "€35/year (Madridista Premium, optional for earlier access)",
+        "note": {
+          "en": "Not mandatory for general sale, but Madridista Premium (€35/yr) opens a 24–48h priority window before the public.",
+          "es": "No es obligatoria para venta general, pero Madridista Premium (35 €/año) da acceso prioritario 24–48 h antes que al público general."
+        }
+      },
+      "general_sale_window": {
+        "en": "Usually opens 3–5 days before kickoff (often 48–72h for high-demand games), after Socios and Madridista Premium windows.",
+        "es": "Suele abrir 3–5 días antes del partido (a menudo 48–72 h en duelos grandes), tras los plazos de Socios y Madridista Premium."
+      },
+      "id_check_strictness": {
+        "level": "standard",
+        "note": {
+          "en": "Mobile QR tickets are standard; ID is rarely checked at turnstiles unless a match is declared high-risk, though carry passport/ID.",
+          "es": "Entrada móvil con QR habitual; rara vez piden DNI en torno salvo partidos de alto riesgo, aunque conviene llevar identificación."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€55–€165",
+        "big_match": "€120–€350"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "moderate",
+          "reason": {
+            "en": "Mid-table LaLiga games release public seats in upper tiers 3–5 days before kickoff, plus last-minute season-ticket cesiones.",
+            "es": "En partidos normales de Liga salen entradas públicas en gradas altas 3–5 días antes y cesiones de abonados de última hora."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "El Clásico and Madrid Derby sell out almost entirely during Socio and Madridista Premium windows.",
+            "es": "El Clásico y el derbi madrileño se agotan casi por completo en las fases de Socios y Madridista Premium."
+          }
+        },
+        "ucl_knockout": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Knockout Champions League nights rarely leave general-sale inventory; official VIP/hospitality or authorized partners are the realistic legal route.",
+            "es": "Las eliminatorias de Champions apenas dejan cupo en venta general; la vía legal realista es VIP oficial o partner autorizado."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Lateral Este or Lateral Oeste (1st–3rd Amphitheatre) for central views away from the Fondo Sur ultras.",
+        "es": "Lateral Este u Oeste (1.º–3.º Anfiteatro) por su vista centrada y lejos de la grada de animación del Fondo Sur."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Many foreign credit cards fail 3D Secure on Real Madrid's checkout; have a backup Visa/Mastercard with app approval ready.",
+          "es": "Muchas tarjetas extranjeras fallan en el 3D Secure de la web; ten lista una Visa/Mastercard alternativa con aprobación en app."
+        },
+        {
+          "en": "LaLiga exact kickoff day and time are only confirmed 3–4 weeks in advance—book flexible weekend flights.",
+          "es": "El día y hora exactos de LaLiga se confirman solo 3–4 semanas antes; reserva vuelos flexibles para todo el fin de semana."
+        },
+        {
+          "en": "Avoid street touts around Paseo de la Castellana and unverified resale sites listing 'confirmed' seats months before official release.",
+          "es": "Evita revendedores en el Paseo de la Castellana y webs de reventa que venden entradas meses antes de que el club abra taquilla."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Madrid Metro Line 10 directly to Santiago Bernabéu station (exits right onto Paseo de la Castellana).",
+        "es": "Metro de Madrid Línea 10 directo a la estación Santiago Bernabéu (salida junto al Paseo de la Castellana)."
+      },
+      "pre_match_area": {
+        "en": "Calle Marceliano Santa María and Avenida de Brasil (classic pre-match bars 5–10 minutes from the stadium).",
+        "es": "Calle Marceliano Santa María y Avenida de Brasil (bares clásicos de previa a 5–10 minutos a pie del estadio)."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Tour Bernabéu (Museum & Panoramic Stadium View)",
+          "es": "Tour Bernabéu (Museo y vista panorámica del estadio)"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "fc-barcelona",
+      "name": "FC Barcelona",
+      "league": "LaLiga",
+      "country": "Spain",
+      "city": "Barcelona",
+      "stadium": "Spotify Camp Nou (partially reopened during renovation)",
+      "capacity": 62000,
+      "official_ticket_url": "https://www.fcbarcelona.com/en/tickets/football",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": "€39.99/year (Culers Premium, optional)",
+        "note": {
+          "en": "No membership required for general sale, though Culers Premium gives occasional priority windows and small discounts.",
+          "es": "No exige membresía para venta general, aunque Culers Premium ofrece algunas preventas y pequeños descuentos."
+        }
+      },
+      "general_sale_window": {
+        "en": "Basic/VIP tickets often appear weeks ahead, while standard face-value seats release in waves 1–2 weeks before kickoff; exact seats are assigned 24–48h prior.",
+        "es": "Las entradas suelen salir por oleadas 1–2 semanas antes del partido (VIP antes); la asignación exacta de asiento se envía 24–48 h antes."
+      },
+      "id_check_strictness": {
+        "level": "moderate",
+        "note": {
+          "en": "Tickets are nominative with full name; ID checks are strictly enforced for away fans and high-risk UCL/Clásico fixtures.",
+          "es": "Las entradas son nominativas; el control de DNI/pasaporte es estricto para afición visitante y partidos de alto riesgo (Clásico/Champions)."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€59–€175",
+        "big_match": "€140–€390"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "moderate",
+          "reason": {
+            "en": "Reduced ~62,000 capacity during the 2026/27 Spotify Camp Nou rebuild makes standard league games tighter than pre-renovation, but still buyable online.",
+            "es": "El aforo limitado a ~62.000 plazas durante las obras del Spotify Camp Nou en 2026/27 aprieta la oferta, pero siguen saliendo entradas online."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "El Clásico sells out fast under reduced capacity, leaving mainly VIP/Basic Plus or authorized travel packages.",
+            "es": "El Clásico se agota rapidísimo con el aforo reducido, quedando casi solo opciones VIP o agencias autorizadas."
+          }
+        },
+        "ucl_knockout": {
+          "level": "hard",
+          "reason": {
+            "en": "Socio priority takes most lower-priced seats; tourists usually face high dynamic pricing or need authorized hospitality.",
+            "es": "Los socios absorben las zonas más asequibles; el turista suele encontrar precios dinámicos altos o paquetes autorizados."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Lateral 1st or 2nd Tier (central sightlines, tourist-friendly atmosphere).",
+        "es": "Lateral 1.ª o 2.ª Grada (visibilidad centrada y ambiente muy cómodo para neutrales)."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Spotify Camp Nou is under active renovation through 2028 (~62,000 cap in 2026/27)—expect temporary access routes and upper-tier construction.",
+          "es": "El Spotify Camp Nou sigue en obras hasta 2028 (~62.000 plazas en 2026/27): prevé accesos provisionales y zonas en construcción."
+        },
+        {
+          "en": "Official 'Basic' tickets don't let you pick exact seat numbers at purchase; Barça emails your assigned seats 24–48 hours before kickoff.",
+          "es": "En entradas oficiales 'Basic' no eliges número exacto de asiento al comprar; el club te los asigna por email 24–48 h antes."
+        },
+        {
+          "en": "Wearing rival shirts (especially Real Madrid or away UCL teams) in home sections can result in denied entry.",
+          "es": "Llevar camisetas rivales (especialmente del Real Madrid o equipos visitantes en Champions) en grada local puede impedir el acceso."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Barcelona Metro Line 3 (Palau Reial or Les Corts) or Line 5 (Collblanc or Badal), plus Tram T1/T2/T3.",
+        "es": "Metro de Barcelona L3 (Palau Reial o Les Corts) o L5 (Collblanc o Badal), además del Tram T1/T2/T3."
+      },
+      "pre_match_area": {
+        "en": "Les Corts (Carrer de Galileu & Plaça de la Concòrdia) and Carrer de Sants for tapas and local bars.",
+        "es": "Barrio de Les Corts (Carrer de Galileu y Plaça de la Concòrdia) y Carrer de Sants para tapas y ambiente previo."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Barça Immersive Tour & Museum",
+          "es": "Barça Immersive Tour y Museo"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "atletico-madrid",
+      "name": "Atlético de Madrid",
+      "league": "LaLiga",
+      "country": "Spain",
+      "city": "Madrid",
+      "stadium": "Riyadh Air Metropolitano",
+      "capacity": 70460,
+      "official_ticket_url": "https://www.atleticodemadrid.com/listado-de-entradas",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": "€68/year (Socio No Abonado, optional)",
+        "note": {
+          "en": "No membership needed; general sale opens early for most matches, though Socios get 48h priority and discounts.",
+          "es": "No requiere membresía; la venta general abre con bastante antelación en la mayoría de partidos, aunque los socios tienen 48 h de prioridad."
+        }
+      },
+      "general_sale_window": {
+        "en": "Often opens 3–6 weeks in advance for standard LaLiga games; 1–2 weeks for Madrid Derby or Champions League.",
+        "es": "Suele abrir con 3–6 semanas de antelación en partidos normales de Liga; 1–2 semanas para el derbi o la Champions."
+      },
+      "id_check_strictness": {
+        "level": "standard",
+        "note": {
+          "en": "Digital QR entry is smooth; ID is checked primarily for away-end tickets and high-risk fixtures.",
+          "es": "Acceso ágil con QR móvil; el DNI se revisa sobre todo en zona visitante y partidos declarados de alto riesgo."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€35–€110",
+        "big_match": "€90–€240"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "easy",
+          "reason": {
+            "en": "Large 70k+ modern stadium with early public releases makes standard LaLiga games very accessible at face value.",
+            "es": "Su gran aforo de más de 70.000 plazas y venta anticipada hacen que los partidos normales de Liga sean muy accesibles."
+          }
+        },
+        "big_derby": {
+          "level": "hard",
+          "reason": {
+            "en": "Matches vs Real Madrid and Barcelona sell out quickly once public sale opens, leaving high-tier or VIP seats.",
+            "es": "Los duelos ante Real Madrid y Barça se agotan muy rápido al abrirse al público general."
+          }
+        },
+        "ucl_knockout": {
+          "level": "hard",
+          "reason": {
+            "en": "Strong socio take-up in Champions League knockouts; book the hour general sale opens or use authorized packages.",
+            "es": "Alta demanda de socios en eliminatorias de Champions; hay que comprar nada más abrir venta general o usar partner oficial."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Lateral Este (Grada Media or Alta) for great sightlines and distance from the intense Fondo Sur.",
+        "es": "Lateral Este (Grada Media o Alta) por su visibilidad excelente y ambiente más tranquilo que el Fondo Sur."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "The stadium is far east of central Madrid (~35–40 min by Metro); leave early and expect crowded Line 7 trains after full time.",
+          "es": "El estadio está al este de Madrid (~35–40 min en metro); sal con margen y cuenta con aglomeraciones en la L7 al finalizar."
+        },
+        {
+          "en": "Avoid buying Fondo Sur (Grada de Animación) tickets as a neutral tourist—it is standing-heavy and strictly home ultras.",
+          "es": "Evita comprar en Fondo Sur (Grada de Animación) si vas como neutral: es zona de ultras locales de pie todo el partido."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Madrid Metro Line 7 to Estadio Metropolitano (closest), or Line 5 to Canillejas (15-min walk).",
+        "es": "Metro de Madrid L7 hasta Estadio Metropolitano (la más cercana) o L5 hasta Canillejas (15 min a pie)."
+      },
+      "pre_match_area": {
+        "en": "Avenida de Arcentales fan plaza right outside the stadium, or tapas bars around Las Rosas / Canillejas.",
+        "es": "Fan zone de la Avenida de Arcentales junto al estadio o bares de tapas en Las Rosas y Canillejas."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Atleti Tour & Museum (Riyadh Air Metropolitano)",
+          "es": "Atleti Tour y Museo (Riyadh Air Metropolitano)"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "sevilla-fc",
+      "name": "Sevilla FC",
+      "league": "LaLiga",
+      "country": "Spain",
+      "city": "Seville",
+      "stadium": "Estadio Ramón Sánchez-Pizjuán",
+      "capacity": 43883,
+      "official_ticket_url": "https://entradas.sevillafc.es/",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": null,
+        "note": {
+          "en": "No membership required; general public can purchase directly online for virtually all home fixtures.",
+          "es": "No requiere membresía; el público general puede comprar online directamente para casi todos los partidos."
+        }
+      },
+      "general_sale_window": {
+        "en": "Typically opens 2–4 weeks before kickoff on Sevilla's official portal.",
+        "es": "Suele abrir 2–4 semanas antes del partido en el portal oficial del Sevilla FC."
+      },
+      "id_check_strictness": {
+        "level": "standard",
+        "note": {
+          "en": "Standard QR scan at gates; strict ID check applies mainly to El Gran Derbi (vs Betis) and away-end tickets.",
+          "es": "Escaneo QR estándar en tornos; el control estricto de DNI aplica sobre todo en El Gran Derbi y zona visitante."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€30–€95",
+        "big_match": "€80–€195"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "easy",
+          "reason": {
+            "en": "Regular LaLiga matches almost always have official face-value tickets available online up to matchday.",
+            "es": "Los partidos normales de Liga casi siempre tienen entradas oficiales disponibles hasta el mismo día."
+          }
+        },
+        "big_derby": {
+          "level": "hard",
+          "reason": {
+            "en": "El Gran Derbi vs Real Betis is one of Spain's fiercest sellouts; remaining public seats are pricey and go fast.",
+            "es": "El Gran Derbi ante el Betis se agota rapidísimo y las pocas plazas públicas salen a precio elevado."
+          }
+        },
+        "ucl_knockout": {
+          "level": "moderate",
+          "reason": {
+            "en": "Big European knockout nights see strong local demand, though early online buyers can usually secure upper-tier seats.",
+            "es": "Las grandes noches europeas tienen alta demanda local, pero comprando pronto online suelen encontrarse entradas."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Fondo (central east stand) or Preferencia for great views and classic Nervión atmosphere away from Gol Norte ultras.",
+        "es": "Fondo (grada este) o Preferencia por su visibilidad y ambiente clásico de Nervión lejos de los ultras de Gol Norte."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Never wear Real Betis green/white anywhere near Nervión on matchday, even for non-derby fixtures.",
+          "es": "No lleves nunca prendas verdiblancas del Betis por Nervión en día de partido, ni siquiera si no es derbi."
+        },
+        {
+          "en": "Sun exposure in Fondo is intense for afternoon matches in spring/autumn—bring sunglasses and a cap.",
+          "es": "El sol da de lleno en Fondo en partidos de tarde en primavera u otoño; lleva gafas de sol y gorra."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Seville Metro Line 1 to Nervión station (2-minute walk) or Santa Justa high-speed train station (12-minute walk).",
+        "es": "Metro de Sevilla L1 hasta Nervión (a 2 min a pie) o estación de AVE Santa Justa (a 12 min caminando)."
+      },
+      "pre_match_area": {
+        "en": "Nervión neighborhood bars along Calle Eduardo Dato and Avenida Luis de Morales.",
+        "es": "Bares del barrio de Nervión en Calle Eduardo Dato y Avenida Luis de Morales."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Sevilla FC Stadium Tour & History Experience",
+          "es": "Sevilla FC Stadium Tour y Experiencia Histórica"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "real-betis",
+      "name": "Real Betis",
+      "league": "LaLiga",
+      "country": "Spain",
+      "city": "Seville",
+      "stadium": "Estadio de La Cartuja (temporary home during Benito Villamarín rebuild)",
+      "capacity": 70000,
+      "official_ticket_url": "https://en.realbetisbalompie.es/tickets/",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": null,
+        "note": {
+          "en": "No membership needed for general sale; Betis sells remaining inventory directly online after season-ticket holders.",
+          "es": "No requiere membresía para venta general; el Betis vende online el aforo disponible tras los abonados."
+        }
+      },
+      "general_sale_window": {
+        "en": "Usually opens 1–3 weeks before kickoff via the official Real Betis ticket portal.",
+        "es": "Suele abrir 1–3 semanas antes del partido en el portal oficial del Real Betis."
+      },
+      "id_check_strictness": {
+        "level": "standard",
+        "note": {
+          "en": "Standard mobile ticket scan; ID verification is enforced for El Gran Derbi and high-risk fixtures.",
+          "es": "Escaneo móvil estándar; verificación estricta de DNI en El Gran Derbi y partidos de alto riesgo."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€30–€95",
+        "big_match": "€75–€190"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "easy",
+          "reason": {
+            "en": "Playing at the ~70,000-seat Estadio de La Cartuja in 2026/27 gives extra public capacity for regular LaLiga fixtures.",
+            "es": "Jugar en el Estadio de La Cartuja (~70.000 plazas) en 2026/27 aporta más disponibilidad pública en partidos normales."
+          }
+        },
+        "big_derby": {
+          "level": "hard",
+          "reason": {
+            "en": "El Gran Derbi vs Sevilla FC and visits from Real Madrid/Barça sell fast even with La Cartuja's larger capacity.",
+            "es": "El Gran Derbi contra el Sevilla y las visitas de Madrid/Barça vuelan incluso con el mayor aforo de La Cartuja."
+          }
+        },
+        "ucl_knockout": {
+          "level": "moderate",
+          "reason": {
+            "en": "Major European knockout nights draw huge Bético crowds, though general sale usually opens with seats available if you act promptly.",
+            "es": "Las noches europeas llenan de béticos el estadio, aunque suele haber cupo en venta general si compras el primer día."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Preferencia or Fondo central tiers for the clearest sightlines at La Cartuja.",
+        "es": "Preferencia o Fondo en anillos centrales para la mejor visibilidad en La Cartuja."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Important 2026/27 update: Real Betis is playing home games at Estadio de La Cartuja—NOT Benito Villamarín (which is under reconstruction).",
+          "es": "Aviso importante 2026/27: el Betis juega en el Estadio de La Cartuja, NO en el Benito Villamarín (en plena reconstrucción)."
+        },
+        {
+          "en": "La Cartuja sits on an island northwest of central Seville; post-match taxis/buses bottleneck badly, so use Cercanías C2 or plan a 25-min walk to Triana/Alameda.",
+          "es": "La Cartuja está en la isla al noroeste; tras el partido hay colapsos de taxi/bus, así que usa Cercanías C2 o camina 25 min hacia Alameda/Triana."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Renfe Cercanías Line C2 from Santa Justa to Estadio Olímpico station, or TUSSAM special matchday shuttle buses (C1/C2).",
+        "es": "Renfe Cercanías C2 desde Santa Justa hasta Estadio Olímpico, o autobuses lanzadera especiales de TUSSAM (C1/C2)."
+      },
+      "pre_match_area": {
+        "en": "Alameda de Hércules or Triana (great bars before crossing the river to Isla de la Cartuja).",
+        "es": "Alameda de Hércules o Triana (excelente ambiente de bares antes de cruzar el río hacia la Isla de la Cartuja)."
+      },
+      "has_stadium_tour": {
+        "available": false,
+        "tour_name": {
+          "en": "Benito Villamarín Tour paused during stadium reconstruction",
+          "es": "Tour del Benito Villamarín pausado por las obras de reconstrucción"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "athletic-club",
+      "name": "Athletic Club",
+      "league": "LaLiga",
+      "country": "Spain",
+      "city": "Bilbao",
+      "stadium": "Estadio de San Mamés",
+      "capacity": 53331,
+      "official_ticket_url": "https://www.athletic-club.eus/en/tickets",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": "€50/year (Club Athletic, optional priority)",
+        "note": {
+          "en": "No membership required for general sale, though Club Athletic members get priority access before the public.",
+          "es": "No exige membresía para venta general, pero los miembros de Club Athletic acceden antes que el público general."
+        }
+      },
+      "general_sale_window": {
+        "en": "Usually opens 1–2 weeks before kickoff (earlier for VIP San Mamés BAT tickets).",
+        "es": "Suele abrir 1–2 semanas antes del partido (antes para entradas VIP San Mamés BAT)."
+      },
+      "id_check_strictness": {
+        "level": "standard",
+        "note": {
+          "en": "Smooth digital QR turnstiles; ID checks mainly for away section and Basque Derby high-risk protocols.",
+          "es": "Tornos rápidos con QR digital; control de DNI principalmente en sector visitante y derbi vasco."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€40–€115",
+        "big_match": "€90–€210"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "moderate",
+          "reason": {
+            "en": "High season-ticket base (~44k socios), so standard games sell well, but official general-sale tickets are usually obtainable if booked early.",
+            "es": "Tiene ~44.000 socios y gran asistencia, pero comprando al abrir la venta general suelen conseguirse entradas oficiales."
+          }
+        },
+        "big_derby": {
+          "level": "hard",
+          "reason": {
+            "en": "Basque Derby vs Real Sociedad and visits from Real Madrid/Barça sell out very fast.",
+            "es": "El derbi vasco contra la Real Sociedad y las visitas de Madrid/Barça se agotan en horas."
+          }
+        },
+        "ucl_knockout": {
+          "level": "very_hard",
+          "reason": {
+            "en": "European knockout nights at San Mamés are electric and largely absorbed by Socios and Club Athletic members.",
+            "es": "Las noches europeas en San Mamés son eléctricas y casi todo el aforo se queda entre socios y Club Athletic."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Tribuna Principal or Tribuna Este (central tiers) for phenomenal acoustics and sightlines.",
+        "es": "Tribuna Principal o Tribuna Este (zonas centrales) para disfrutar de la acústica y la vista."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Avoid Tribuna Norte Baja (Herri Harmaila)—it is Athletic's intense standing singing section.",
+          "es": "Evita la Tribuna Norte Baja (Herri Harmaila): es la grada de animación de pie."
+        },
+        {
+          "en": "Bilbao rains frequently even outside winter; upper rows are well covered, but front rows of lower tiers can get wet.",
+          "es": "En Bilbao llueve a menudo; las gradas altas están muy cubiertas, pero las primeras filas bajas pueden mojarse."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Bilbao Metro Lines 1 & 2, Tram, or Cercanías directly to San Mamés station (next to the stadium).",
+        "es": "Metro de Bilbao L1 y L2, Tranvía o Cercanías directo a la estación intermodal de San Mamés."
+      },
+      "pre_match_area": {
+        "en": "Calle Licenciado Poza ('Pozas')—one of Europe's best pre-match pintxos and bar streets, leading straight to San Mamés.",
+        "es": "Calle Licenciado Poza ('Pozas'): una de las mejores calles de pintxos y previa futbolera de Europa, directa al estadio."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "AC Museoa & San Mamés Stadium Tour",
+          "es": "AC Museoa y Tour de San Mamés"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "valencia-cf",
+      "name": "Valencia CF",
+      "league": "LaLiga",
+      "country": "Spain",
+      "city": "Valencia",
+      "stadium": "Estadio de Mestalla",
+      "capacity": 49430,
+      "official_ticket_url": "https://www.valenciacf.com/entradas",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": null,
+        "note": {
+          "en": "No membership needed; tickets are open to the general public directly on Valencia CF's official site.",
+          "es": "No exige membresía; las entradas salen directamente al público general en la web oficial del Valencia CF."
+        }
+      },
+      "general_sale_window": {
+        "en": "Usually opens 2–4 weeks before kickoff on valenciacf.com/entradas.",
+        "es": "Suele abrir 2–4 semanas antes del partido en valenciacf.com/entradas."
+      },
+      "id_check_strictness": {
+        "level": "standard",
+        "note": {
+          "en": "Standard digital QR entry; ID checks mostly limited to away-sector fans and high-risk fixtures.",
+          "es": "Entrada estándar con QR móvil; el control de DNI se limita sobre todo a zona visitante y partidos de alto riesgo."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€25–€90",
+        "big_match": "€70–€180"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "easy",
+          "reason": {
+            "en": "Iconic steep-tiered Mestalla regularly has official face-value tickets available right up to matchday for normal games.",
+            "es": "El icónico Mestalla suele tener entradas oficiales a precio de taquilla hasta el mismo día en partidos normales."
+          }
+        },
+        "big_derby": {
+          "level": "moderate",
+          "reason": {
+            "en": "Visits from Real Madrid, Barcelona, and Villarreal (Derby de la Comunitat) sell out near matchday—buy 1–2 weeks out.",
+            "es": "Las visitas de Real Madrid, Barça y Villarreal se agotan cerca del partido; conviene comprar 1–2 semanas antes."
+          }
+        },
+        "ucl_knockout": {
+          "level": "moderate",
+          "reason": {
+            "en": "If Valencia qualifies for European knockouts, Mestalla packs out, but general-sale windows remain accessible early.",
+            "es": "En noches europeas Mestalla se llena, pero suele haber buena oportunidad comprando al abrir taquilla."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Grada Central / Anfiteatro or Tribuna for iconic steep-angle views over the pitch.",
+        "es": "Grada Central / Anfiteatro o Tribuna para disfrutar de las famosas gradas empinadas de Mestalla."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Mestalla's upper tiers (Grada de la Mar / Gol Alto) are notoriously steep—avoid top rows if you dislike heights.",
+          "es": "Las gradas altas de Mestalla son muy empinadas; evita las últimas filas si tienes vértigo."
+        },
+        {
+          "en": "Valencia is still playing at historic Mestalla in 2026/27 (Nou Mestalla is not yet open)—ignore outdated maps pointing elsewhere.",
+          "es": "El Valencia sigue jugando en el histórico Mestalla en 2026/27 (el Nou Mestalla aún no está abierto)."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Metrovalencia Lines 5 & 7 to Aragón station (3-min walk) or Lines 3 & 9 to Facultats.",
+        "es": "Metrovalencia L5 y L7 hasta Aragón (a 3 min a pie) o L3 y L9 hasta Facultats."
+      },
+      "pre_match_area": {
+        "en": "Avenida de Aragón and Plaza de la Afición (lively bars right beside the stadium).",
+        "es": "Avenida de Aragón y Plaza de la Afición (bares muy animados junto al estadio)."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Mestalla Forever Tour",
+          "es": "Mestalla Forever Tour"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "real-sociedad",
+      "name": "Real Sociedad",
+      "league": "LaLiga",
+      "country": "Spain",
+      "city": "San Sebastián",
+      "stadium": "Estadio de Anoeta (Reale Arena)",
+      "capacity": 39313,
+      "official_ticket_url": "https://entradas.realsociedad.eus/",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": null,
+        "note": {
+          "en": "No membership needed; general sale opens online for almost all LaLiga fixtures.",
+          "es": "No requiere membresía; la venta general se abre online para casi todos los partidos de Liga."
+        }
+      },
+      "general_sale_window": {
+        "en": "Usually opens 2–3 weeks before kickoff via entradas.realsociedad.eus.",
+        "es": "Suele abrir 2–3 semanas antes del partido en entradas.realsociedad.eus."
+      },
+      "id_check_strictness": {
+        "level": "standard",
+        "note": {
+          "en": "Standard QR ticket scan; ID checks enforced for away section and Basque Derby vs Athletic Club.",
+          "es": "Escaneo QR habitual; control de DNI en zona visitante y derbi vasco contra el Athletic."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€30–€95",
+        "big_match": "€80–€185"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "easy",
+          "reason": {
+            "en": "Even with a loyal ~37k socio base, season-ticket seat releases and general sale make standard LaLiga games very doable.",
+            "es": "Pese a su gran masa de socios (~37.000), las cesiones y la venta general permiten conseguir entrada en partidos normales."
+          }
+        },
+        "big_derby": {
+          "level": "hard",
+          "reason": {
+            "en": "The Basque Derby vs Athletic Club and Real Madrid/Barça visits sell out quickly due to the compact ~39k capacity.",
+            "es": "El derbi vasco ante el Athletic y las visitas de Madrid/Barça se agotan rápido por el aforo compacto de ~39.000 plazas."
+          }
+        },
+        "ucl_knockout": {
+          "level": "hard",
+          "reason": {
+            "en": "European knockout nights pack Anoeta; secure seats the moment general sale opens.",
+            "es": "Las eliminatorias europeas llenan Anoeta; hay que comprar en cuanto se abra el plazo público."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Tribuna Principal or Tribuna Este (central tiers) away from the Aitor Zabaleta singing stand (Fondo Sur).",
+        "es": "Tribuna Principal o Tribuna Este (zonas centrales), lejos de la grada de animación Aitor Zabaleta (Fondo Sur)."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Do not book Fondo Sur Baja (Aitor Zabaleta stand) as a neutral visitor—it is the dedicated home ultras section.",
+          "es": "No compres en Fondo Sur Baja (Grada Aitor Zabaleta) si eres neutral: es el sector de animación local."
+        },
+        {
+          "en": "San Sebastián hotels surge on weekend matchdays; book accommodation early or stay in Gros/Amara.",
+          "es": "Los hoteles en San Sebastián suben mucho los fines de semana de partido; reserva pronto o busca por Amara/Gros."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Euskotren (Topo) directly to Anoeta station (2 minutes from the stadium) or 25-minute flat walk from La Concha / Centro.",
+        "es": "Euskotren (Topo) directo a la estación de Anoeta (a 2 min del estadio) o paseo llano de 25 min desde el Centro."
+      },
+      "pre_match_area": {
+        "en": "Amara neighborhood (Plaza de los Soldados / Avenida de Madrid) or pintxos in Parte Vieja before taking the Topo.",
+        "es": "Barrio de Amara (junto al estadio) o pintxos en la Parte Vieja antes de coger el Topo."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Reale Arena (Anoeta) Tour & Real100 Museum",
+          "es": "Tour Reale Arena (Anoeta) y Museo Real100"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "arsenal",
+      "name": "Arsenal",
+      "league": "Premier League",
+      "country": "England",
+      "city": "London",
+      "stadium": "Emirates Stadium",
+      "capacity": 60704,
+      "official_ticket_url": "https://www.arsenal.com/tickets",
+      "membership_required": {
+        "required": true,
+        "annual_cost_approx": "£38/year (~€45, Red Membership)",
+        "note": {
+          "en": "Mandatory for Premier League games: Red Membership (£38/yr) gives access to the match ballot and the official Ticket Exchange.",
+          "es": "Obligatoria para Premier League: Red Membership (38 £/año) da acceso al sorteo (ballot) y al Ticket Exchange oficial."
+        }
+      },
+      "general_sale_window": {
+        "en": "Ballot only for members ~6 weeks before kickoff; Premier League matches almost never reach general sale. Official Ticket Exchange opens to ballot entrants.",
+        "es": "Solo sorteo para socios ~6 semanas antes; la Premier casi nunca llega a venta general. El Ticket Exchange oficial abre para participantes del sorteo."
+      },
+      "id_check_strictness": {
+        "level": "moderate",
+        "note": {
+          "en": "NFC digital pass in Apple/Google Wallet tied to your membership account; screenshots do not work and transfers are restricted.",
+          "es": "Pase digital NFC en Apple/Google Wallet vinculado a tu cuenta de socio; las capturas de pantalla no funcionan."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€38–€115",
+        "big_match": "€95–€198"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "hard",
+          "reason": {
+            "en": "Red ballot success rates are low (~10–15%), though persistent refreshing on the official Ticket Exchange in the final 48h can land single seats.",
+            "es": "La probabilidad del sorteo Red es baja (~10–15 %), aunque refrescando el Ticket Exchange en las últimas 48 h suelen salir entradas sueltas."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "North London Derby (Spurs) and visits from Liverpool/Man City are virtually impossible without official Club Level hospitality or authorized partners.",
+            "es": "El derbi del norte de Londres y duelos ante Liverpool/City son casi imposibles sin hospitality oficial o partner autorizado."
+          }
+        },
+        "ucl_knockout": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Category A+ pricing (up to £168) and massive member demand mean ballot odds are tiny; authorized hospitality is the reliable legal route.",
+            "es": "Precios Categoría A+ (hasta 168 £) y demanda altísima de socios; la vía legal fiable es hospitality autorizado."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "East Stand or West Stand Upper Tier (or Club Level hospitality) for superb central views.",
+        "es": "East Stand o West Stand Upper Tier (o Club Level) para vistas centradas excelentes."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Reselling UK football tickets on unauthorized sites (StubHub/Viagogo) is illegal under UK law and NFC passes are frequently cancelled.",
+          "es": "Revender entradas de fútbol en Reino Unido fuera de canales oficiales es ilegal y los pases NFC suelen bloquearse."
+        },
+        {
+          "en": "Each person attending needs their own Red Membership to enter the ballot together as a group.",
+          "es": "Cada asistente necesita su propia Red Membership para apuntarse juntos al sorteo."
+        },
+        {
+          "en": "Arsenal Tube station gets huge post-match queues; walking 10–12 min to Highbury & Islington or Finsbury Park is often faster.",
+          "es": "La estación de metro Arsenal colapsa tras el partido; caminar 10–12 min a Highbury & Islington o Finsbury Park suele ser más rápido."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "London Underground Piccadilly Line (Arsenal or Holloway Road) or Victoria Line / Overground (Highbury & Islington).",
+        "es": "Metro de Londres Piccadilly Line (Arsenal o Holloway Road) o Victoria Line / Overground (Highbury & Islington)."
+      },
+      "pre_match_area": {
+        "en": "Holloway Road and Highbury Park (classic pubs like The Tollington and The Twelve Pins).",
+        "es": "Holloway Road y Highbury Park (pubs míticos como The Tollington o The Twelve Pins)."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Emirates Stadium Tour & Arsenal Museum",
+          "es": "Tour del Emirates Stadium y Museo del Arsenal"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "liverpool",
+      "name": "Liverpool",
+      "league": "Premier League",
+      "country": "England",
+      "city": "Liverpool",
+      "stadium": "Anfield",
+      "capacity": 61276,
+      "official_ticket_url": "https://www.liverpoolfc.com/tickets",
+      "membership_required": {
+        "required": true,
+        "annual_cost_approx": "£42.99/year (~€51, All Red Full Membership)",
+        "note": {
+          "en": "Mandatory: All Red Membership (£42.99/yr) is required to enter twice-yearly member ballots, and big games also require prior match credits.",
+          "es": "Obligatoria: All Red Membership (42,99 £/año) para entrar en los sorteos semestrales; los partidos grandes exigen además créditos previos."
+        }
+      },
+      "general_sale_window": {
+        "en": "No general sale for Premier League games. Members enter bulk ballots in July (first half) and November (second half), plus additional member sales 1–2 weeks prior.",
+        "es": "Sin venta general en Premier League. Los socios entran en sorteos masivos en julio y noviembre, más ventas adicionales 1–2 semanas antes."
+      },
+      "id_check_strictness": {
+        "level": "strict",
+        "note": {
+          "en": "NFC mobile passes are strictly bound to the member's phone; LFC actively cancels tout-resold passes and conducts random ID checks.",
+          "es": "Pases móviles NFC ligados estrictamente al teléfono del socio; el club cancela pases de reventa y hace controles aleatorios de ID."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€48–€75",
+        "big_match": "€55–€85"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Even lower-tier league games sell out to members via ballot; tourists without credits realistically rely on official LFC Hospitality or authorized partners.",
+            "es": "Incluso los partidos menores se agotan en el sorteo de socios; sin créditos previos, la vía realista es hospitality oficial o partner autorizado."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Matches vs Man Utd, Everton, Arsenal, and Man City require 4–13+ prior season credits just to enter the member sale.",
+            "es": "Los duelos ante Man Utd, Everton, Arsenal o City exigen 4–13+ créditos previos solo para poder optar a compra."
+          }
+        },
+        "ucl_knockout": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Restricted to Auto Cup Scheme and high-credit members; official hospitality is the only reliable legal option for visitors.",
+            "es": "Reservado al Auto Cup Scheme y socios con muchos créditos; el hospitality oficial es la única opción legal fiable."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Main Stand or Anfield Road Stand (hospitality/upper tiers); never book The Kop unless you are a die-hard Liverpool supporter.",
+        "es": "Main Stand o Anfield Road Stand; no compres en The Kop salvo que seas aficionado acérrimo del Liverpool."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Anfield is one of Europe's #1 targets for fake ticket scams—never buy PDFs or 'shared logins' from social media or unauthorized resellers.",
+          "es": "Anfield es uno de los mayores focos de estafas de Europa: nunca compres PDFs ni 'cuentas prestadas' en redes o reventa no oficial."
+        },
+        {
+          "en": "Official face value is among the cheapest in the Premier League (£9–£62.75), which is why demand massively outstrips supply.",
+          "es": "El precio oficial es de los más baratos de la Premier (9–62,75 £), motivo por el cual la demanda multiplica la oferta."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Matchday 917 Express Bus from Commutation Row (near Lime Street station), or Merseyrail to Sandhills + Soccerbus.",
+        "es": "Autobús exprés 917 desde Commutation Row (cerca de Lime Street) o tren Merseyrail a Sandhills + Soccerbus."
+      },
+      "pre_match_area": {
+        "en": "Walton Breck Road (The Sandon, The Park, The Albert pubs right outside Anfield) or Liverpool city centre before taking the 917 bus.",
+        "es": "Walton Breck Road (pubs míticos como The Sandon o The Albert junto a Anfield) o el centro de Liverpool antes del bus 917."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "LFC Stadium Tour & Museum",
+          "es": "Tour del Estadio de Anfield y Museo del LFC"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "manchester-city",
+      "name": "Manchester City",
+      "league": "Premier League",
+      "country": "England",
+      "city": "Manchester",
+      "stadium": "Etihad Stadium",
+      "capacity": 53400,
+      "official_ticket_url": "https://www.mancity.com/tickets/mens",
+      "membership_required": {
+        "required": true,
+        "annual_cost_approx": "£38/year (~€45, Matchday Membership)",
+        "note": {
+          "en": "Matchday Membership (£38/yr) is required for almost all Premier League matches; some domestic cup or midweek games occasionally reach general sale.",
+          "es": "La Matchday Membership (38 £/año) es necesaria para casi toda la Premier; solo algunos partidos de copa o entre semana llegan a venta general."
+        }
+      },
+      "general_sale_window": {
+        "en": "Bulk member sale opens in July for most of the season, with Ticket Exchange seats releasing 1–3 weeks before each match.",
+        "es": "La gran venta para socios abre en julio, con asientos del Ticket Exchange liberándose 1–3 semanas antes de cada partido."
+      },
+      "id_check_strictness": {
+        "level": "moderate",
+        "note": {
+          "en": "Mobile NFC passes in Apple/Google Wallet are mandatory; strict home-only policy in home stands.",
+          "es": "Pases móviles NFC obligatorios en Apple/Google Wallet; política estricta de solo afición local en gradas locales."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€35–€85",
+        "big_match": "€75–€115"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "moderate",
+          "reason": {
+            "en": "With a Matchday Membership (£38), lower-category league fixtures and official Ticket Exchange seats are genuinely attainable.",
+            "es": "Con la Matchday Membership (38 £), los partidos de categoría media/baja y el Ticket Exchange oficial son bastante alcanzables."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Manchester Derby (Man Utd), Liverpool, and Arsenal require prior purchase history/credits on top of membership.",
+            "es": "El derbi de Mánchester, Liverpool y Arsenal exigen historial previo de compras además de la membresía."
+          }
+        },
+        "ucl_knockout": {
+          "level": "hard",
+          "reason": {
+            "en": "Knockout UCL games prioritize Cup Scheme and high-history members; authorized packages are the safest backup.",
+            "es": "Las eliminatorias de Champions priorizan abonados con historial; los paquetes autorizados son la alternativa segura."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Colin Bell Stand or East Stand Level 2 (great central views and family-friendly atmosphere).",
+        "es": "Colin Bell Stand o East Stand Nivel 2 (excelentes vistas centradas y ambiente familiar)."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Remember the hidden £38 membership fee per person—a £30 ticket effectively costs £68 for a one-off tourist visit.",
+          "es": "Cuenta con el coste oculto de 38 £ de membresía por persona: una entrada de 30 £ acaba costando 68 £ en una visita puntual."
+        },
+        {
+          "en": "Metrolink tram queues at Etihad Campus after full time can exceed 45 minutes; walking 25 minutes back to Piccadilly is often quicker.",
+          "es": "Las colas del tranvía Metrolink al terminar pueden superar los 45 minutos; caminar 25 min hasta Piccadilly suele ser más rápido."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Metrolink Tram (Blue/Orange line) from Manchester Piccadilly to Etihad Campus (10 mins), or a 25-min signposted walk.",
+        "es": "Tranvía Metrolink desde Manchester Piccadilly hasta Etihad Campus (10 min) o paseo señalizado de 25 min."
+      },
+      "pre_match_area": {
+        "en": "Ancoats / Northern Quarter (great pubs and food before walking or hopping the tram) or City Square fan zone outside the stadium.",
+        "es": "Ancoats / Northern Quarter (bares y restaurantes antes de ir al estadio) o la fan zone City Square junto al Etihad."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Manchester City Stadium Tour",
+          "es": "Tour del Etihad Stadium (Manchester City)"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "manchester-united",
+      "name": "Manchester United",
+      "league": "Premier League",
+      "country": "England",
+      "city": "Manchester",
+      "stadium": "Old Trafford",
+      "capacity": 74310,
+      "official_ticket_url": "https://www.manutd.com/en/matches/tickets",
+      "membership_required": {
+        "required": true,
+        "annual_cost_approx": "£37.50/year (~€44, Official Membership)",
+        "note": {
+          "en": "Official Membership (£37.50/yr) is mandatory for Premier League home tickets; ballots apply to top fixtures.",
+          "es": "La Official Membership (37,50 £/año) es obligatoria para partidos de Premier; hay sorteos para los grandes duelos."
+        }
+      },
+      "general_sale_window": {
+        "en": "Initial member release in summer, followed by member-only Ticket Exchange releases 2–4 weeks before kickoff. Rarely reaches general sale.",
+        "es": "Lanzamiento inicial en verano para socios y reventa oficial (Ticket Exchange) 2–4 semanas antes. Casi nunca llega a venta general."
+      },
+      "id_check_strictness": {
+        "level": "moderate",
+        "note": {
+          "en": "NFC digital tickets delivered via the Man Utd app/wallet; screenshots are invalid and unauthorized transfers are blocked.",
+          "es": "Entradas digitales NFC vía app oficial; las capturas no sirven y las transferencias no autorizadas se bloquean."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€45–€85",
+        "big_match": "€75–€120"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "moderate",
+          "reason": {
+            "en": "Old Trafford's 74k capacity means Official Members who check the club portal/resale regularly can land tickets for mid-table games.",
+            "es": "Gracias a las 74.000 plazas de Old Trafford, los socios oficiales suelen conseguir entradas en partidos normales revisando la web."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Liverpool, Man City, and Arsenal are ballot-only for members with steep odds; official hospitality or P1 Travel packages are the realistic legal route.",
+            "es": "Liverpool, Man City y Arsenal son solo por sorteo con pocas plazas; hospitality oficial o P1 Travel son la opción legal realista."
+          }
+        },
+        "ucl_knockout": {
+          "level": "hard",
+          "reason": {
+            "en": "High season-ticket and member demand for European knockout nights; book official hospitality early if visiting.",
+            "es": "Demanda altísima de abonados y socios en eliminatorias europeas; conviene reservar hospitality oficial con tiempo."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Sir Alex Ferguson Stand (North) or Sir Bobby Charlton Stand (South) for classic central views away from Stretford End.",
+        "es": "Sir Alex Ferguson Stand (Norte) o Sir Bobby Charlton Stand (Sur) por su visibilidad centrada, fuera de Stretford End."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Old Trafford has heavy UK touting crackdowns—never buy from unverified resale sites or street sellers on Sir Matt Busby Way.",
+          "es": "Hay controles fuertes contra la reventa ilegal en Reino Unido: evita webs no autorizadas y vendedores en Sir Matt Busby Way."
+        },
+        {
+          "en": "Ticket forwarding is restricted to other Official Members—if travelling as a pair, both people need memberships.",
+          "es": "El traspaso oficial solo funciona entre socios registrados; si viajas en pareja, ambos necesitáis membresía."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Metrolink Tram from St Peter's Square / Piccadilly to Wharfside (5-min walk) or Old Trafford station (8-min walk).",
+        "es": "Tranvía Metrolink desde St Peter's Square / Piccadilly hasta Wharfside (5 min a pie) u Old Trafford (8 min)."
+      },
+      "pre_match_area": {
+        "en": "Salford Quays (bars & restaurants 10 min away) or The Bishop Blaize / Hotel Football near the stadium.",
+        "es": "Salford Quays (bares y restaurantes a 10 min) o The Bishop Blaize / Hotel Football junto al estadio."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Old Trafford Stadium Tour & Museum",
+          "es": "Tour de Old Trafford y Museo del Manchester United"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "chelsea",
+      "name": "Chelsea",
+      "league": "Premier League",
+      "country": "England",
+      "city": "London",
+      "stadium": "Stamford Bridge",
+      "capacity": 40341,
+      "official_ticket_url": "https://www.chelseafc.com/en/tickets/mens-tickets",
+      "membership_required": {
+        "required": true,
+        "annual_cost_approx": "£35–£40/year (~€42–€47, True Blue Membership)",
+        "note": {
+          "en": "Strict members-only rule for Premier League home games; True Blue Membership is required, plus loyalty points for top fixtures.",
+          "es": "Regla estricta solo para socios en Premier League: exige True Blue Membership y puntos de fidelidad en partidos grandes."
+        }
+      },
+      "general_sale_window": {
+        "en": "League tickets do not reach general sale. Member sales open ~4–6 weeks before kickoff, followed by the official Ticket Exchange for members.",
+        "es": "La Premier no llega a venta general. Las ventas para socios abren 4–6 semanas antes, seguidas del Ticket Exchange oficial."
+      },
+      "id_check_strictness": {
+        "level": "moderate",
+        "note": {
+          "en": "Digital mobile tickets via Chelsea app; club enforces strict anti-touting checks and home-fan dress code in home stands.",
+          "es": "Entradas digitales vía app del Chelsea; controles estrictos contra la reventa y prohibición de colores visitantes en gradas locales."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€33–€82",
+        "big_match": "€70–€95"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "hard",
+          "reason": {
+            "en": "Stamford Bridge's compact ~40k capacity means even standard games sell out in minutes in the virtual member queue.",
+            "es": "El aforo reducido (~40.000 plazas) hace que incluso los partidos normales se agoten en minutos en la cola virtual de socios."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Arsenal, Tottenham, Liverpool, and Man Utd require loyalty points that new tourist members will not have; use official Club Chelsea hospitality or P1 Travel.",
+            "es": "Arsenal, Spurs, Liverpool y Man Utd exigen puntos de fidelidad; para turistas la vía legal es Club Chelsea hospitality o P1 Travel."
+          }
+        },
+        "ucl_knockout": {
+          "level": "very_hard",
+          "reason": {
+            "en": "High loyalty-point thresholds for big European nights; official hospitality packages are the reliable legal path.",
+            "es": "Umbrales altos de puntos en noches europeas; los paquetes oficiales de hospitality son la ruta legal fiable."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "East Stand Upper or West Stand Upper (central views; Westview hospitality is especially popular with international visitors).",
+        "es": "East Stand Upper o West Stand Upper (buena visibilidad; el hospitality Westview es muy popular entre viajeros)."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Fulham Broadway Tube station closes or holds long queues immediately after full time—walk 15 min to Earl's Court or West Brompton.",
+          "es": "El metro Fulham Broadway suele cerrar temporalmente o acumular colas tras el partido; camina 15 min a Earl's Court o West Brompton."
+        },
+        {
+          "en": "One ticket per True Blue Membership in initial sales—you cannot buy 2+ seats on a single membership.",
+          "es": "Solo 1 entrada por cada True Blue Membership en la venta inicial; no puedes comprar varias plazas con una sola cuenta."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "London Underground District Line to Fulham Broadway (3-min walk), or Overground/District to West Brompton (15-min walk).",
+        "es": "Metro de Londres District Line hasta Fulham Broadway (3 min a pie) o West Brompton (15 min)."
+      },
+      "pre_match_area": {
+        "en": "Fulham Road & North End Road (The Butcher's Hook, The Chelsea Pensioner, and cafés in Fulham/Parsons Green).",
+        "es": "Fulham Road y North End Road (pubs como The Butcher's Hook o The Chelsea Pensioner)."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Chelsea FC Stadium Tour & Museum",
+          "es": "Tour de Stamford Bridge y Museo del Chelsea"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "tottenham-hotspur",
+      "name": "Tottenham Hotspur",
+      "league": "Premier League",
+      "country": "England",
+      "city": "London",
+      "stadium": "Tottenham Hotspur Stadium",
+      "capacity": 62850,
+      "official_ticket_url": "https://www.tottenhamhotspur.com/tickets/mens-home-tickets/",
+      "membership_required": {
+        "required": true,
+        "annual_cost_approx": "£45/year (~€53, One Hotspur Membership)",
+        "note": {
+          "en": "One Hotspur Membership (£45/yr) is effectively mandatory for Premier League matches; club states league games are not expected to reach general sale.",
+          "es": "One Hotspur Membership (45 £/año) es prácticamente obligatoria para la Premier; el club avisa de que no suele haber venta general."
+        }
+      },
+      "general_sale_window": {
+        "en": "Member sales open in scheduled windows 6–8 weeks ahead; official Ticket Exchange opens to One Hotspur members once sold out.",
+        "es": "Las ventanas para socios abren 6–8 semanas antes; al agotarse, se abre el Ticket Exchange oficial para miembros One Hotspur."
+      },
+      "id_check_strictness": {
+        "level": "moderate",
+        "note": {
+          "en": "NFC digital pass in Apple/Google Wallet required for entry; strict home-fan rules in home stands.",
+          "es": "Pase digital NFC obligatorio en Apple/Google Wallet; control estricto de afición local en gradas locales."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€45–€95",
+        "big_match": "€85–€130"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "moderate",
+          "reason": {
+            "en": "At 62,850 seats, One Hotspur members can reliably find Category B/C league tickets via the member window or official Ticket Exchange.",
+            "es": "Con 62.850 plazas, los socios One Hotspur suelen encontrar entradas en partidos de Categoría B/C o en el Ticket Exchange oficial."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "North London Derby (Arsenal) and Chelsea sell out immediately to One Hotspur+ members; official Travel Club/P1 Travel packages are the legal alternative.",
+            "es": "Arsenal y Chelsea se agotan al instante entre socios One Hotspur+; los paquetes oficiales (P1 Travel) son la alternativa legal."
+          }
+        },
+        "ucl_knockout": {
+          "level": "hard",
+          "reason": {
+            "en": "Strong member demand for European knockouts; early member access or official hospitality is needed.",
+            "es": "Fuerte demanda de socios en eliminatorias europeas; se necesita acceso temprano de socio o hospitality oficial."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "East Stand or West Stand (Levels 2–5) for world-class sightlines and amenities.",
+        "es": "East Stand o West Stand (Niveles 2–5) con visibilidad espectacular e instalaciones modernas."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "The stadium is completely cashless (card/mobile pay only inside for food, drink, and merch).",
+          "es": "El estadio es 100 % sin efectivo (solo tarjeta o pago móvil en bares y tiendas)."
+        },
+        {
+          "en": "White Hart Lane Overground station has long post-match queues; walking 20 min to Seven Sisters (Victoria Line) is usually faster.",
+          "es": "La estación White Hart Lane acumula colas tras el partido; caminar 20 min a Seven Sisters (Victoria Line) suele ser más ágil."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "London Overground to White Hart Lane (5-min walk), Greater Anglia to Northumberland Park (10-min walk), or Victoria Line to Seven Sisters (20-min walk).",
+        "es": "Overground hasta White Hart Lane (5 min a pie), tren a Northumberland Park (10 min) o Victoria Line a Seven Sisters (20 min)."
+      },
+      "pre_match_area": {
+        "en": "Tottenham High Road (The Antwerp Arms, Beavertown Corner Pin) and the stadium's own Goal Line Bar / Market Place (opens 2h before kickoff).",
+        "es": "Tottenham High Road (pubs como The Antwerp Arms) y la zona gastronómica interior del propio estadio (abre 2 h antes)."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Tottenham Hotspur Stadium Tour & Dare Skywalk",
+          "es": "Tour del Tottenham Hotspur Stadium y Dare Skywalk"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "newcastle-united",
+      "name": "Newcastle United",
+      "league": "Premier League",
+      "country": "England",
+      "city": "Newcastle upon Tyne",
+      "stadium": "St James' Park",
+      "capacity": 52305,
+      "official_ticket_url": "https://www.newcastleunited.com/en/tickets",
+      "membership_required": {
+        "required": true,
+        "annual_cost_approx": "£37/year (~€44, Mags Membership)",
+        "note": {
+          "en": "Mags or Mags+ Membership is required to enter the home match ballot; league games do not reach general sale.",
+          "es": "Exige membresía Mags o Mags+ para entrar en el sorteo de entradas; los partidos de Premier no llegan a venta general."
+        }
+      },
+      "general_sale_window": {
+        "en": "Members-only ballot opens ~4–5 weeks before kickoff; unsuccessful ballot entrants get access to member resale/returns.",
+        "es": "Sorteo exclusivo para socios 4–5 semanas antes del partido; los no agraciados pueden optar a devoluciones en la reventa oficial."
+      },
+      "id_check_strictness": {
+        "level": "moderate",
+        "note": {
+          "en": "NFC digital wallet tickets tied to Mags account; club enforces strict anti-touting monitoring.",
+          "es": "Entradas digitales NFC vinculadas a la cuenta Mags; fuerte vigilancia contra la reventa no autorizada."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€45–€85",
+        "big_match": "€65–€105"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "hard",
+          "reason": {
+            "en": "Every home Premier League match sells out via ballot due to intense local demand; tourists without luck in the ballot need official hospitality.",
+            "es": "Todos los partidos en casa se agotan por sorteo por la enorme afición local; sin suerte en el sorteo hace falta hospitality oficial."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Tyne-Wear Derby (Sunderland) and visits from Liverpool/Arsenal/Man Utd are massively oversubscribed in the ballot.",
+            "es": "El derbi ante el Sunderland y las visitas de Liverpool, Arsenal o Man Utd tienen una demanda desbordada."
+          }
+        },
+        "ucl_knockout": {
+          "level": "very_hard",
+          "reason": {
+            "en": "European nights under the lights at St James' Park are bucket-list sellouts; official hospitality packages are the reliable legal option.",
+            "es": "Las noches europeas en St James' Park se agotan al instante; el hospitality oficial es la vía legal fiable."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Milburn Stand or Leazes Stand (central/hospitality areas) for sweeping views over the pitch and city.",
+        "es": "Milburn Stand o Leazes Stand (zonas centrales/hospitality) por sus vistas al campo y a la ciudad."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Beware of fake 'Mags account rentals' sold on X/Facebook—Newcastle aggressively cancels shared NFC passes.",
+          "es": "Cuidado con alquileres falsos de cuentas Mags en redes sociales: el club cancela los pases NFC compartidos."
+        },
+        {
+          "en": "St James' Park is famously exposed to cold North East wind in upper tiers (Level 7)—dress warmly from October to April.",
+          "es": "Las gradas altas (Nivel 7) están muy expuestas al viento frío del noreste; lleva abrigo de octubre a abril."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Tyne & Wear Metro to St James' station (2-min walk) or a 10-minute uphill walk directly from Newcastle Central Station.",
+        "es": "Metro Tyne & Wear hasta St James' (2 min) o paseo de 10 min cuesta arriba desde Newcastle Central Station."
+      },
+      "pre_match_area": {
+        "en": "Strawberry Place (The Strawberry pub right across from the Gallowgate End) and Grey Street / Bigg Market in the city centre.",
+        "es": "Strawberry Place (el mítico pub The Strawberry frente a Gallowgate End) y el centro de Newcastle (Grey Street)."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "St James' Park Stadium Tour & Rooftop Walk",
+          "es": "Tour de St James' Park y Paseo por la Cubierta"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "aston-villa",
+      "name": "Aston Villa",
+      "league": "Premier League",
+      "country": "England",
+      "city": "Birmingham",
+      "stadium": "Villa Park",
+      "capacity": 42918,
+      "official_ticket_url": "https://tickets.avfc.co.uk/",
+      "membership_required": {
+        "required": true,
+        "annual_cost_approx": "£40/year (~€47, Claret Membership)",
+        "note": {
+          "en": "Claret Membership is needed for priority access to Premier League games; occasional lower-demand fixtures reach limited general sale.",
+          "es": "La Claret Membership es necesaria para acceso prioritario en Premier; solo algunos partidos menores llegan a venta general limitada."
+        }
+      },
+      "general_sale_window": {
+        "en": "Member sales open ~4–5 weeks before kickoff; remaining seats (if any) open to general sale ~2–3 weeks prior.",
+        "es": "La venta para socios abre 4–5 semanas antes; si sobran plazas, pasan a venta general 2–3 semanas antes."
+      },
+      "id_check_strictness": {
+        "level": "moderate",
+        "note": {
+          "en": "Digital mobile tickets via Wallet; away colors strictly banned in home sections.",
+          "es": "Entradas digitales móviles en Wallet; prohibidos los colores visitantes en gradas locales."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€55–€95",
+        "big_match": "€75–€115"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "moderate",
+          "reason": {
+            "en": "Claret Members have a realistic shot at mid-table Premier League games if buying on the member release morning.",
+            "es": "Los miembros Claret tienen opciones reales en partidos normales comprando el primer día de ventana."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Matches vs Arsenal, Liverpool, Man Utd, and Wolves require prior booking history on top of membership.",
+            "es": "Los duelos ante Arsenal, Liverpool, Man Utd o Wolves exigen historial previo además de membresía."
+          }
+        },
+        "ucl_knockout": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Villa Park's ~43k capacity sells out instantly for big European nights; official hospitality or P1 Travel packages are the safest legal route.",
+            "es": "Las ~43.000 plazas de Villa Park vuelan en noches europeas; hospitality oficial o P1 Travel son la vía legal segura."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Trinity Road Stand (Upper or Lower) for classic sightlines away from the raucous Holte End.",
+        "es": "Trinity Road Stand por su visibilidad clásica y ambiente más relajado que Holte End."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Villa Park's face-value prices are among the steeper ones outside London (£61–£86.50+ for major games), so budget accordingly.",
+          "es": "Los precios de taquilla de Villa Park son de los más altos fuera de Londres (61–86,50 £+ en partidos grandes)."
+        },
+        {
+          "en": "Witton and Aston train stations get heavily congested post-match; expect 30–40 min queues back to Birmingham New Street.",
+          "es": "Las estaciones de Witton y Aston se congestionan mucho tras el partido; prevé 30–40 min de espera hacia Birmingham New Street."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "West Midlands Railway from Birmingham New Street to Witton (5-min walk) or Aston station (15-min walk).",
+        "es": "Tren West Midlands Railway desde Birmingham New Street hasta Witton (5 min a pie) o Aston (15 min)."
+      },
+      "pre_match_area": {
+        "en": "Birmingham city centre (Colmore Row / Digbeth) before the 10-min train, or The Holte Pub right next to Villa Park.",
+        "es": "Centro de Birmingham antes del tren de 10 min, o The Holte Pub junto a Villa Park."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Villa Park Stadium Tour",
+          "es": "Tour de Villa Park (Aston Villa)"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "ac-milan",
+      "name": "AC Milan",
+      "league": "Serie A",
+      "country": "Italy",
+      "city": "Milan",
+      "stadium": "Stadio Giuseppe Meazza (San Siro)",
+      "capacity": 75817,
+      "official_ticket_url": "https://booking.acmilan.com/en/",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": "€20/4 years (CRN Card, optional for priority/resale)",
+        "note": {
+          "en": "No membership needed for general sale, though a CRN (Cuore Rossonero) card gives priority windows for big games and derby access.",
+          "es": "No exige membresía para venta general, aunque la tarjeta CRN (Cuore Rossonero) da acceso prioritario en derbis y partidos grandes."
+        }
+      },
+      "general_sale_window": {
+        "en": "Usually opens 2–4 weeks before kickoff after Season Ticket and CRN Card priority phases.",
+        "es": "Suele abrir 2–4 semanas antes del partido tras las fases de abonados y titulares de tarjeta CRN."
+      },
+      "id_check_strictness": {
+        "level": "strict",
+        "note": {
+          "en": "Italian law requires nominative tickets: your physical passport or EU national ID MUST exactly match the full name and DOB on your ticket at the gate.",
+          "es": "La ley italiana exige entradas nominativas: tu pasaporte o DNI físico DEBE coincidir exactamente con el nombre y fecha de nacimiento de la entrada."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€25–€115",
+        "big_match": "€65–€260"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "easy",
+          "reason": {
+            "en": "San Siro's huge ~75.8k capacity means official general-sale tickets are very accessible for standard Serie A matches.",
+            "es": "El enorme aforo de San Siro (~75.800 plazas) hace muy fácil conseguir entradas oficiales en partidos normales de Serie A."
+          }
+        },
+        "big_derby": {
+          "level": "hard",
+          "reason": {
+            "en": "Derby della Madonnina (Inter) and Juventus sell fast during CRN/member phases; tourists often need CRN early or authorized partners.",
+            "es": "El derbi contra el Inter y la Juventus se agotan rápido en preventa; sin tarjeta CRN conviene usar partner oficial."
+          }
+        },
+        "ucl_knockout": {
+          "level": "hard",
+          "reason": {
+            "en": "Season-ticket and CRN phases absorb most lower tiers, leaving limited upper-tier public seats or hospitality.",
+            "es": "Abonados y socios CRN copan los anillos bajos, dejando pocas plazas públicas en tercer anillo o hospitality."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Primo or Secondo Anello Rosso/Arancio (1st or 2nd tier central) for iconic San Siro views away from Curva Sud.",
+        "es": "Primo o Secondo Anello Rosso/Arancio (anillos centrales) para disfrutar de San Siro lejos de la Curva Sud."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Forget your physical passport/ID and you WILL be refused entry—photos of passports on phones are often rejected by stewards.",
+          "es": "Si olvidas el pasaporte o DNI físico te denegarán la entrada: las fotos del documento en el móvil suelen ser rechazadas."
+        },
+        {
+          "en": "Avoid Secondo Anello Blu (Curva Sud) unless you want intense standing ultras atmosphere.",
+          "es": "Evita el Secondo Anello Blu (Curva Sud) si buscas ver el partido sentado y tranquilo."
+        },
+        {
+          "en": "Double-check whether AC Milan or Inter is the home team—the Derby home club controls ticketing.",
+          "es": "Comprueba siempre si el local es AC Milan o Inter: el equipo local gestiona toda la taquilla del derbi."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Milan Metro M5 (Lilac Line) directly to San Siro Stadio station (steps from the gates).",
+        "es": "Metro de Milán M5 (Línea Lila) directo a la estación San Siro Stadio (a pocos metros de las puertas)."
+      },
+      "pre_match_area": {
+        "en": "Piazzale Angelo Moratti (street panini & beer trucks outside San Siro) or Navigli / Porta Garibaldi before taking M5.",
+        "es": "Piazzale Angelo Moratti (puestos de panini y cerveza junto al estadio) o Navigli / Porta Garibaldi antes de coger la M5."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "San Siro Stadium & Museum Tour (plus Casa Milan Museum)",
+          "es": "Tour del Estadio San Siro y Museo (más Museo Casa Milan)"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "inter-milan",
+      "name": "Inter Milan",
+      "league": "Serie A",
+      "country": "Italy",
+      "city": "Milan",
+      "stadium": "Stadio Giuseppe Meazza (San Siro)",
+      "capacity": 75817,
+      "official_ticket_url": "https://www.inter.it/en/tickets",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": "€15/10 years (Siamo Noi Card, optional for priority)",
+        "note": {
+          "en": "No membership required for general sale, though Siamo Noi cardholders and Inter Club members get early windows for top matches.",
+          "es": "No exige membresía para venta general, pero la tarjeta Siamo Noi e Inter Club dan preventa en partidos grandes."
+        }
+      },
+      "general_sale_window": {
+        "en": "Usually opens 2–4 weeks before kickoff on inter.it/en/tickets after season-ticket and Siamo Noi phases.",
+        "es": "Suele abrir 2–4 semanas antes del partido en inter.it/en/tickets tras las fases de abonados y Siamo Noi."
+      },
+      "id_check_strictness": {
+        "level": "strict",
+        "note": {
+          "en": "Strict Italian nominative ticket law: physical passport or EU ID matching ticket name and birth date is checked at turnstiles.",
+          "es": "Ley italiana estricta de entradas nominativas: exigen pasaporte o DNI físico idéntico al nombre y fecha de nacimiento del billete."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€25–€120",
+        "big_match": "€65–€260"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "easy",
+          "reason": {
+            "en": "High capacity (~75.8k) makes regular Serie A fixtures easy to buy directly from inter.it at face value.",
+            "es": "El gran aforo (~75.800) hace fácil comprar entradas oficiales en inter.it para partidos normales de Serie A."
+          }
+        },
+        "big_derby": {
+          "level": "hard",
+          "reason": {
+            "en": "Derby della Madonnina and Derby d'Italia (Juventus) sell out rapidly in priority windows; official travel packages are a reliable backup.",
+            "es": "Los duelos ante AC Milan y Juventus se agotan rápido en preventa; los paquetes oficiales son una buena alternativa."
+          }
+        },
+        "ucl_knockout": {
+          "level": "hard",
+          "reason": {
+            "en": "High demand from season-ticket holders; upper-tier general sale seats vanish within hours of opening.",
+            "es": "Alta demanda de abonados; las pocas plazas públicas del tercer anillo desaparecen en horas."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Primo or Secondo Anello Rosso/Arancio (central tiers) away from Curva Nord (Secondo Anello Verde).",
+        "es": "Primo o Secondo Anello Rosso/Arancio (zonas centrales), evitando la Curva Nord (Secondo Anello Verde)."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Bring your original physical passport or EU ID—name mismatches or phone photos can get you turned away at San Siro.",
+          "es": "Lleva tu pasaporte o DNI físico original: cualquier error en el nombre o enseñar una foto puede dejarte fuera."
+        },
+        {
+          "en": "Avoid Secondo Anello Verde (Curva Nord) as a neutral tourist—it is Inter's hardcore ultras end.",
+          "es": "Evita el Secondo Anello Verde (Curva Nord) si vas como neutral: es el fondo ultra del Inter."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Milan Metro M5 (Lilac Line) to San Siro Stadio, or Tram 16 from Duomo directly to the stadium.",
+        "es": "Metro M5 (Línea Lila) hasta San Siro Stadio, o Tranvía 16 desde el Duomo directo al estadio."
+      },
+      "pre_match_area": {
+        "en": "Piazzale Angelo Moratti outside the stadium, or Isola / Corso Como before hopping on Metro M5.",
+        "es": "Piazzale Angelo Moratti junto al estadio, o los barrios de Isola / Corso Como antes de tomar la M5."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "San Siro Stadium & Museum Tour",
+          "es": "Tour del Estadio San Siro y Museo"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "juventus",
+      "name": "Juventus",
+      "league": "Serie A",
+      "country": "Italy",
+      "city": "Turin",
+      "stadium": "Allianz Stadium",
+      "capacity": 41507,
+      "official_ticket_url": "https://www.juventus.com/en/tickets/standard/first-team-men/",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": "€50–€75/year (Juventus Membership, optional priority)",
+        "note": {
+          "en": "Not mandatory for general sale, but Juventus Membership or Juventus Card gives priority access that is often decisive for big matches.",
+          "es": "No es obligatoria para venta general, pero Juventus Membership o Juventus Card dan prioridad decisiva en partidos grandes."
+        }
+      },
+      "general_sale_window": {
+        "en": "Typically opens 2–4 weeks before kickoff after J1897 and Black & White Member priority phases.",
+        "es": "Suele abrir 2–4 semanas antes del partido tras las fases prioritarias de socios J1897 y Black & White."
+      },
+      "id_check_strictness": {
+        "level": "strict",
+        "note": {
+          "en": "Strict Italian nominative rules: physical passport/ID matching ticket details is checked before turnstiles.",
+          "es": "Normativa italiana estricta: control de pasaporte o DNI físico coincidente con los datos de la entrada."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€35–€125",
+        "big_match": "€75–€230"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "moderate",
+          "reason": {
+            "en": "Compact 41.5k capacity means games sell solidly, but standard Serie A matches usually reach general sale with seats available.",
+            "es": "Su aforo compacto (41.500) se llena bien, pero los partidos normales de Serie A suelen llegar a venta general."
+          }
+        },
+        "big_derby": {
+          "level": "hard",
+          "reason": {
+            "en": "Inter, AC Milan, Napoli, and Derby della Mole (Torino) often sell out during member phases.",
+            "es": "Inter, AC Milan, Napoli y el derbi de Turín suelen agotarse durante las fases de socios."
+          }
+        },
+        "ucl_knockout": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Small stadium capacity makes Champions League knockouts tough without membership or official hospitality.",
+            "es": "El aforo reducido hace difíciles las eliminatorias de Champions sin membresía o hospitality oficial."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Tribuna Est Centrale or Tribuna Ovest (great close-to-the-pitch sightlines in a modern arena).",
+        "es": "Tribuna Est Centrale o Tribuna Ovest (excelente visibilidad muy cerca del césped)."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "You must create a free Juventus.com account and enter exact passport details at checkout—name changes are restricted.",
+          "es": "Debes crear cuenta en Juventus.com e introducir tus datos exactos de pasaporte al comprar; los cambios de nombre están restringidos."
+        },
+        {
+          "en": "Allianz Stadium is on the northern edge of Turin (~35–40 min by tram/bus from Porta Nuova)—plan transit early.",
+          "es": "El Allianz Stadium está al norte de Turín (~35–40 min en tranvía/bus desde Porta Nuova); sal con tiempo."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "GTT Tram 9b (matchday shuttle from Bernini Metro station) or Bus 72 from central Turin / Porta Susa.",
+        "es": "Tranvía especial 9b en día de partido desde el metro Bernini, o autobús 72 desde el centro / Porta Susa."
+      },
+      "pre_match_area": {
+        "en": "Area12 Shopping Center & J|Village right next to the stadium, or aperitivo in central Turin (Piazza Vittorio Veneto) before heading north.",
+        "es": "Area12 y J|Village junto al estadio, o aperitivo en el centro de Turín (Piazza Vittorio Veneto) antes de subir."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Juventus Museum & Allianz Stadium Tour",
+          "es": "Museo de la Juventus y Tour del Allianz Stadium"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "as-roma",
+      "name": "AS Roma",
+      "league": "Serie A",
+      "country": "Italy",
+      "city": "Rome",
+      "stadium": "Stadio Olimpico",
+      "capacity": 70634,
+      "official_ticket_url": "https://www.asroma.com/en/tickets/",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": null,
+        "note": {
+          "en": "No membership needed; AS Roma sells general-sale tickets directly online for almost all Serie A fixtures.",
+          "es": "No requiere membresía; la Roma vende directamente al público general online en casi todos los partidos."
+        }
+      },
+      "general_sale_window": {
+        "en": "Usually opens 3–6 weeks before kickoff on asroma.com/en/tickets/ (sometimes even earlier for standard games).",
+        "es": "Suele abrir 3–6 semanas antes del partido en asroma.com/en/tickets/ (a veces incluso antes)."
+      },
+      "id_check_strictness": {
+        "level": "strict",
+        "note": {
+          "en": "Strict Italian nominative ID check at the outer security perimeter—carry your physical passport or EU ID.",
+          "es": "Control estricto de pasaporte o DNI físico en el perímetro exterior por normativa italiana de entradas nominativas."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€25–€110",
+        "big_match": "€60–€210"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "easy",
+          "reason": {
+            "en": "Despite Roma's passionate 60k+ home crowds, booking 2–3 weeks ahead on asroma.com reliably secures great face-value seats.",
+            "es": "Pese a llenar más de 60.000 plazas, comprando 2–3 semanas antes en asroma.com se consiguen buenas entradas a precio oficial."
+          }
+        },
+        "big_derby": {
+          "level": "hard",
+          "reason": {
+            "en": "Derby della Capitale (vs Lazio) is one of Europe's fiercest sellouts—buy the day general sale opens or via authorized partners.",
+            "es": "El Derby della Capitale (contra la Lazio) se agota rapidísimo; compra el primer día de taquilla o mediante partner oficial."
+          }
+        },
+        "ucl_knockout": {
+          "level": "hard",
+          "reason": {
+            "en": "Big European knockout nights pack the Olimpico; early online purchase is essential.",
+            "es": "Las grandes noches europeas llenan el Olímpico; es clave comprar nada más abrir la venta."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Tribuna Tevere (especially Tevere Parterre or Top) or Tribuna Monte Mario for the best views over the running track.",
+        "es": "Tribuna Tevere o Tribuna Monte Mario por ser las gradas con mejor visibilidad sobre la pista de atletismo."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Do not book Curva Sud as a neutral tourist—it is AS Roma's legendary ultras section with intense flags and smoke.",
+          "es": "No compres en Curva Sud si vas como neutral: es el mítico fondo ultra de la Roma."
+        },
+        {
+          "en": "Stadio Olimpico has no direct Metro station—allow 40–50 minutes via Tram 2 from Flaminio or bus from Ottaviano, and expect slow exits.",
+          "es": "El Olímpico no tiene parada directa de metro; calcula 40–50 min en Tranvía 2 desde Flaminio o bus desde Ottaviano."
+        },
+        {
+          "en": "Physical passport/ID is mandatory at security checkpoints; digital photos on your phone are regularly rejected.",
+          "es": "El pasaporte o DNI físico es obligatorio en el control; las fotos en el móvil suelen ser rechazadas."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Rome Metro Line A to Flaminio, then Tram 2 to Piazza Mancini (10-min walk across Ponte Duca d'Aosta).",
+        "es": "Metro de Roma Línea A hasta Flaminio y luego Tranvía 2 hasta Piazza Mancini (10 min a pie cruzando el puente)."
+      },
+      "pre_match_area": {
+        "en": "Ponte Milvio (lively Roman bars and pizzerias 15 min on foot from the Olimpico) or Prati.",
+        "es": "Ponte Milvio (bares y pizzerías muy animados a 15 min a pie del estadio) o el barrio de Prati."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Stadio Olimpico Tour",
+          "es": "Tour del Stadio Olimpico"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "napoli",
+      "name": "SSC Napoli",
+      "league": "Serie A",
+      "country": "Italy",
+      "city": "Naples",
+      "stadium": "Stadio Diego Armando Maradona",
+      "capacity": 54726,
+      "official_ticket_url": "https://sscnapoli.ticketone.it/catalog",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": "€20/3 years (Fidelity Card, strongly recommended)",
+        "note": {
+          "en": "General sale exists for most games, but a Napoli Fidelity Card (€20/3 yrs, usable immediately online) unlocks priority phases before tickets sell out.",
+          "es": "Hay venta general en muchos partidos, pero la Fidelity Card (20 €/3 años, válida al instante online) abre la preventa antes de que se agoten."
+        }
+      },
+      "general_sale_window": {
+        "en": "Typically opens 7–14 days before kickoff on TicketOne (sscnapoli.ticketone.it) after Season Ticket and Fidelity Card phases.",
+        "es": "Suele abrir 7–14 días antes en TicketOne (sscnapoli.ticketone.it) tras las fases de abonados y Fidelity Card."
+      },
+      "id_check_strictness": {
+        "level": "strict",
+        "note": {
+          "en": "Strict Italian nominative rules: physical passport/ID matching the TicketOne PDF/Passbook ticket is checked at gates.",
+          "es": "Normativa italiana estricta: control de pasaporte o DNI físico idéntico a los datos de la entrada de TicketOne."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€25–€115",
+        "big_match": "€55–€210"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "moderate",
+          "reason": {
+            "en": "TicketOne releases open to the public for regular games, though getting a €20 Fidelity Card makes securing good seats much easier.",
+            "es": "Salen entradas públicas en TicketOne para partidos normales, aunque sacar la Fidelity Card (20 €) facilita mucho conseguir buen sitio."
+          }
+        },
+        "big_derby": {
+          "level": "hard",
+          "reason": {
+            "en": "Juventus, Inter, AC Milan, and Roma often sell out during the Fidelity Card priority phase before general sale opens.",
+            "es": "Juventus, Inter, Milan y Roma suelen agotarse en la fase de Fidelity Card antes de la venta general."
+          }
+        },
+        "ucl_knockout": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Electric European nights at the Maradona sell out fast in priority windows; Fidelity Card or authorized partners are essential.",
+            "es": "Las noches europeas en el Maradona vuelan en preventa; hace falta Fidelity Card o partner autorizado."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Distinti Superiori (upper east stand) or Tribuna Posillipo for the best elevated view over the wide running track.",
+        "es": "Distinti Superiori o Tribuna Posillipo por su visibilidad elevada sobre la pista de atletismo."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Never book Lower Tiers (Inferiori) at the Maradona—the sightlines behind the running track and perimeter boards are poor; always pick Superiori.",
+          "es": "Evita los anillos inferiores (Inferiori) en el Maradona: la visión desde abajo tras la pista es mala; elige siempre Superiori."
+        },
+        {
+          "en": "Avoid Curva A and Curva B as a neutral visitor; they are passionate ultras sections with unassigned seating.",
+          "es": "Evita Curva A y Curva B si eres neutral: son fondos ultras sin respeto estricto al asiento asignado."
+        },
+        {
+          "en": "Carry your physical passport and double-check TicketOne's strict regional residency restrictions on high-risk games.",
+          "es": "Lleva pasaporte físico y revisa las posibles restricciones por residencia que impone la prefectura en partidos de alto riesgo."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Naples Metro Line 2 to Campi Flegrei station (5-min walk) or Cumana railway to Mostra station (5-min walk).",
+        "es": "Metro de Nápoles Línea 2 hasta Campi Flegrei (5 min a pie) o ferrocarril Cumana hasta Mostra (5 min)."
+      },
+      "pre_match_area": {
+        "en": "Fuorigrotta (Piazzale Tecchio right outside the stadium) or Quartieri Spagnoli / Chiaia before taking Metro Line 2.",
+        "es": "Fuorigrotta (Piazzale Tecchio junto al estadio) o Quartieri Spagnoli / Chiaia antes de tomar la Línea 2."
+      },
+      "has_stadium_tour": {
+        "available": false,
+        "tour_name": {
+          "en": "No regular official daily stadium tour (visit the Maradona murals in Quartieri Spagnoli instead)",
+          "es": "Sin tour diario oficial regular (recomendado visitar los murales de Maradona en Quartieri Spagnoli)"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "bayern-munich",
+      "name": "Bayern Munich",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "city": "Munich",
+      "stadium": "Allianz Arena",
+      "capacity": 75024,
+      "official_ticket_url": "https://fcbayern.com/en/tickets/info/matchday-tickets",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": "€65/year (FC Bayern Membership, strongly recommended)",
+        "note": {
+          "en": "Non-members can submit ticket requests, but FC Bayern members get huge priority in the matchday ballot and exclusive access to the official Zweitmarkt resale.",
+          "es": "Los no socios pueden pedir entradas, pero los socios del Bayern tienen gran prioridad en el sorteo y acceso al mercado oficial Zweitmarkt."
+        }
+      },
+      "general_sale_window": {
+        "en": "Ballot requests open months in advance (often when the fixture list drops); official Zweitmarkt (Ticket Exchange) opens to members 1–3 weeks before kickoff.",
+        "es": "Las solicitudes al sorteo abren meses antes; el Zweitmarkt oficial (reventa legal) abre para socios 1–3 semanas antes del partido."
+      },
+      "id_check_strictness": {
+        "level": "standard",
+        "note": {
+          "en": "Digital mobile tickets via Bayern's Digital Ticket Center (DTC); ID checks are occasional, mainly for away sections.",
+          "es": "Entradas digitales vía Digital Ticket Center (DTC); controles de identidad ocasionales, sobre todo en zona visitante."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€35–€85",
+        "big_match": "€50–€120"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "hard",
+          "reason": {
+            "en": "Every Bundesliga game sells out 100%, but FC Bayern members checking the official Zweitmarkt (+15% fee) in the final week have a solid shot.",
+            "es": "Todos los partidos de Bundesliga se agotan al 100 %, pero los socios que revisan el Zweitmarkt oficial la última semana suelen conseguir entrada."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Der Klassiker (Borussia Dortmund) and RB Leipzig/Leverkusen are heavily oversubscribed even on the Zweitmarkt.",
+            "es": "Der Klassiker (Borussia Dortmund) y duelos clave tienen demanda masiva incluso en el Zweitmarkt."
+          }
+        },
+        "ucl_knockout": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Member-only ballot with tiny odds; authorized match-break partners are the realistic legal route for international visitors.",
+            "es": "Sorteo muy cerrado para socios; los operadores autorizados son la vía legal más realista para turistas."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Gegentribüne (East) or Haupttribüne (West) Tiers 1 & 2 for unobstructed views away from the Südkurve.",
+        "es": "Gegentribüne (Este) o Haupttribüne (Oeste) Anillos 1 y 2, lejos de la Südkurve."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Bayern's official Zweitmarkt adds a 15% booking fee + €5 service fee, which is still far safer and cheaper than unauthorized resale sites (which Bayern cancels).",
+          "es": "El Zweitmarkt oficial añade 15 % + 5 € de gestión, pero es mucho más seguro y barato que la reventa no oficial (que el club anula)."
+        },
+        {
+          "en": "Allianz Arena is cashless and sits north of Munich; allow 40 minutes via U-Bahn U6 from Marienplatz.",
+          "es": "El Allianz Arena es sin efectivo y está al norte de Múnich; calcula 40 min en metro U6 desde Marienplatz."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Munich U-Bahn Line U6 (towards Garching-Forschungszentrum) to Fröttmaning station, then a 15-min walk along the esplanade.",
+        "es": "Metro U-Bahn U6 hasta Fröttmaning y paseo de 15 min por la explanada hasta el estadio."
+      },
+      "pre_match_area": {
+        "en": "Marienplatz / Viktualienmarkt beer halls in central Munich before taking U6, as Fröttmaning has no surrounding pub district.",
+        "es": "Cervecerías de Marienplatz / Viktualienmarkt en el centro antes de coger la U6, ya que alrededor del estadio no hay barrio de bares."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "FC Bayern Museum & Allianz Arena Tour",
+          "es": "Museo del FC Bayern y Tour del Allianz Arena"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "borussia-dortmund",
+      "name": "Borussia Dortmund",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "city": "Dortmund",
+      "stadium": "Signal Iduna Park (Westfalenstadion)",
+      "capacity": 81365,
+      "official_ticket_url": "https://www.bvb.de/de/en/service/tickets-and-season-tickets.html",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": "€62/year (BVB Membership, strongly recommended)",
+        "note": {
+          "en": "Membership is not technically mandatory if a game reaches public sale, but BVB members buy out almost every Bundesliga match before general sale opens.",
+          "es": "No es obligatoria en teoría, pero los socios del BVB agotan casi todos los partidos de Bundesliga antes de abrirse al público general."
+        }
+      },
+      "general_sale_window": {
+        "en": "Member sales open ~4–5 weeks before kickoff; official BVB Zweitmarkt (Secondary Market) opens closer to matchday and occasionally unlocks to non-members.",
+        "es": "La venta para socios abre 4–5 semanas antes; el Zweitmarkt oficial se abre cerca del partido y a veces se desbloquea para no socios."
+      },
+      "id_check_strictness": {
+        "level": "standard",
+        "note": {
+          "en": "Digital mobile/PDF tickets scanned at turnstiles; BVB actively invalidates tickets bought on unauthorized resale platforms.",
+          "es": "Entradas digitales escaneadas en tornos; el BVB cancela activamente entradas compradas en webs de reventa no autorizadas."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€35–€75",
+        "big_match": "€55–€95"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "hard",
+          "reason": {
+            "en": "81,365 capacity sells out every week, though BVB's own Adrenalin-Trips (official hotel+ticket packages) and official Zweitmarkt give tourists legit access.",
+            "es": "Las 81.365 plazas se llenan cada jornada, pero los paquetes oficiales Adrenalin-Trips y el Zweitmarkt dan acceso legal a turistas."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Bayern Munich and Ruhr rivals sell out to members within minutes; official Adrenalin-Trips or P1 Travel packages are the legal route.",
+            "es": "Bayern y rivales directos se agotan en minutos entre socios; Adrenalin-Trips o P1 Travel son la vía legal."
+          }
+        },
+        "ucl_knockout": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Massive member demand for Champions League knockouts under the Yellow Wall; official hospitality/packages are required for tourists.",
+            "es": "Demanda masiva en eliminatorias de Champions; para turistas hace falta paquete oficial o hospitality."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Osttribüne (East) or Westtribüne (West) for iconic side views of the Südtribüne (Yellow Wall).",
+        "es": "Osttribüne (Este) o Westtribüne (Oeste) para ver de lado el espectáculo del Muro Amarillo (Südtribüne)."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Never buy Südtribüne (Yellow Wall) tickets on secondary sites—it is 100% standing home ultras and resold tickets are aggressively blocked.",
+          "es": "No compres en la Südtribüne (Muro Amarillo) en reventa: es zona 100 % de pie ultra y persiguen activamente la reventa."
+        },
+        {
+          "en": "Your match ticket includes free local VRR public transport across the Rhine-Ruhr region on matchday—check the ticket fine print before buying train tickets.",
+          "es": "La entrada suele incluir transporte público local (red VRR) gratis el día de partido; compruébalo antes de pagar billetes extra."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Regional train from Dortmund Hbf to Dortmund Signal Iduna Park (5 mins), or U-Bahn U45/U46 to Stadion / Westfalenhallen.",
+        "es": "Tren regional desde Dortmund Hbf hasta Signal Iduna Park (5 min) o metro U45/U46 hasta Stadion / Westfalenhallen."
+      },
+      "pre_match_area": {
+        "en": "Kreuzviertel (cool pubs & cafés, 15-min walk to the stadium) and Strobels bar right outside the North stand.",
+        "es": "Barrio de Kreuzviertel (bares a 15 min a pie del estadio) y el bar Strobels junto a la grada norte."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Signal Iduna Park Stadium Walk & Borusseum",
+          "es": "Recorrido por el Signal Iduna Park y Borusseum"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "psg",
+      "name": "Paris Saint-Germain",
+      "league": "Ligue 1",
+      "country": "France",
+      "city": "Paris",
+      "stadium": "Parc des Princes",
+      "capacity": 47929,
+      "official_ticket_url": "https://billetterie.psg.fr/en/",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": "€35/year (MyParis, optional priority)",
+        "note": {
+          "en": "No membership required; PSG operates Ticketplace, its own official 100% legal face-value/capped resale marketplace open to everyone.",
+          "es": "No exige membresía; el PSG gestiona Ticketplace, su propia plataforma oficial y legal de reventa abierta a todo el público."
+        }
+      },
+      "general_sale_window": {
+        "en": "Primary general sale opens 3–6 weeks ahead; once sold out, official Ticketplace resale runs continuously right up to kickoff.",
+        "es": "La venta primaria abre 3–6 semanas antes; al agotarse, el Ticketplace oficial funciona de forma continua hasta el inicio del partido."
+      },
+      "id_check_strictness": {
+        "level": "moderate",
+        "note": {
+          "en": "Nominative digital tickets with name check; bring passport/ID, especially for Le Classique (Marseille) and UCL fixtures.",
+          "es": "Entradas digitales nominativas; lleva pasaporte o DNI, especialmente en Le Classique (Marsella) y partidos de Champions."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€40–€145",
+        "big_match": "€110–€320"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "easy",
+          "reason": {
+            "en": "Even when primary tickets sell out, PSG's official Ticketplace almost always has verified legal tickets for Ligue 1 matches.",
+            "es": "Aunque la taquilla primaria se agote, en el Ticketplace oficial del PSG casi siempre hay entradas legales para Ligue 1."
+          }
+        },
+        "big_derby": {
+          "level": "moderate",
+          "reason": {
+            "en": "Le Classique vs Marseille is available via official Ticketplace, though prices surge steeply compared to standard games.",
+            "es": "Le Classique ante el Marsella suele tener plazas en Ticketplace oficial, aunque a precios mucho más altos."
+          }
+        },
+        "ucl_knockout": {
+          "level": "hard",
+          "reason": {
+            "en": "High demand on primary and Ticketplace, with steep official resale prices—buy early or use authorized packages.",
+            "es": "Alta demanda en venta primaria y Ticketplace con precios elevados; conviene comprar pronto o usar partner autorizado."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Tribune Borelli or Tribune Paris (central lateral stands) away from Virage Auteuil ultras.",
+        "es": "Tribune Borelli o Tribune Paris (laterales centrados), lejos de los ultras de Virage Auteuil."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Never use Viagogo/StubHub for PSG—PSG's own Ticketplace (ticketplace.psg.fr) is the ONLY authorized resale platform that reissues a fresh valid barcode.",
+          "es": "No uses Viagogo ni StubHub para el PSG: Ticketplace (ticketplace.psg.fr) es la ÚNICA reventa autorizada que emite un código nuevo válido."
+        },
+        {
+          "en": "Avoid Virage Auteuil as a neutral visitor; it is PSG's passionate ultras stand.",
+          "es": "Evita Virage Auteuil si vas como neutral: es el fondo ultra del PSG."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Paris Metro Line 9 to Porte de Saint-Cloud (5-min walk) or Line 10 to Porte d'Auteuil (10-min walk).",
+        "es": "Metro de París Línea 9 hasta Porte de Saint-Cloud (5 min a pie) o Línea 10 hasta Porte d'Auteuil (10 min)."
+      },
+      "pre_match_area": {
+        "en": "Porte de Saint-Cloud brasseries (Les Trois Obus is the classic PSG pre-match pub) and Boulevard Murat.",
+        "es": "Brasseries de Porte de Saint-Cloud (Les Trois Obus es el clásico bar previo del PSG) y Boulevard Murat."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "PSG Stadium Tour (Parc des Princes)",
+          "es": "Tour del Parc des Princes (PSG)"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "ajax",
+      "name": "Ajax",
+      "league": "Eredivisie",
+      "country": "Netherlands",
+      "city": "Amsterdam",
+      "stadium": "Johan Cruijff ArenA",
+      "capacity": 55865,
+      "official_ticket_url": "https://www.ajax.nl/tickets/",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": "Free verified Ajax Account (SVA Membership €32.50/yr for priority)",
+        "note": {
+          "en": "Free ID-verified Ajax Account is mandatory to buy online or use the official Ajax Resale platform; SVA membership gives priority for big games.",
+          "es": "Requiere cuenta gratuita de Ajax verificada con identidad para comprar online o usar Ajax Resale; ser socio SVA da prioridad en duelos grandes."
+        }
+      },
+      "general_sale_window": {
+        "en": "Season fixtures release in bulk waves (summer and winter), with the official Ajax Resale platform running up to kickoff for sold-out games.",
+        "es": "Los partidos salen en oleadas (verano e invierno) y la plataforma oficial Ajax Resale opera hasta el inicio en partidos agotados."
+      },
+      "id_check_strictness": {
+        "level": "moderate",
+        "note": {
+          "en": "Online ID verification (iDIN or passport scan via app) is required to unlock your Ajax ticketing account; tickets are delivered to the Ajax App.",
+          "es": "Debes verificar tu pasaporte en la app de Ajax para activar la compra; las entradas llegan exclusivamente a la Ajax App."
+        }
+      },
+      "face_value_range_eur": {
+        "normal_match": "€30–€85",
+        "big_match": "€55–€125"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "moderate",
+          "reason": {
+            "en": "Most Eredivisie games sell out early, but verified tourists checking the official Ajax Resale platform in the final 72h very often find face-value seats.",
+            "es": "La mayoría de partidos se agotan pronto, pero revisando el Ajax Resale oficial en las últimas 72 h suelen aparecer entradas a precio oficial."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "De Klassieker (Feyenoord) and PSV are strictly restricted to long-standing members/season-ticket holders—almost impossible for tourists.",
+            "es": "De Klassieker (Feyenoord) y el PSV están restringidos a socios y abonados; casi imposibles para turistas."
+          }
+        },
+        "ucl_knockout": {
+          "level": "very_hard",
+          "reason": {
+            "en": "High member priority for European knockouts; check official Ajax hospitality packages early.",
+            "es": "Prioridad muy alta de socios en eliminatorias europeas; conviene mirar hospitality oficial con antelación."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "East or West Longside (Sections 115–123 or 415–423) away from the F-Side ultras in the South Stand (Zuid 1).",
+        "es": "Laterales Este u Oeste (sectores 115–123 o 415–423), lejos de los ultras F-Side en el Fondo Sur (Zuid 1)."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Complete your free Ajax App passport verification DAYS before tickets go on sale—verification delays can make you miss drops.",
+          "es": "Completa la verificación de pasaporte en la Ajax App DÍAS antes de intentar comprar para evitar bloqueos de última hora."
+        },
+        {
+          "en": "Ajax strictly bans third-party resale (Viagogo/StubHub) and invalidates tickets transferred outside the official Ajax App / Ajax Resale.",
+          "es": "El Ajax prohíbe la reventa de terceros (Viagogo/StubHub) y anula entradas transferidas fuera de la Ajax App oficial."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Amsterdam Metro Line 54 or NS Sprinter train from Amsterdam Centraal directly to Amsterdam Bijlmer ArenA (15 mins).",
+        "es": "Metro de Ámsterdam Línea 54 o tren NS Sprinter desde Amsterdam Centraal directo a Amsterdam Bijlmer ArenA (15 min)."
+      },
+      "pre_match_area": {
+        "en": "ArenA Boulevard (bars and restaurants right outside the stadium) or De Pijp / Centraal before taking Metro 54.",
+        "es": "ArenA Boulevard (bares y restaurantes junto al estadio) o el centro / De Pijp antes de coger la Línea 54."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Johan Cruijff ArenA Stadium Tour",
+          "es": "Tour del Johan Cruijff ArenA"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-20"
+    }
+  ]
+}
