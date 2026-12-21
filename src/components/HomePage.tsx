@@ -5,6 +5,7 @@ import { useState } from "react";
 import { AlertSignup } from "@/components/AlertSignup";
 import { ClubDirectory } from "@/components/ClubDirectory";
 import { FixtureExplorer } from "@/components/FixtureExplorer";
+import { HomePaths } from "@/components/HomePaths";
 import { SafeImage } from "@/components/SafeImage";
 import { TripFinder } from "@/components/TripFinder";
 import { useLanguage } from "@/components/LanguageProvider";
@@ -31,6 +32,14 @@ export function HomePage() {
           <p className="eyebrow">{copy.heroKicker}</p>
           <h1>{copy.heroTitle}</h1>
           <p>{copy.heroLead}</p>
+          <div className="hero-actions">
+            <Link href="/trip-finder" className="lime-btn">
+              {copy.heroTripCta}
+            </Link>
+            <Link href="/scam-check" className="hero-ghost">
+              {copy.heroScamCta}
+            </Link>
+          </div>
           <TripFinder
             filters={filters}
             onChange={setFilters}
@@ -43,6 +52,7 @@ export function HomePage() {
       </section>
 
       <div className="wrap home-stack">
+        <HomePaths />
         <FixtureExplorer filters={filters} onFiltersChange={setFilters} showFinder={false} />
 
         <section className="intent-strip">

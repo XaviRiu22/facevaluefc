@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { AccessPill } from "@/components/AccessPill";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
@@ -22,35 +23,42 @@ export function FixtureRow({
   const access = club ? accessStatus(club, fixture.match_tier) : "hospitality";
 
   return (
-    <button
-      type="button"
-      className={selected ? "fixture-row is-selected" : "fixture-row"}
-      onClick={() => onSelect(fixture)}
-    >
-      <span className="date-badge">
-        <strong>{day.day}</strong>
-        <em>{day.month}</em>
-      </span>
-      <span className="fixture-teams">
-        <span>
-          <SafeImage src={fixture.home_crest} alt="" kind="crest" className="crest-sm" width={22} height={22} />
-          {fixture.home_team}
+    <div className="fixture-item">
+      <button
+        type="button"
+        className={selected ? "fixture-row is-selected" : "fixture-row"}
+        onClick={() => onSelect(fixture)}
+      >
+        <span className="date-badge">
+          <strong>{day.day}</strong>
+          <em>{day.month}</em>
         </span>
-        <span>
-          <SafeImage src={fixture.away_crest} alt="" kind="crest" className="crest-sm" width={22} height={22} />
-          {fixture.away_team}
+        <span className="fixture-teams">
+          <span>
+            <SafeImage src={fixture.home_crest} alt="" kind="crest" className="crest-sm" width={22} height={22} />
+            {fixture.home_team}
+          </span>
+          <span>
+            <SafeImage src={fixture.away_crest} alt="" kind="crest" className="crest-sm" width={22} height={22} />
+            {fixture.away_team}
+          </span>
         </span>
-      </span>
-      <span className="fixture-meta">
-        <strong>{fixture.competition}</strong>
-        <em>
-          {fixture.stadium} · {cityLabel(fixture.city, locale)}
-        </em>
-        <em>
-          {formatFixtureWhen(fixture.date_iso, locale)} {copy.utc}
-        </em>
-      </span>
-      <AccessPill access={access} locale={locale} />
-    </button>
+        <span className="fixture-meta">
+          <strong>{fixture.competition}</strong>
+          <em>
+            {fixture.stadium} · {cityLabel(fixture.city, locale)}
+          </em>
+          <em>
+            {formatFixtureWhen(fixture.date_iso, locale)} {copy.utc}
+          </em>
+        </span>
+        <AccessPill access={access} locale={locale} />
+      </button>
+      {club ? (
+        <Link href={`/clubs/${club.id}`} className="fixture-guide-link">
+          {copy.clubGuideLink}: {club.name}
+        </Link>
+      ) : null}
+    </div>
   );
 }

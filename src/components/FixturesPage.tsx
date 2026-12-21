@@ -9,7 +9,8 @@ export function FixturesPage() {
     <main id="content" className="wrap page-pad">
       <p className="eyebrow">{copy.navFixtures}</p>
       <h1>{copy.upcoming}</h1>
-      <FixtureExplorer />
+      <p className="page-lead">{copy.fixturesLead}</p>
+      <FixtureExplorer initialShowAll />
     </main>
   );
 }

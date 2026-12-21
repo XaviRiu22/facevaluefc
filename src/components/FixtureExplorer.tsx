@@ -26,6 +26,7 @@ export function FixtureExplorer({
   showFinder = true,
   showStrip = true,
   clubId,
+  initialShowAll = false,
 }: {
   initialFilters?: Partial<FixtureFilters>;
   filters?: FixtureFilters;
@@ -33,6 +34,7 @@ export function FixtureExplorer({
   showFinder?: boolean;
   showStrip?: boolean;
   clubId?: string;
+  initialShowAll?: boolean;
 }) {
   const { locale, copy } = useLanguage();
   const [internalFilters, setInternalFilters] = useState<FixtureFilters>({
@@ -46,14 +48,14 @@ export function FixtureExplorer({
     [clubId],
   );
   const visible = useMemo(() => filterFixtures(scoped, filters), [scoped, filters]);
-  const [showAll, setShowAll] = useState(false);
+  const [showAll, setShowAll] = useState(initialShowAll);
   const listed = showAll ? visible : visible.slice(0, INITIAL_FIXTURE_COUNT);
   const [selectedId, setSelectedId] = useState(visible[0]?.id ?? scoped[0]?.id ?? "");
   const selected = visible.find((fixture) => fixture.id === selectedId) ?? visible[0] ?? null;
 
   useEffect(() => {
-    setShowAll(false);
-  }, [filters.query, filters.city, filters.from, filters.to, filters.competition, filters.access, clubId]);
+    setShowAll(initialShowAll);
+  }, [filters.query, filters.city, filters.from, filters.to, filters.competition, filters.access, clubId, initialShowAll]);
 
   const groups = useMemo(() => {
     const map = new Map<string, Fixture[]>();

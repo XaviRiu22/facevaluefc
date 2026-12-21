@@ -20,6 +20,7 @@ export function SiteFooter() {
         <div className="footer-links">
           <Link href="/fixtures">{copy.navFixtures}</Link>
           <Link href="/clubs">{copy.navClubs}</Link>
+          <Link href="/trip-finder">{copy.navTrip}</Link>
           <Link href="/scam-check">{copy.navScam}</Link>
         </div>
       </div>

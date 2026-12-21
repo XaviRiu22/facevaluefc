@@ -70,6 +70,18 @@ export function fixturesForClub(clubId: string): Fixture[] {
   return fixtures.filter((fixture) => fixture.home_club_id === clubId);
 }
 
+export function nextHomeFixtures(limit = 8): Fixture[] {
+  const seen = new Set<string>();
+  const rows: Fixture[] = [];
+  for (const fixture of fixtures) {
+    if (seen.has(fixture.home_club_id)) continue;
+    seen.add(fixture.home_club_id);
+    rows.push(fixture);
+    if (rows.length >= limit) break;
+  }
+  return rows;
+}
+
 export function getFixture(id: string): Fixture | undefined {
   return fixtures.find((fixture) => fixture.id === id);
 }
