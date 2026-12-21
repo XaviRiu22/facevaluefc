@@ -18,7 +18,7 @@ const jakarta = Plus_Jakarta_Sans({
 
 const defaultTitle = "FaceValueFC — Official face-value football tickets across Europe";
 const defaultDescription =
-  "Find real upcoming fixtures and the legal face-value ticket route for Europe’s top 25 clubs. Official portals only.";
+  "Find real upcoming fixtures and the legal face-value ticket route for 29 top European clubs. Official portals only.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

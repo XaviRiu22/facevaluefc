@@ -19,7 +19,7 @@ export function FixtureRow({
 }) {
   const { locale, copy } = useLanguage();
   const club = getClub(fixture.home_club_id);
-  const day = formatFixtureDay(fixture.date_iso, locale);
+  const day = formatFixtureDay(fixture.date_iso, locale, club?.country);
   const access = club ? accessStatus(club, fixture.match_tier) : "hospitality";
 
   return (
@@ -49,7 +49,7 @@ export function FixtureRow({
             {fixture.stadium} · {cityLabel(fixture.city, locale)}
           </em>
           <em>
-            {formatFixtureWhen(fixture.date_iso, locale)} {copy.utc}
+            {formatFixtureWhen(fixture.date_iso, locale, club?.country)}
           </em>
         </span>
         <AccessPill access={access} locale={locale} />

@@ -15,9 +15,9 @@
     "caption": "Allianz Arena interior — European matchday atmosphere"
   },
   "counts": {
-    "clubs": 25,
-    "verified_club_crests": 25,
-    "verified_stadium_photos": 26,
+    "clubs": 29,
+    "verified_club_crests": 29,
+    "verified_stadium_photos": 30,
     "upcoming_fixtures": 135,
     "forum_intents": 5
   },
@@ -271,6 +271,46 @@
       "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Arena%2C_Ajax_stadion%2C_Amsterdam.JPG/1280px-Arena%2C_Ajax_stadion%2C_Amsterdam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "stadium_photo_source": "File:Arena,_Ajax_stadion,_Amsterdam.JPG",
       "stadium_photo_license": "CC0"
+    },
+    "leeds-united": {
+      "club_id": "leeds-united",
+      "name": "Leeds United",
+      "stadium": "Elland Road",
+      "city": "Leeds",
+      "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Elland_Road_2023_cropped.jpg/1280px-Elland_Road_2023_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_source": "File:Elland Road 2023 cropped.jpg",
+      "stadium_photo_license": "CC BY-SA 3.0 de"
+    },
+    "celtic": {
+      "club_id": "celtic",
+      "name": "Celtic",
+      "stadium": "Celtic Park",
+      "city": "Glasgow",
+      "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Celtic_Park_stadium_on_match_day_%28geograph_7857061%29.jpg/1280px-Celtic_Park_stadium_on_match_day_%28geograph_7857061%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_source": "File:Celtic Park stadium on match day (geograph 7857061).jpg",
+      "stadium_photo_license": "CC BY-SA 2.0"
+    },
+    "rangers": {
+      "club_id": "rangers",
+      "name": "Rangers",
+      "stadium": "Ibrox Stadium",
+      "city": "Glasgow",
+      "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Ibrox_Stadium.jpg/1280px-Ibrox_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_source": "File:Ibrox Stadium.jpg",
+      "stadium_photo_license": "CC BY-SA 3.0"
+    },
+    "west-ham": {
+      "club_id": "west-ham",
+      "name": "West Ham United",
+      "stadium": "London Stadium",
+      "city": "London",
+      "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/The_London_Stadium_%2853412905228%29.jpg/1280px-The_London_Stadium_%2853412905228%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_source": "File:The London Stadium (53412905228).jpg",
+      "stadium_photo_license": "CC BY 2.0"
     }
   },
   "fixtures": [

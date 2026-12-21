@@ -12,7 +12,7 @@ import {
   clubs,
   countryLabel,
   formatCapacity,
-  formatEurRange,
+  formatPriceRange,
   formatVerifiedDate,
   membershipChip,
   membershipCost,
@@ -31,8 +31,9 @@ export function ClubGuide({ club }: { club: Club }) {
   const related = clubs.filter((item) => item.league === club.league && item.id !== club.id).slice(0, 4);
   const chip = membershipChip(club);
   const cost = membershipCost(club, locale);
-  const normalPrice = formatEurRange(club.face_value_range_eur.normal_match, locale);
-  const bigPrice = formatEurRange(club.face_value_range_eur.big_match, locale);
+  const normalPrice = formatPriceRange(club.face_value_range.normal_match, locale);
+  const bigPrice = formatPriceRange(club.face_value_range.big_match, locale);
+  const portalUrl = officialTicketUrl(club);
 
   return (
     <article className="club-guide">
@@ -65,6 +66,9 @@ export function ClubGuide({ club }: { club: Club }) {
             <div className="kpi-tile kpi-hero">
               <p className="kpi-label">{copy.officialPrice}</p>
               <p className="kpi-price">{normalPrice}</p>
+              <p className="fine-print">
+                {copy.bigMatchPrice}: {bigPrice}
+              </p>
             </div>
             <div className="kpi-tile">
               <p className="kpi-label">{copy.saleOdds}</p>
@@ -80,9 +84,15 @@ export function ClubGuide({ club }: { club: Club }) {
             </div>
           </div>
           <div className="buy-block">
-            <a className="lime-btn buy-primary" href={officialTicketUrl(club)} target="_blank" rel="noopener noreferrer">
+            <a className="lime-btn buy-primary" href={portalUrl} target="_blank" rel="noopener noreferrer">
               {copy.officialPortal}
             </a>
+            <p className="fine-print">
+              {copy.officialPortalLink}:{" "}
+              <a href={portalUrl} target="_blank" rel="noopener noreferrer">
+                {portalUrl.replace(/^https?:\/\//, "")}
+              </a>
+            </p>
             <p className="kpi-label matchday-label">{copy.matchdayOptions}</p>
             <MatchdayOptions club={club} />
             <p className="fine-print affiliate-line">{copy.affiliateNote}</p>
@@ -140,7 +150,17 @@ export function ClubGuide({ club }: { club: Club }) {
               <tr>
                 <th>{copy.priceRange}</th>
                 <td>
-                  {normalPrice} / {bigPrice}
+                  {copy.normalMatchPrice}: {normalPrice}
+                  <br />
+                  {copy.bigMatchPrice}: {bigPrice}
+                </td>
+              </tr>
+              <tr>
+                <th>{copy.officialPortalLink}</th>
+                <td>
+                  <a href={portalUrl} target="_blank" rel="noopener noreferrer">
+                    {portalUrl}
+                  </a>
                 </td>
               </tr>
               <tr>
@@ -201,7 +221,7 @@ export function ClubGuide({ club }: { club: Club }) {
             {club.has_stadium_tour.tour_name[locale]}
           </p>
           <div className="buy-block">
-            <a className="lime-btn buy-primary" href={officialTicketUrl(club)} target="_blank" rel="noopener noreferrer">
+            <a className="lime-btn buy-primary" href={portalUrl} target="_blank" rel="noopener noreferrer">
               {copy.officialPortal}
             </a>
             <MatchdayOptions club={club} />

@@ -14,7 +14,7 @@ type StoredAlert = {
   email: string;
   clubId: string;
   locale: string;
-  source: "home" | "club";
+  source: "home" | "club" | "trip";
   savedAt: string;
 };
 
@@ -35,7 +35,7 @@ export function AlertSignup({
   source,
 }: {
   clubId?: string;
-  source: "home" | "club";
+  source: "home" | "club" | "trip";
 }) {
   const { locale, copy } = useLanguage();
   const [email, setEmail] = useState("");
@@ -91,7 +91,9 @@ export function AlertSignup({
       ? locale === "es"
         ? `Avísame cuando ${club.name} abra la venta general + resumen semanal de jornadas europeas.`
         : `Alert me when ${club.name} opens general sale + weekly European matchday digest.`
-      : copy.alertsHomeLead;
+      : source === "trip"
+        ? copy.tripAlertLead
+        : copy.alertsHomeLead;
 
   const mailtoHref = `mailto:${CONFIRM_EMAIL}?subject=${encodeURIComponent(
     locale === "es" ? "Alerta FaceValueFC" : "FaceValueFC alert signup",
@@ -102,7 +104,7 @@ export function AlertSignup({
   )}`;
 
   return (
-    <section className="alert-card" id={source === "home" ? "alerts" : "club-alerts"}>
+    <section className="alert-card" id={source === "club" ? "club-alerts" : "alerts"}>
       <p className="kicker">{copy.alertsTitle}</p>
       <h2>{lead}</h2>
       <form onSubmit={onSubmit} className="alert-form">
@@ -120,7 +122,7 @@ export function AlertSignup({
           value={email}
           onChange={(event) => setEmail(event.target.value)}
         />
-        {source === "home" ? (
+        {source !== "club" ? (
           <label className="select-field">
             <span>{copy.clubAlertLabel}</span>
             <select value={selectedClub} onChange={(event) => setSelectedClub(event.target.value)}>

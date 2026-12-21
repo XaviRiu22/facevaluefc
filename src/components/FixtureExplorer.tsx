@@ -55,7 +55,19 @@ export function FixtureExplorer({
 
   useEffect(() => {
     setShowAll(initialShowAll);
-  }, [filters.query, filters.city, filters.from, filters.to, filters.competition, filters.access, clubId, initialShowAll]);
+  }, [
+    filters.query,
+    filters.city,
+    filters.from,
+    filters.to,
+    filters.competition,
+    filters.access,
+    filters.league,
+    filters.country,
+    filters.bestOdds,
+    clubId,
+    initialShowAll,
+  ]);
 
   const groups = useMemo(() => {
     const map = new Map<string, Fixture[]>();

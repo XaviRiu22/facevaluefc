@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "season": "2026/27",
   "last_verified": "2026-12-20",
-  "total_clubs": 25,
+  "total_clubs": 29,
   "clubs": [
     {
       "id": "real-madrid",
@@ -34,10 +34,6 @@
           "en": "Mobile QR tickets are standard; ID is rarely checked at turnstiles unless a match is declared high-risk, though carry passport/ID.",
           "es": "Entrada móvil con QR habitual; rara vez piden DNI en torno salvo partidos de alto riesgo, aunque conviene llevar identificación."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€55–€165",
-        "big_match": "€120–€350"
       },
       "tourist_odds": {
         "normal_league": {
@@ -96,7 +92,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€55–€165",
+        "big_match": "€120–€350"
+      }
     },
     {
       "id": "fc-barcelona",
@@ -128,10 +128,6 @@
           "en": "Tickets are nominative with full name; ID checks are strictly enforced for away fans and high-risk UCL/Clásico fixtures.",
           "es": "Las entradas son nominativas; el control de DNI/pasaporte es estricto para afición visitante y partidos de alto riesgo (Clásico/Champions)."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€59–€175",
-        "big_match": "€140–€390"
       },
       "tourist_odds": {
         "normal_league": {
@@ -190,7 +186,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€59–€175",
+        "big_match": "€140–€390"
+      }
     },
     {
       "id": "atletico-madrid",
@@ -222,10 +222,6 @@
           "en": "Digital QR entry is smooth; ID is checked primarily for away-end tickets and high-risk fixtures.",
           "es": "Acceso ágil con QR móvil; el DNI se revisa sobre todo en zona visitante y partidos declarados de alto riesgo."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€35–€110",
-        "big_match": "€90–€240"
       },
       "tourist_odds": {
         "normal_league": {
@@ -280,7 +276,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€35–€110",
+        "big_match": "€90–€240"
+      }
     },
     {
       "id": "sevilla-fc",
@@ -309,10 +309,6 @@
           "en": "Standard QR scan at gates; strict ID check applies mainly to El Gran Derbi (vs Betis) and away-end tickets.",
           "es": "Escaneo QR estándar en tornos; el control estricto de DNI aplica sobre todo en El Gran Derbi y zona visitante."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€30–€95",
-        "big_match": "€80–€195"
       },
       "tourist_odds": {
         "normal_league": {
@@ -367,7 +363,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€30–€95",
+        "big_match": "€80–€195"
+      }
     },
     {
       "id": "real-betis",
@@ -396,10 +396,6 @@
           "en": "Standard mobile ticket scan; ID verification is enforced for El Gran Derbi and high-risk fixtures.",
           "es": "Escaneo móvil estándar; verificación estricta de DNI en El Gran Derbi y partidos de alto riesgo."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€30–€95",
-        "big_match": "€75–€190"
       },
       "tourist_odds": {
         "normal_league": {
@@ -454,7 +450,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€30–€95",
+        "big_match": "€75–€190"
+      }
     },
     {
       "id": "athletic-club",
@@ -486,10 +486,6 @@
           "en": "Smooth digital QR turnstiles; ID checks mainly for away section and Basque Derby high-risk protocols.",
           "es": "Tornos rápidos con QR digital; control de DNI principalmente en sector visitante y derbi vasco."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€40–€115",
-        "big_match": "€90–€210"
       },
       "tourist_odds": {
         "normal_league": {
@@ -544,7 +540,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€40–€115",
+        "big_match": "€90–€210"
+      }
     },
     {
       "id": "valencia-cf",
@@ -573,10 +573,6 @@
           "en": "Standard digital QR entry; ID checks mostly limited to away-sector fans and high-risk fixtures.",
           "es": "Entrada estándar con QR móvil; el control de DNI se limita sobre todo a zona visitante y partidos de alto riesgo."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€25–€90",
-        "big_match": "€70–€180"
       },
       "tourist_odds": {
         "normal_league": {
@@ -631,7 +627,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€25–€90",
+        "big_match": "€70–€180"
+      }
     },
     {
       "id": "real-sociedad",
@@ -660,10 +660,6 @@
           "en": "Standard QR ticket scan; ID checks enforced for away section and Basque Derby vs Athletic Club.",
           "es": "Escaneo QR habitual; control de DNI en zona visitante y derbi vasco contra el Athletic."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€30–€95",
-        "big_match": "€80–€185"
       },
       "tourist_odds": {
         "normal_league": {
@@ -718,7 +714,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€30–€95",
+        "big_match": "€80–€185"
+      }
     },
     {
       "id": "arsenal",
@@ -750,10 +750,6 @@
           "en": "NFC digital pass in Apple/Google Wallet tied to your membership account; screenshots do not work and transfers are restricted.",
           "es": "Pase digital NFC en Apple/Google Wallet vinculado a tu cuenta de socio; las capturas de pantalla no funcionan."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€38–€115",
-        "big_match": "€95–€198"
       },
       "tourist_odds": {
         "normal_league": {
@@ -812,7 +808,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "£32–£97",
+        "big_match": "£81–£168"
+      }
     },
     {
       "id": "liverpool",
@@ -844,10 +844,6 @@
           "en": "NFC mobile passes are strictly bound to the member's phone; LFC actively cancels tout-resold passes and conducts random ID checks.",
           "es": "Pases móviles NFC ligados estrictamente al teléfono del socio; el club cancela pases de reventa y hace controles aleatorios de ID."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€48–€75",
-        "big_match": "€55–€85"
       },
       "tourist_odds": {
         "normal_league": {
@@ -882,8 +878,8 @@
           "es": "Anfield es uno de los mayores focos de estafas de Europa: nunca compres PDFs ni 'cuentas prestadas' en redes o reventa no oficial."
         },
         {
-          "en": "Official face value is among the cheapest in the Premier League (£9–£62.75), which is why demand massively outstrips supply.",
-          "es": "El precio oficial es de los más baratos de la Premier (9–62,75 £), motivo por el cual la demanda multiplica la oferta."
+          "en": "Official adult face value is among the cheapest in the Premier League (£41–£64 for many league games), which is why demand massively outstrips supply.",
+          "es": "El precio oficial adulto es de los más baratos de la Premier (41–64 £ en muchos partidos de liga), motivo por el cual la demanda multiplica la oferta."
         }
       ],
       "transit_to_stadium": {
@@ -902,7 +898,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "£41–£64",
+        "big_match": "£47–£72"
+      }
     },
     {
       "id": "manchester-city",
@@ -934,10 +934,6 @@
           "en": "Mobile NFC passes in Apple/Google Wallet are mandatory; strict home-only policy in home stands.",
           "es": "Pases móviles NFC obligatorios en Apple/Google Wallet; política estricta de solo afición local en gradas locales."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€35–€85",
-        "big_match": "€75–€115"
       },
       "tourist_odds": {
         "normal_league": {
@@ -992,7 +988,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "£30–£72",
+        "big_match": "£64–£97"
+      }
     },
     {
       "id": "manchester-united",
@@ -1024,10 +1024,6 @@
           "en": "NFC digital tickets delivered via the Man Utd app/wallet; screenshots are invalid and unauthorized transfers are blocked.",
           "es": "Entradas digitales NFC vía app oficial; las capturas no sirven y las transferencias no autorizadas se bloquean."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€45–€85",
-        "big_match": "€75–€120"
       },
       "tourist_odds": {
         "normal_league": {
@@ -1082,7 +1078,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "£38–£72",
+        "big_match": "£64–£102"
+      }
     },
     {
       "id": "chelsea",
@@ -1114,10 +1114,6 @@
           "en": "Digital mobile tickets via Chelsea app; club enforces strict anti-touting checks and home-fan dress code in home stands.",
           "es": "Entradas digitales vía app del Chelsea; controles estrictos contra la reventa y prohibición de colores visitantes en gradas locales."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€33–€82",
-        "big_match": "€70–€95"
       },
       "tourist_odds": {
         "normal_league": {
@@ -1172,7 +1168,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "£28–£69",
+        "big_match": "£59–£81"
+      }
     },
     {
       "id": "tottenham-hotspur",
@@ -1204,10 +1204,6 @@
           "en": "NFC digital pass in Apple/Google Wallet required for entry; strict home-fan rules in home stands.",
           "es": "Pase digital NFC obligatorio en Apple/Google Wallet; control estricto de afición local en gradas locales."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€45–€95",
-        "big_match": "€85–€130"
       },
       "tourist_odds": {
         "normal_league": {
@@ -1262,7 +1258,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "£38–£81",
+        "big_match": "£72–£110"
+      }
     },
     {
       "id": "newcastle-united",
@@ -1294,10 +1294,6 @@
           "en": "NFC digital wallet tickets tied to Mags account; club enforces strict anti-touting monitoring.",
           "es": "Entradas digitales NFC vinculadas a la cuenta Mags; fuerte vigilancia contra la reventa no autorizada."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€45–€85",
-        "big_match": "€65–€105"
       },
       "tourist_odds": {
         "normal_league": {
@@ -1352,7 +1348,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "£38–£72",
+        "big_match": "£55–£89"
+      }
     },
     {
       "id": "aston-villa",
@@ -1385,10 +1385,6 @@
           "es": "Entradas digitales móviles en Wallet; prohibidos los colores visitantes en gradas locales."
         }
       },
-      "face_value_range_eur": {
-        "normal_match": "€55–€95",
-        "big_match": "€75–€115"
-      },
       "tourist_odds": {
         "normal_league": {
           "level": "moderate",
@@ -1418,8 +1414,8 @@
       },
       "scam_and_gotcha_warnings": [
         {
-          "en": "Villa Park's face-value prices are among the steeper ones outside London (£61–£86.50+ for major games), so budget accordingly.",
-          "es": "Los precios de taquilla de Villa Park son de los más altos fuera de Londres (61–86,50 £+ en partidos grandes)."
+          "en": "Villa Park's face-value prices are among the steeper ones outside London (£64–£97 for major games), so budget accordingly.",
+          "es": "Los precios de taquilla de Villa Park son de los más altos fuera de Londres (64–97 £ en partidos grandes)."
         },
         {
           "en": "Witton and Aston train stations get heavily congested post-match; expect 30–40 min queues back to Birmingham New Street.",
@@ -1442,7 +1438,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "£47–£81",
+        "big_match": "£64–£97"
+      }
     },
     {
       "id": "ac-milan",
@@ -1474,10 +1474,6 @@
           "en": "Italian law requires nominative tickets: your physical passport or EU national ID MUST exactly match the full name and DOB on your ticket at the gate.",
           "es": "La ley italiana exige entradas nominativas: tu pasaporte o DNI físico DEBE coincidir exactamente con el nombre y fecha de nacimiento de la entrada."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€25–€115",
-        "big_match": "€65–€260"
       },
       "tourist_odds": {
         "normal_league": {
@@ -1536,7 +1532,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€25–€115",
+        "big_match": "€65–€260"
+      }
     },
     {
       "id": "inter-milan",
@@ -1568,10 +1568,6 @@
           "en": "Strict Italian nominative ticket law: physical passport or EU ID matching ticket name and birth date is checked at turnstiles.",
           "es": "Ley italiana estricta de entradas nominativas: exigen pasaporte o DNI físico idéntico al nombre y fecha de nacimiento del billete."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€25–€120",
-        "big_match": "€65–€260"
       },
       "tourist_odds": {
         "normal_league": {
@@ -1626,7 +1622,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€25–€120",
+        "big_match": "€65–€260"
+      }
     },
     {
       "id": "juventus",
@@ -1658,10 +1658,6 @@
           "en": "Strict Italian nominative rules: physical passport/ID matching ticket details is checked before turnstiles.",
           "es": "Normativa italiana estricta: control de pasaporte o DNI físico coincidente con los datos de la entrada."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€35–€125",
-        "big_match": "€75–€230"
       },
       "tourist_odds": {
         "normal_league": {
@@ -1716,7 +1712,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€35–€125",
+        "big_match": "€75–€230"
+      }
     },
     {
       "id": "as-roma",
@@ -1745,10 +1745,6 @@
           "en": "Strict Italian nominative ID check at the outer security perimeter—carry your physical passport or EU ID.",
           "es": "Control estricto de pasaporte o DNI físico en el perímetro exterior por normativa italiana de entradas nominativas."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€25–€110",
-        "big_match": "€60–€210"
       },
       "tourist_odds": {
         "normal_league": {
@@ -1807,7 +1803,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€25–€110",
+        "big_match": "€60–€210"
+      }
     },
     {
       "id": "napoli",
@@ -1839,10 +1839,6 @@
           "en": "Strict Italian nominative rules: physical passport/ID matching the TicketOne PDF/Passbook ticket is checked at gates.",
           "es": "Normativa italiana estricta: control de pasaporte o DNI físico idéntico a los datos de la entrada de TicketOne."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€25–€115",
-        "big_match": "€55–€210"
       },
       "tourist_odds": {
         "normal_league": {
@@ -1901,7 +1897,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€25–€115",
+        "big_match": "€55–€210"
+      }
     },
     {
       "id": "bayern-munich",
@@ -1933,10 +1933,6 @@
           "en": "Digital mobile tickets via Bayern's Digital Ticket Center (DTC); ID checks are occasional, mainly for away sections.",
           "es": "Entradas digitales vía Digital Ticket Center (DTC); controles de identidad ocasionales, sobre todo en zona visitante."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€35–€85",
-        "big_match": "€50–€120"
       },
       "tourist_odds": {
         "normal_league": {
@@ -1991,7 +1987,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€35–€85",
+        "big_match": "€50–€120"
+      }
     },
     {
       "id": "borussia-dortmund",
@@ -2023,10 +2023,6 @@
           "en": "Digital mobile/PDF tickets scanned at turnstiles; BVB actively invalidates tickets bought on unauthorized resale platforms.",
           "es": "Entradas digitales escaneadas en tornos; el BVB cancela activamente entradas compradas en webs de reventa no autorizadas."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€35–€75",
-        "big_match": "€55–€95"
       },
       "tourist_odds": {
         "normal_league": {
@@ -2081,7 +2077,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€35–€75",
+        "big_match": "€55–€95"
+      }
     },
     {
       "id": "psg",
@@ -2113,10 +2113,6 @@
           "en": "Nominative digital tickets with name check; bring passport/ID, especially for Le Classique (Marseille) and UCL fixtures.",
           "es": "Entradas digitales nominativas; lleva pasaporte o DNI, especialmente en Le Classique (Marsella) y partidos de Champions."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€40–€145",
-        "big_match": "€110–€320"
       },
       "tourist_odds": {
         "normal_league": {
@@ -2171,7 +2167,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€40–€145",
+        "big_match": "€110–€320"
+      }
     },
     {
       "id": "ajax",
@@ -2203,10 +2203,6 @@
           "en": "Online ID verification (iDIN or passport scan via app) is required to unlock your Ajax ticketing account; tickets are delivered to the Ajax App.",
           "es": "Debes verificar tu pasaporte en la app de Ajax para activar la compra; las entradas llegan exclusivamente a la Ajax App."
         }
-      },
-      "face_value_range_eur": {
-        "normal_match": "€30–€85",
-        "big_match": "€55–€125"
       },
       "tourist_odds": {
         "normal_league": {
@@ -2261,7 +2257,379 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-20",
+      "face_value_range": {
+        "normal_match": "€30–€85",
+        "big_match": "€55–€125"
+      }
+    },
+    {
+      "id": "leeds-united",
+      "name": "Leeds United",
+      "league": "Premier League",
+      "country": "England",
+      "city": "Leeds",
+      "stadium": "Elland Road",
+      "capacity": 37792,
+      "official_ticket_url": "https://tickets.leedsunited.com/",
+      "membership_required": {
+        "required": true,
+        "annual_cost_approx": {
+          "en": "£50/year (~€59, My Leeds Membership)",
+          "es": "50 £/año (~59 €, My Leeds Membership)"
+        },
+        "note": {
+          "en": "Home league tickets are members-only: My Leeds (£50) or My Leeds+ (£75). Membership does not guarantee a seat.",
+          "es": "Las entradas de liga en casa son solo para socios: My Leeds (50 £) o My Leeds+ (75 £). La membresía no garantiza asiento."
+        }
+      },
+      "general_sale_window": {
+        "en": "Member sales open about 3–4 weeks before kickoff in phased windows (Priority, Tracker ballot, then general members). League games rarely reach a public general sale.",
+        "es": "La venta para socios abre unas 3–4 semanas antes, por fases (Priority, sorteo Tracker y socios generales). Casi nunca hay venta general pública en liga."
+      },
+      "id_check_strictness": {
+        "level": "moderate",
+        "note": {
+          "en": "Digital tickets sit in the Leeds United account/app; screenshots and unofficial transfers are rejected. Carry photo ID.",
+          "es": "Las entradas digitales van en la cuenta/app del Leeds; no valen capturas ni transferencias no oficiales. Lleva identificación."
+        }
+      },
+      "face_value_range": {
+        "normal_match": "£35.50–£49.50",
+        "big_match": "£46.50–£62.50"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "hard",
+          "reason": {
+            "en": "Elland Road league games are sold to My Leeds members first. Tourists need a membership and should enter the ballot plus watch the official Ticket Exchange.",
+            "es": "Los partidos de liga en Elland Road se venden primero a socios My Leeds. El turista necesita membresía, entrar al sorteo y vigilar el Ticket Exchange oficial."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Manchester United, Liverpool, and other Category A+ games are massively oversubscribed in the member phases.",
+            "es": "Los partidos de Categoría A+ (Manchester United, Liverpool y similares) se desbordan en las fases de socios."
+          }
+        },
+        "ucl_knockout": {
+          "level": "very_hard",
+          "reason": {
+            "en": "If Leeds are in a European knockout, member priority and official hospitality are the realistic legal routes.",
+            "es": "Si el Leeds juega una eliminatoria europea, la prioridad de socios y la hospitalidad oficial son las vías legales realistas."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "East Stand or West Stand for central views; the Kop (North Stand) is the loudest home end.",
+        "es": "East Stand o West Stand para vistas centradas; el Kop (North Stand) es el fondo más ruidoso."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Home league tickets are one-per-member. A pair of tourists each needs their own My Leeds membership.",
+          "es": "En liga, cada socio compra una entrada. Si viajáis dos, cada uno necesita su My Leeds Membership."
+        },
+        {
+          "en": "Ignore social-media sellers offering Elland Road PDFs or 'spare memberships' — Leeds cancels unofficial transfers.",
+          "es": "Ignora vendedores en redes que ofrecen PDFs de Elland Road o 'membresías prestadas': el club anula transferencias no oficiales."
+        },
+        {
+          "en": "A £1.50 booking fee applies per ticket on the official portal.",
+          "es": "El portal oficial cobra 1,50 £ de gestión por entrada."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Leeds railway station, then a 20–25 minute walk via the canal, or a matchday bus from the city centre toward Elland Road.",
+        "es": "Estación de Leeds y 20–25 min a pie por el canal, o autobús de día de partido desde el centro hacia Elland Road."
+      },
+      "pre_match_area": {
+        "en": "Leeds city centre (Call Lane / Briggate) before the walk, or pubs on Elland Road nearer kickoff.",
+        "es": "Centro de Leeds (Call Lane / Briggate) antes del paseo, o pubs de Elland Road más cerca del inicio."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Elland Road Stadium Tour",
+          "es": "Tour de Elland Road (Leeds United)"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-21"
+    },
+    {
+      "id": "celtic",
+      "name": "Celtic",
+      "league": "Scottish Premiership",
+      "country": "Scotland",
+      "city": "Glasgow",
+      "stadium": "Celtic Park",
+      "capacity": 60411,
+      "official_ticket_url": "https://www.celticfc.com/tickets/",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": {
+          "en": "Free Celtic FC Digital Account (required to buy online)",
+          "es": "Cuenta digital Celtic FC gratuita (obligatoria para comprar online)"
+        },
+        "note": {
+          "en": "No paid membership is required, but a free Celtic FC Digital Account is mandatory for online purchases. Season tickets are sold out.",
+          "es": "No hace falta membresía de pago, pero sí una cuenta digital Celtic FC gratuita para comprar online. Los abonos están agotados."
+        }
+      },
+      "general_sale_window": {
+        "en": "Selected league games reach general sale on celticfc.com/tickets, often 1–3 weeks before kickoff. Old Firm and many European nights sell out earlier to season-ticket holders.",
+        "es": "Algunos partidos de liga salen a venta general en celticfc.com/tickets, a menudo 1–3 semanas antes. El Old Firm y muchas noches europeas se agotan antes entre abonados."
+      },
+      "id_check_strictness": {
+        "level": "moderate",
+        "note": {
+          "en": "Standard tickets are digital NFC wallet passes. Screenshots do not scan. Home sections are for Celtic supporters.",
+          "es": "Las entradas estándar son pases NFC en el móvil. Las capturas no funcionan. Las gradas locales son para afición del Celtic."
+        }
+      },
+      "face_value_range": {
+        "normal_match": "£37–£40",
+        "big_match": "£45–£55"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "moderate",
+          "reason": {
+            "en": "Celtic Park is heavily season-ticketed, but some league fixtures still open a public general sale if you have a Digital Account and buy quickly.",
+            "es": "Celtic Park está muy abonado, pero algunos partidos de liga abren venta general si tienes cuenta digital y compras rápido."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Old Firm tickets almost never reach tourist general sale; official hospitality is the realistic legal route.",
+            "es": "Las entradas del Old Firm casi nunca llegan a venta general para turistas; la hospitalidad oficial es la vía legal realista."
+          }
+        },
+        "ucl_knockout": {
+          "level": "very_hard",
+          "reason": {
+            "en": "European knockouts prioritize season-ticket and cup-scheme holders; check official hospitality early.",
+            "es": "Las eliminatorias europeas priorizan abonados y el Home Cup Ticket Scheme; mira hospitalidad oficial con antelación."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "North Stand or Main Stand for a full view of Paradise; avoid the away end and the most intense Green Brigade sections if you are a neutral.",
+        "es": "North Stand o Main Stand para ver todo Paradise; si eres neutral, evita el fondo visitante y las zonas más intensas de la Green Brigade."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Create the free Celtic FC Digital Account before a general sale opens — last-minute account setup can make you miss the drop.",
+          "es": "Crea la cuenta digital Celtic FC antes de que abra la venta: si la dejas para el último momento puedes perder el lanzamiento."
+        },
+        {
+          "en": "A £1.60 booking fee applies per ticket. Children under 13 must be accompanied by an adult.",
+          "es": "Hay 1,60 £ de gestión por entrada. Los menores de 13 años deben ir con un adulto."
+        },
+        {
+          "en": "Never buy Old Firm tickets from social media or unauthorized resale; Celtic issues digital passes only through official channels.",
+          "es": "Nunca compres entradas del Old Firm en redes o reventa no autorizada; el Celtic solo emite pases digitales por canales oficiales."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "ScotRail to Dalmarnock (about 10-minute walk) or a taxi/bus from Glasgow Central toward Parkhead.",
+        "es": "Tren ScotRail hasta Dalmarnock (unos 10 min a pie) o taxi/autobús desde Glasgow Central hacia Parkhead."
+      },
+      "pre_match_area": {
+        "en": "Glasgow city centre (Merchant City) before heading east, or pubs around London Road / Parkhead nearer kickoff.",
+        "es": "Centro de Glasgow (Merchant City) antes de ir al este, o pubs de London Road / Parkhead cerca del inicio."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Celtic Park Stadium Tour & Museum",
+          "es": "Tour de Celtic Park y museo"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-21"
+    },
+    {
+      "id": "rangers",
+      "name": "Rangers",
+      "league": "Scottish Premiership",
+      "country": "Scotland",
+      "city": "Glasgow",
+      "stadium": "Ibrox Stadium",
+      "capacity": 50817,
+      "official_ticket_url": "https://tickets.rangers.co.uk/",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": {
+          "en": "£50/year (~€59, MyGers Membership, optional priority)",
+          "es": "50 £/año (~59 €, MyGers Membership, prioridad opcional)"
+        },
+        "note": {
+          "en": "MyGers (£50) is not always mandatory, but it opens the first ticket window. General sale, when offered, is one ticket per Rangers account.",
+          "es": "MyGers (50 £) no siempre es obligatoria, pero abre la primera ventana. Si hay venta general, es una entrada por cuenta Rangers."
+        }
+      },
+      "general_sale_window": {
+        "en": "MyGers members buy first; general sale, when tickets remain, typically opens about two weeks later and around two weeks before kickoff.",
+        "es": "Los socios MyGers compran primero; si quedan entradas, la venta general suele abrir unas dos semanas después y unas dos semanas antes del partido."
+      },
+      "id_check_strictness": {
+        "level": "moderate",
+        "note": {
+          "en": "Tickets are issued through the official Rangers ticketing account. Carry photo ID; home sections are for Rangers supporters.",
+          "es": "Las entradas se emiten en la cuenta oficial de ticketing de Rangers. Lleva identificación; las gradas locales son para afición ranger."
+        }
+      },
+      "face_value_range": {
+        "normal_match": "£34–£39",
+        "big_match": "£39–£49"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "moderate",
+          "reason": {
+            "en": "Some Ibrox league games still reach general sale after the MyGers window. Check tickets.rangers.co.uk on the published sale date.",
+            "es": "Algunos partidos de liga en Ibrox llegan a venta general tras la ventana MyGers. Revisa tickets.rangers.co.uk el día anunciado."
+          }
+        },
+        "big_derby": {
+          "level": "very_hard",
+          "reason": {
+            "en": "Old Firm tickets sell out in member and season-ticket phases; official hospitality is the realistic legal tourist route.",
+            "es": "El Old Firm se agota en fases de socios y abonados; la hospitalidad oficial es la vía legal realista para turistas."
+          }
+        },
+        "ucl_knockout": {
+          "level": "very_hard",
+          "reason": {
+            "en": "European knockouts rarely leave general-sale inventory; book official hospitality early if you need a guaranteed seat.",
+            "es": "Las eliminatorias europeas casi no dejan cupo en venta general; reserva hospitalidad oficial si necesitas asiento garantizado."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Bill Struth Main Stand or Broomloan Stand for central views; the Copland Road Stand is the loudest home end.",
+        "es": "Bill Struth Main Stand o Broomloan Stand para vistas centradas; Copland Road es el fondo local más ruidoso."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "General sales are not guaranteed. If a fixture never opens to the public, use official Rangers hospitality rather than unauthorized resale.",
+          "es": "La venta general no está garantizada. Si un partido no abre al público, usa hospitalidad oficial de Rangers, no reventa no autorizada."
+        },
+        {
+          "en": "Old Firm tickets sold on social media are a common scam around Ibrox and Celtic Park.",
+          "es": "Las entradas del Old Firm vendidas en redes son una estafa habitual alrededor de Ibrox y Celtic Park."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "ScotRail to Ibrox or Drumoyne, or the Subway to Cessnock / Ibrox (short walk to Edmiston Drive).",
+        "es": "Tren ScotRail hasta Ibrox o Drumoyne, o metro hasta Cessnock / Ibrox (paseo corto hasta Edmiston Drive)."
+      },
+      "pre_match_area": {
+        "en": "Finnieston / city centre before the Subway, or pubs on Edmiston Drive closer to kickoff.",
+        "es": "Finnieston / centro antes del metro, o pubs de Edmiston Drive más cerca del inicio."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "Ibrox Stadium Tour & Museum",
+          "es": "Tour de Ibrox y museo"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-21"
+    },
+    {
+      "id": "west-ham",
+      "name": "West Ham United",
+      "league": "Championship",
+      "country": "England",
+      "city": "London",
+      "stadium": "London Stadium",
+      "capacity": 62500,
+      "official_ticket_url": "https://www.whufc.com/en/tickets",
+      "membership_required": {
+        "required": false,
+        "annual_cost_approx": {
+          "en": "£35/year (~€41, Claret & Blue Membership, optional priority)",
+          "es": "35 £/año (~41 €, Claret & Blue Membership, prioridad opcional)"
+        },
+        "note": {
+          "en": "Claret & Blue Membership (£35) gives a 24-hour priority window and £5 off eligible tickets. Many 2026/27 home games still reach general sale.",
+          "es": "La Claret & Blue Membership (35 £) da 24 h de prioridad y 5 £ de descuento. Muchos partidos en casa de 2026/27 llegan a venta general."
+        }
+      },
+      "general_sale_window": {
+        "en": "Tickets go on sale 4–6 weeks before kickoff. Members buy first; remaining seats often open to general sale afterwards.",
+        "es": "Las entradas salen 4–6 semanas antes. Los socios compran primero; si sobran plazas, suelen pasar a venta general."
+      },
+      "id_check_strictness": {
+        "level": "standard",
+        "note": {
+          "en": "Digital tickets via the West Ham account / eticketing. Carry photo ID; away colors are not allowed in home sections.",
+          "es": "Entradas digitales en la cuenta West Ham / eticketing. Lleva identificación; no se permiten colores visitantes en grada local."
+        }
+      },
+      "face_value_range": {
+        "normal_match": "£25–£45",
+        "big_match": "£35–£65"
+      },
+      "tourist_odds": {
+        "normal_league": {
+          "level": "easy",
+          "reason": {
+            "en": "London Stadium's 62,500 capacity and 2026/27 Championship demand mean many home games reach general sale on the official West Ham portal.",
+            "es": "Con 62.500 plazas y la demanda de Championship 2026/27, muchos partidos en casa llegan a venta general en el portal oficial del West Ham."
+          }
+        },
+        "big_derby": {
+          "level": "hard",
+          "reason": {
+            "en": "London derbies and visits from the biggest clubs sell faster; members should buy in the priority window.",
+            "es": "Los derbis londinenses y las visitas de grandes clubes vuelan; conviene comprar en la ventana de socios."
+          }
+        },
+        "ucl_knockout": {
+          "level": "hard",
+          "reason": {
+            "en": "West Ham are not in UEFA competition in 2026/27; if a cup run creates a high-demand night, buy on the official portal as soon as sales open.",
+            "es": "El West Ham no juega competición UEFA en 2026/27; si una copa genera un partidazo, compra en el portal oficial en cuanto abra la venta."
+          }
+        }
+      },
+      "best_neutral_sections": {
+        "en": "Sir Trevor Brooking Stand or Billy Bonds Stand for the best central views of the pitch.",
+        "es": "Sir Trevor Brooking Stand o Billy Bonds Stand para las mejores vistas centradas."
+      },
+      "scam_and_gotcha_warnings": [
+        {
+          "en": "Buy only on whufc.com or the official eticketing.co.uk/whufc portal. Unauthorized resale around Stratford is common on derby days.",
+          "es": "Compra solo en whufc.com o en el portal oficial eticketing.co.uk/whufc. En derbis hay mucha reventa no autorizada en Stratford."
+        },
+        {
+          "en": "The stadium is a long walk from some advertised 'nearby' hotels — check the Stratford / Pudding Mill Lane route before booking.",
+          "es": "El estadio queda lejos de algunos hoteles anunciados como 'cercanos': revisa la ruta Stratford / Pudding Mill Lane antes de reservar."
+        }
+      ],
+      "transit_to_stadium": {
+        "en": "Elizabeth line, Jubilee line, or DLR to Stratford, then a 15–20 minute walk through Queen Elizabeth Olympic Park. Pudding Mill Lane DLR is closer on matchdays when open.",
+        "es": "Elizabeth line, Jubilee line o DLR hasta Stratford y 15–20 min a pie por Queen Elizabeth Olympic Park. Pudding Mill Lane (DLR) queda más cerca si abre en día de partido."
+      },
+      "pre_match_area": {
+        "en": "Stratford Westfield and the bars around Stratford station, then walk through the Olympic Park.",
+        "es": "Westfield Stratford y los bares junto a la estación, y después el paseo por el Olympic Park."
+      },
+      "has_stadium_tour": {
+        "available": true,
+        "tour_name": {
+          "en": "London Stadium Tour",
+          "es": "Tour del London Stadium"
+        }
+      },
+      "p1_travel_partner": true,
+      "last_verified": "2026-12-21"
     }
   ]
 }
