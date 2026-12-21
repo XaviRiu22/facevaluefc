@@ -38,7 +38,7 @@ export function MatchdayStrip({
               {fixture.home_team} {copy.vs} {fixture.away_team}
             </strong>
             <em>
-              {formatFixtureWhen(fixture.date_iso, locale)} {copy.utc}
+              {formatFixtureWhen(fixture.date_iso, locale, club?.country)}
             </em>
             <span className="comp-badge">{fixture.competition}</span>
             <AccessPill access={access} locale={locale} />

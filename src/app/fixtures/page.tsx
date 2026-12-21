@@ -8,7 +8,7 @@ import { canonicalUrl } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Upcoming fixtures",
   description:
-    "All verified upcoming home fixtures for Europe’s top 25 clubs, with tourist ticket-access verdicts and official club ticket guides.",
+    "All verified upcoming home fixtures for Europe’s top clubs, with tourist ticket-access verdicts and official club ticket guides.",
   alternates: { canonical: canonicalUrl("/fixtures/") },
 };
 

@@ -283,14 +283,28 @@ img { max-width: 100%; display: block; }
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
-.trip-finder input, .trip-finder select, .club-filters input, .club-filters select, .alert-form input, .alert-form select {
+.trip-finder label,
+.date-field,
+.scam-checker-form label {
+  min-width: 0;
+}
+.trip-finder input, .trip-finder select, .club-filters input, .club-filters select, .alert-form input, .alert-form select, .scam-checker-form input {
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
   border: 1px solid var(--line);
   border-radius: 12px;
   padding: 11px 12px;
   background: var(--white);
   color: var(--ink);
 }
+.trip-finder input[type="date"] {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+}
+.kpi-hero .fine-print { color: #e2e8f0; }
+.facts-table a { overflow-wrap: anywhere; }
 .lime-btn, .alert-form button {
   border: 0;
   background: var(--lime);
@@ -669,6 +683,30 @@ img { max-width: 100%; display: block; }
   font-weight: 700;
 }
 
+.scam-checker {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+  margin: 18px 0 24px;
+  display: grid;
+  gap: 12px;
+}
+.scam-checker h2 { margin: 0; }
+.scam-checker-form { display: grid; gap: 10px; }
+.scam-example-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.scam-example { font-size: 0.82rem; padding: 8px 12px; }
+.scam-verdict {
+  border-radius: 16px;
+  padding: 14px;
+  display: grid;
+  gap: 8px;
+}
+.scam-verdict h3, .scam-verdict p { margin: 0; }
+.scam-verdict-official { background: #ecfccb; border: 1px solid #bef264; }
+.scam-verdict-authorized { background: #e0e7ff; border: 1px solid #c7d2fe; }
+.scam-verdict-high_risk { background: #fee2e2; border: 1px solid #fecaca; }
+
 .intent-grid, .compare-grid { display: grid; gap: 12px; margin: 18px 0 8px; }
 .intent-card, .compare-grid article { padding: 16px; }
 .intent-card h2, .intent-card h3 { font-size: 1.05rem; margin: 0 0 8px; }
@@ -688,7 +726,9 @@ img { max-width: 100%; display: block; }
 .footer-links a { font-weight: 700; text-decoration: none; color: var(--ink); }
 
 @media (min-width: 860px) {
-  .trip-finder { grid-template-columns: 1.85fr 0.82fr 0.78fr 0.78fr 0.95fr 1.05fr auto; align-items: end; }
+  .trip-finder { grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: end; }
+  .trip-finder .lime-btn { min-height: 46px; }
+  .scam-checker-form { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
   .fixture-dashboard { grid-template-columns: 1.7fr 1fr; align-items: start; }
   .fixture-list { padding-right: 4px; }
   .spotlight-aside { position: sticky; top: 84px; }
@@ -707,6 +747,9 @@ img { max-width: 100%; display: block; }
 }
 
 @media (max-width: 859px) {
+  .trip-finder { grid-template-columns: minmax(0, 1fr); }
+  .kpi-grid .kpi-hero { grid-column: 1 / -1; }
+  .kpi-price { white-space: nowrap; }
   .hero { min-height: 0; }
   .hero-copy { padding: 20px 0 18px; }
   .hero-actions { margin-bottom: 14px; }
@@ -728,24 +771,29 @@ img { max-width: 100%; display: block; }
   .site-nav {
     grid-area: nav;
     width: 100%;
-    display: flex;
-    flex-wrap: nowrap;
-    gap: 6px;
-    overflow-x: auto;
-    padding: 2px 18px 4px 0;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
-    mask-image: linear-gradient(90deg, #000 0%, #000 86%, transparent 100%);
-    -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 86%, transparent 100%);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    overflow: visible;
+    padding: 0;
+    mask-image: none;
+    -webkit-mask-image: none;
   }
-  .site-nav::-webkit-scrollbar { display: none; }
   .site-nav a {
-    flex: 0 0 auto;
-    padding: 7px 10px;
-    border-radius: 999px;
-    background: var(--gray);
-    color: var(--ink);
-    font-size: 0.82rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 8px 10px;
+    border-radius: 12px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    color: #0f172a;
+    font-size: 0.88rem;
+    font-weight: 800;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.2;
   }
   .club-hero { min-height: 320px; }
   .fixture-row {

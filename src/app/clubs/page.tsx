@@ -7,7 +7,7 @@ import { canonicalUrl } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Clubs and stadiums",
-  description: "Stadium photos, crests, and tourist ticket difficulty for Europe’s top 25 clubs.",
+  description: "Stadium photos, crests, and tourist ticket difficulty for 29 top European clubs.",
   alternates: { canonical: canonicalUrl("/clubs/") },
 };
 
@@ -27,7 +27,7 @@ export default function Page() {
           {
             "@context": "https://schema.org",
             "@type": "ItemList",
-            name: "FaceValueFC Top 25 European clubs",
+            name: "FaceValueFC European club ticket guides",
             numberOfItems: clubs.length,
             itemListElement: clubs.map((club, index) => ({
               "@type": "ListItem",

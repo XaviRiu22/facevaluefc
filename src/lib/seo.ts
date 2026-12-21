@@ -29,10 +29,14 @@ export function clampMetaDescription(text: string, max = 155): string {
   return cut.length <= max ? cut : cut.slice(0, max).replace(/\s+\S*$/, "").trim();
 }
 
-export function parseEurRange(value: string): { lowPrice: number; highPrice: number } {
+export function parsePriceRange(value: string): { lowPrice: number; highPrice: number } {
   const amounts = [...value.matchAll(/(\d+(?:[.,]\d+)?)/g)].map((match) => Number(match[1].replace(",", ".")));
   if (amounts.length === 0) return { lowPrice: 0, highPrice: 0 };
   return { lowPrice: Math.min(...amounts), highPrice: Math.max(...amounts) };
+}
+
+export function parseEurRange(value: string): { lowPrice: number; highPrice: number } {
+  return parsePriceRange(value);
 }
 
 export function clubMetaDescription(club: {

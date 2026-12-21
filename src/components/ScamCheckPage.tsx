@@ -1,5 +1,6 @@
 "use client";
 
+import { ScamChecker } from "@/components/ScamChecker";
 import { useLanguage } from "@/components/LanguageProvider";
 import { forumPain } from "@/lib/i18n";
 import { forumIntents } from "@/lib/media";
@@ -11,6 +12,8 @@ export function ScamCheckPage() {
       <p className="eyebrow">{copy.navScam}</p>
       <h1>{copy.scamTitlePage}</h1>
       <p className="page-lead">{copy.scamLead}</p>
+
+      <ScamChecker />
 
       <section className="intent-grid">
         {forumIntents.map((intent) => (

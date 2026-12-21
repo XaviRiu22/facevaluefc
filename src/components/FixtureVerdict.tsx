@@ -5,7 +5,7 @@ import { MatchdayOptions } from "@/components/MatchdayOptions";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
 import { officialTicketUrl } from "@/config/affiliates";
-import { cityLabel, formatEurRange, membershipChip, membershipCost, saleDropSummary } from "@/lib/clubs";
+import { cityLabel, formatPriceRange, membershipChip, membershipCost, saleDropSummary } from "@/lib/clubs";
 import { getClubMedia, formatFixtureWhen, type Fixture } from "@/lib/media";
 import { idLabel, membershipChipLabel, saleOddsLabel } from "@/lib/i18n";
 import { buildVerdict } from "@/lib/verdict";
@@ -40,7 +40,7 @@ export function FixtureVerdict({ fixture }: { fixture: Fixture }) {
             {fixture.home_team} {copy.vs} {fixture.away_team}
           </h2>
           <p>
-            {formatFixtureWhen(fixture.date_iso, locale)} {copy.utc}
+            {formatFixtureWhen(fixture.date_iso, locale, verdict.club.country)}
           </p>
           <p>
             {fixture.stadium} · {cityLabel(fixture.city, locale)}
@@ -51,7 +51,7 @@ export function FixtureVerdict({ fixture }: { fixture: Fixture }) {
         <div className="kpi-grid">
           <div className="kpi-tile kpi-hero">
             <p className="kpi-label">{copy.officialPrice}</p>
-            <p className="kpi-price">{formatEurRange(verdict.price, locale)}</p>
+            <p className="kpi-price">{formatPriceRange(verdict.price, locale)}</p>
           </div>
           <div className="kpi-tile">
             <p className="kpi-label">{copy.saleOdds}</p>

@@ -97,6 +97,9 @@ export type FixtureFilters = {
   to: string;
   competition: string;
   access: string;
+  league: string;
+  country: string;
+  bestOdds: string;
 };
 
 export function emptyFilters(): FixtureFilters {
@@ -107,27 +110,73 @@ export function emptyFilters(): FixtureFilters {
     to: media.date_window.to,
     competition: "all",
     access: "all",
+    league: "all",
+    country: "all",
+    bestOdds: "all",
   };
 }
 
-export function formatFixtureWhen(iso: string, locale: Locale): string {
+const COUNTRY_TIMEZONES: Record<string, string> = {
+  Spain: "Europe/Madrid",
+  Italy: "Europe/Rome",
+  Germany: "Europe/Berlin",
+  France: "Europe/Paris",
+  Netherlands: "Europe/Amsterdam",
+  England: "Europe/London",
+  Scotland: "Europe/London",
+  Portugal: "Europe/Lisbon",
+};
+
+export function stadiumTimeZone(country?: string): string {
+  if (!country) return "UTC";
+  return COUNTRY_TIMEZONES[country] ?? "UTC";
+}
+
+function localeTag(locale: Locale): string {
+  return locale === "es" ? "es-ES" : "en-GB";
+}
+
+function timezoneAbbreviation(iso: string, timeZone: string): string {
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone,
+    timeZoneName: "short",
+    hour: "2-digit",
+  }).formatToParts(new Date(iso));
+  const raw = parts.find((part) => part.type === "timeZoneName")?.value ?? "";
+  if (raw === "GMT" || raw === "UTC") return timeZone === "Europe/London" || timeZone === "Europe/Lisbon" ? "GMT" : raw;
+  if (raw === "GMT+1" || raw === "UTC+1") {
+    if (timeZone === "Europe/London") return "BST";
+    return "CET";
+  }
+  if (raw === "GMT+2" || raw === "UTC+2") return "CEST";
+  return raw;
+}
+
+export function formatFixtureWhen(iso: string, locale: Locale, country?: string): string {
+  const timeZone = stadiumTimeZone(country);
   const date = new Date(iso);
-  return new Intl.DateTimeFormat(locale === "es" ? "es-ES" : "en-GB", {
+  const when = new Intl.DateTimeFormat(localeTag(locale), {
     weekday: "short",
     day: "numeric",
     month: "short",
     year: "numeric",
     hour: "2-digit",
     minute: "2-digit",
-    timeZone: "UTC",
+    timeZone,
     hour12: false,
   }).format(date);
+  return `${when} ${timezoneAbbreviation(iso, timeZone)}`;
 }
 
-export function formatFixtureDay(iso: string, locale: Locale): { day: string; month: string; weekday: string } {
+export function formatFixtureDay(
+  iso: string,
+  locale: Locale,
+  country?: string,
+): { day: string; month: string; weekday: string } {
   const date = new Date(iso);
+  const timeZone = stadiumTimeZone(country);
   const fmt = (options: Intl.DateTimeFormatOptions) =>
-    new Intl.DateTimeFormat(locale === "es" ? "es-ES" : "en-GB", { ...options, timeZone: "UTC" }).format(date);
+    new Intl.DateTimeFormat(localeTag(locale), { ...options, timeZone }).format(date);
   return {
     day: fmt({ day: "2-digit" }),
     month: fmt({ month: "short" }),

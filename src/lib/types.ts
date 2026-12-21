@@ -29,7 +29,7 @@ export type Club = {
     level: IdCheckLevel;
     note: Localized;
   };
-  face_value_range_eur: {
+  face_value_range: {
     normal_match: string;
     big_match: string;
   };

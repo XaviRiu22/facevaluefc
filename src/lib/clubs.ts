@@ -10,6 +10,7 @@ export function getClub(id: string): Club | undefined {
 }
 
 export const leagues = [...new Set(clubs.map((club) => club.league))];
+export const countries = [...new Set(clubs.map((club) => club.country))];
 
 export const oddsRank: Record<OddsLevel, number> = {
   easy: 0,
@@ -24,15 +25,32 @@ export function typicalOdds(club: Club): OddsLevel {
 
 export function priceForTier(club: Club, tier: MatchTier): string {
   return tier === "normal_league"
-    ? club.face_value_range_eur.normal_match
-    : club.face_value_range_eur.big_match;
+    ? club.face_value_range.normal_match
+    : club.face_value_range.big_match;
 }
 
-export function formatEurRange(range: string, locale: Locale): string {
+export function officialPriceRange(club: Club): { normal: string; big: string } {
+  return {
+    normal: club.face_value_range.normal_match,
+    big: club.face_value_range.big_match,
+  };
+}
+
+export function priceCurrency(club: Club): "GBP" | "EUR" {
+  return club.country === "England" || club.country === "Scotland" ? "GBP" : "EUR";
+}
+
+export function formatPriceRange(range: string, locale: Locale): string {
   if (locale !== "es") return range;
   return range
     .replace(/€\s?(\d+(?:[.,]\d+)?)\s*[–-]\s*€\s?(\d+(?:[.,]\d+)?)/g, "$1 € – $2 €")
-    .replace(/€\s?(\d+(?:[.,]\d+)?)/g, "$1 €");
+    .replace(/€\s?(\d+(?:[.,]\d+)?)/g, "$1 €")
+    .replace(/£\s?(\d+(?:[.,]\d+)?)\s*[–-]\s*£\s?(\d+(?:[.,]\d+)?)/g, "$1 £ – $2 £")
+    .replace(/£\s?(\d+(?:[.,]\d+)?)/g, "$1 £");
+}
+
+export function formatEurRange(range: string, locale: Locale): string {
+  return formatPriceRange(range, locale);
 }
 
 export function membershipCost(club: Club, locale: Locale): string | null {
@@ -75,6 +93,10 @@ const saleDropShort: Record<string, { en: string; es: string }> = {
   "borussia-dortmund": { en: "4–5 weeks, members", es: "4–5 sem., socios" },
   psg: { en: "3–6 weeks ahead", es: "3–6 sem. antes" },
   ajax: { en: "Summer & winter waves", es: "Oleadas verano/invierno" },
+  "leeds-united": { en: "3–4 weeks, members", es: "3–4 sem., socios" },
+  celtic: { en: "1–3 weeks, public sale", es: "1–3 sem., venta pública" },
+  rangers: { en: "Members first, then ~2 wks", es: "Socios primero, luego ~2 sem." },
+  "west-ham": { en: "4–6 weeks before", es: "4–6 sem. antes" },
 };
 
 export function saleDropSummary(club: Club, locale: Locale): string {
@@ -113,6 +135,8 @@ const countryEs: Record<string, string> = {
   Germany: "Alemania",
   France: "Francia",
   Netherlands: "Países Bajos",
+  Scotland: "Escocia",
+  Portugal: "Portugal",
 };
 
 export function countryLabel(country: string, locale: Locale): string {
@@ -129,6 +153,8 @@ const cityEs: Record<string, string> = {
   Munich: "Múnich",
   Paris: "París",
   "Newcastle upon Tyne": "Newcastle",
+  Glasgow: "Glasgow",
+  Leeds: "Leeds",
 };
 
 export function cityLabel(city: string, locale: Locale): string {

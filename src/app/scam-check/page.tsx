@@ -6,7 +6,7 @@ import { canonicalUrl } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Scam Check",
-  description: "Forum-driven checks for sale windows, sitting together, foreign cards, ID rules, and unauthorized resale.",
+  description: "Paste a ticket website or seller scenario and get an instant official, partner, or high-risk verdict.",
   alternates: { canonical: canonicalUrl("/scam-check/") },
 };
 

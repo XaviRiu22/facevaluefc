@@ -60,7 +60,7 @@ export function HomePaths() {
                     {copy.nextHomeLabel}: {fixture.home_team} {copy.vs} {fixture.away_team}
                   </em>
                   <em>
-                    {formatFixtureWhen(fixture.date_iso, locale)} {copy.utc} · {cityLabel(fixture.city, locale)}
+                    {formatFixtureWhen(fixture.date_iso, locale, club.country)} · {cityLabel(fixture.city, locale)}
                   </em>
                 </span>
               </Link>

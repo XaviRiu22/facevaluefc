@@ -2,8 +2,14 @@
 
 import { FormEvent } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
-import { cityLabel } from "@/lib/clubs";
-import { fixtureCities, fixtureCompetitions, type FixtureFilters } from "@/lib/media";
+import { cityLabel, clubs, countryLabel, leagues } from "@/lib/clubs";
+import { fixtureCities, fixtureCompetitions, fixtures, type FixtureFilters } from "@/lib/media";
+
+const fixtureClubIds = new Set(fixtures.map((fixture) => fixture.home_club_id));
+const fixtureLeagues = leagues.filter((league) =>
+  clubs.some((club) => club.league === league && fixtureClubIds.has(club.id)),
+);
+const fixtureCountries = [...new Set(clubs.filter((club) => fixtureClubIds.has(club.id)).map((club) => club.country))].sort();
 
 export function TripFinder({
   filters,
@@ -49,10 +55,32 @@ export function TripFinder({
         </select>
       </label>
       <label>
+        <span>{copy.leagueLabel}</span>
+        <select value={filters.league} onChange={(event) => update("league", event.target.value)}>
+          <option value="all">{copy.filterAll}</option>
+          {fixtureLeagues.map((league) => (
+            <option key={league} value={league}>
+              {league}
+            </option>
+          ))}
+        </select>
+      </label>
+      <label>
+        <span>{copy.countryLabel}</span>
+        <select value={filters.country} onChange={(event) => update("country", event.target.value)}>
+          <option value="all">{copy.filterAll}</option>
+          {fixtureCountries.map((country) => (
+            <option key={country} value={country}>
+              {countryLabel(country, locale)}
+            </option>
+          ))}
+        </select>
+      </label>
+      <label className="date-field">
         <span>{copy.fromLabel}</span>
         <input type="date" value={filters.from} onChange={(event) => update("from", event.target.value)} />
       </label>
-      <label>
+      <label className="date-field">
         <span>{copy.toLabel}</span>
         <input type="date" value={filters.to} onChange={(event) => update("to", event.target.value)} />
       </label>
@@ -74,6 +102,13 @@ export function TripFinder({
           <option value="face_value">{copy.accessFace}</option>
           <option value="member_window">{copy.accessMember}</option>
           <option value="hospitality">{copy.accessHospitality}</option>
+        </select>
+      </label>
+      <label>
+        <span>{copy.bestOddsLabel}</span>
+        <select value={filters.bestOdds} onChange={(event) => update("bestOdds", event.target.value)}>
+          <option value="all">{copy.bestOddsAll}</option>
+          <option value="best">{copy.bestOddsBest}</option>
         </select>
       </label>
       <button type="submit" className="lime-btn">

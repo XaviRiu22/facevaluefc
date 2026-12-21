@@ -5,7 +5,7 @@ import { canonicalUrl } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Trip Finder",
-  description: "Search matches by city and travel dates, then check the legal face-value ticket route.",
+  description: "Filter 135 real fixtures by date range, league, country, and best general-sale odds, then check the legal ticket route.",
   alternates: { canonical: canonicalUrl("/trip-finder/") },
 };
 

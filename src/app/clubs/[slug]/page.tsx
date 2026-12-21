@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ClubGuide } from "@/components/ClubGuide";
 import { JsonLd } from "@/components/JsonLd";
-import { clubs, getClub } from "@/lib/clubs";
+import { clubs, getClub, priceCurrency } from "@/lib/clubs";
 import { fixturesForClub } from "@/lib/media";
-import { canonicalUrl, clubMetaDescription, ogImage, parseEurRange } from "@/lib/seo";
+import { canonicalUrl, clubMetaDescription, ogImage, parsePriceRange } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -88,10 +88,10 @@ export default async function Page({ params }: Props) {
             ],
           },
           ...upcoming.map((fixture) => {
-            const range = parseEurRange(
+            const range = parsePriceRange(
               fixture.match_tier === "normal_league"
-                ? club.face_value_range_eur.normal_match
-                : club.face_value_range_eur.big_match,
+                ? club.face_value_range.normal_match
+                : club.face_value_range.big_match,
             );
             return {
               "@context": "https://schema.org",
@@ -116,7 +116,7 @@ export default async function Page({ params }: Props) {
               offers: {
                 "@type": "Offer",
                 url: club.official_ticket_url,
-                priceCurrency: "EUR",
+                priceCurrency: priceCurrency(club),
                 lowPrice: range.lowPrice,
                 highPrice: range.highPrice,
                 availability: "https://schema.org/InStock",

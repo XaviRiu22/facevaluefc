@@ -1,6 +1,6 @@
 # FaceValueFC
 
-Independent bilingual guide to official face-value football tickets and matchday travel for Europe’s top 25 clubs.
+Independent bilingual guide to official face-value football tickets and matchday travel for 29 top European clubs.
 
 - Live site: [facevaluefc.com](https://facevaluefc.com)
 - Dataset: verified 20 December 2026, season 2026/27 (`src/data/clubs.json`)

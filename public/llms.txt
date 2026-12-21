@@ -2,7 +2,7 @@
 
 > Independent official-only European football ticket guide. FaceValueFC does not sell tickets and does not link to resellers, touts, or unofficial secondary markets.
 
-FaceValueFC is an independent bilingual (English/Spanish) guide to official face-value football tickets and matchday travel for Europe’s top 25 clubs. Every club page points to the club’s official ticket portal and records the verified general-sale window, membership rules, and EUR face-value price range.
+FaceValueFC is an independent bilingual (English/Spanish) guide to official face-value football tickets and matchday travel for 29 top European clubs. Every club page points to the club’s official ticket portal and records the verified general-sale window, membership rules, and local-currency face-value price range.
 
 - Site: https://facevaluefc.com/
 - Contact: hello@facevaluefc.com
@@ -12,9 +12,9 @@ FaceValueFC is an independent bilingual (English/Spanish) guide to official face
 
 - [Home](https://facevaluefc.com/): Find a match and the legal face-value ticket route.
 - [Fixtures](https://facevaluefc.com/fixtures/): Verified upcoming home fixtures with tourist ticket-access verdicts.
-- [Clubs](https://facevaluefc.com/clubs/): Directory of all 25 clubs, stadiums, and tourist difficulty.
-- [Trip Finder](https://facevaluefc.com/trip-finder/): Search matches by city and travel dates.
-- [Scam Check](https://facevaluefc.com/scam-check/): Sale windows, sitting together, foreign cards, ID rules, and unauthorized resale.
+- [Clubs](https://facevaluefc.com/clubs/): Directory of all 29 clubs, stadiums, and tourist difficulty.
+- [Trip Finder](https://facevaluefc.com/trip-finder/): Filter 135 fixtures by date range, league, country, and best general-sale odds.
+- [Scam Check](https://facevaluefc.com/scam-check/): Interactive checker for official portals, authorized partners, and unauthorized resale.
 
 ## Clubs
 
@@ -97,7 +97,7 @@ FaceValueFC is an independent bilingual (English/Spanish) guide to official face
 - Official ticket portal: https://www.arsenal.com/tickets
 - General-sale window: Ballot only for members ~6 weeks before kickoff; Premier League matches almost never reach general sale. Official Ticket Exchange opens to ballot entrants.
 - Membership: required; £38/year (~€45, Red Membership)
-- EUR face-value range: €38–€115 (normal match); €95–€198 (big match)
+- GBP face-value range: £32–£97 (normal match); £81–£168 (big match)
 
 ### Liverpool
 
@@ -106,7 +106,7 @@ FaceValueFC is an independent bilingual (English/Spanish) guide to official face
 - Official ticket portal: https://www.liverpoolfc.com/tickets
 - General-sale window: No general sale for Premier League games. Members enter bulk ballots in July (first half) and November (second half), plus additional member sales 1–2 weeks prior.
 - Membership: required; £42.99/year (~€51, All Red Full Membership)
-- EUR face-value range: €48–€75 (normal match); €55–€85 (big match)
+- GBP face-value range: £41–£64 (normal match); £47–£72 (big match)
 
 ### Manchester City
 
@@ -115,7 +115,7 @@ FaceValueFC is an independent bilingual (English/Spanish) guide to official face
 - Official ticket portal: https://www.mancity.com/tickets/mens
 - General-sale window: Bulk member sale opens in July for most of the season, with Ticket Exchange seats releasing 1–3 weeks before each match.
 - Membership: required; £38/year (~€45, Matchday Membership)
-- EUR face-value range: €35–€85 (normal match); €75–€115 (big match)
+- GBP face-value range: £30–£72 (normal match); £64–£97 (big match)
 
 ### Manchester United
 
@@ -124,7 +124,7 @@ FaceValueFC is an independent bilingual (English/Spanish) guide to official face
 - Official ticket portal: https://www.manutd.com/en/matches/tickets
 - General-sale window: Initial member release in summer, followed by member-only Ticket Exchange releases 2–4 weeks before kickoff. Rarely reaches general sale.
 - Membership: required; £37.50/year (~€44, Official Membership)
-- EUR face-value range: €45–€85 (normal match); €75–€120 (big match)
+- GBP face-value range: £38–£72 (normal match); £64–£102 (big match)
 
 ### Chelsea
 
@@ -133,7 +133,7 @@ FaceValueFC is an independent bilingual (English/Spanish) guide to official face
 - Official ticket portal: https://www.chelseafc.com/en/tickets/mens-tickets
 - General-sale window: League tickets do not reach general sale. Member sales open ~4–6 weeks before kickoff, followed by the official Ticket Exchange for members.
 - Membership: required; £35–£40/year (~€42–€47, True Blue Membership)
-- EUR face-value range: €33–€82 (normal match); €70–€95 (big match)
+- GBP face-value range: £28–£69 (normal match); £59–£81 (big match)
 
 ### Tottenham Hotspur
 
@@ -142,7 +142,7 @@ FaceValueFC is an independent bilingual (English/Spanish) guide to official face
 - Official ticket portal: https://www.tottenhamhotspur.com/tickets/mens-home-tickets/
 - General-sale window: Member sales open in scheduled windows 6–8 weeks ahead; official Ticket Exchange opens to One Hotspur members once sold out.
 - Membership: required; £45/year (~€53, One Hotspur Membership)
-- EUR face-value range: €45–€95 (normal match); €85–€130 (big match)
+- GBP face-value range: £38–£81 (normal match); £72–£110 (big match)
 
 ### Newcastle United
 
@@ -151,7 +151,7 @@ FaceValueFC is an independent bilingual (English/Spanish) guide to official face
 - Official ticket portal: https://www.newcastleunited.com/en/tickets
 - General-sale window: Members-only ballot opens ~4–5 weeks before kickoff; unsuccessful ballot entrants get access to member resale/returns.
 - Membership: required; £37/year (~€44, Mags Membership)
-- EUR face-value range: €45–€85 (normal match); €65–€105 (big match)
+- GBP face-value range: £38–£72 (normal match); £55–£89 (big match)
 
 ### Aston Villa
 
@@ -160,7 +160,7 @@ FaceValueFC is an independent bilingual (English/Spanish) guide to official face
 - Official ticket portal: https://tickets.avfc.co.uk/
 - General-sale window: Member sales open ~4–5 weeks before kickoff; remaining seats (if any) open to general sale ~2–3 weeks prior.
 - Membership: required; £40/year (~€47, Claret Membership)
-- EUR face-value range: €55–€95 (normal match); €75–€115 (big match)
+- GBP face-value range: £47–£81 (normal match); £64–£97 (big match)
 
 ### AC Milan
 
@@ -242,3 +242,39 @@ FaceValueFC is an independent bilingual (English/Spanish) guide to official face
 - General-sale window: Season fixtures release in bulk waves (summer and winter), with the official Ajax Resale platform running up to kickoff for sold-out games.
 - Membership: not mandatory; Free verified Ajax Account (SVA Membership €32.50/yr for priority)
 - EUR face-value range: €30–€85 (normal match); €55–€125 (big match)
+
+### Leeds United
+
+- Guide: https://facevaluefc.com/clubs/leeds-united/
+- Stadium: Elland Road, Leeds, England
+- Official ticket portal: https://tickets.leedsunited.com/
+- General-sale window: Member sales open about 3–4 weeks before kickoff in phased windows (Priority, Tracker ballot, then general members). League games rarely reach a public general sale.
+- Membership: required; £50/year (~€59, My Leeds Membership)
+- GBP face-value range: £35.50–£49.50 (normal match); £46.50–£62.50 (big match)
+
+### Celtic
+
+- Guide: https://facevaluefc.com/clubs/celtic/
+- Stadium: Celtic Park, Glasgow, Scotland
+- Official ticket portal: https://www.celticfc.com/tickets/
+- General-sale window: Selected league games reach general sale on celticfc.com/tickets, often 1–3 weeks before kickoff. Old Firm and many European nights sell out earlier to season-ticket holders.
+- Membership: not mandatory; Free Celtic FC Digital Account (required to buy online)
+- GBP face-value range: £37–£40 (normal match); £45–£55 (big match)
+
+### Rangers
+
+- Guide: https://facevaluefc.com/clubs/rangers/
+- Stadium: Ibrox Stadium, Glasgow, Scotland
+- Official ticket portal: https://tickets.rangers.co.uk/
+- General-sale window: MyGers members buy first; general sale, when tickets remain, typically opens about two weeks later and around two weeks before kickoff.
+- Membership: not mandatory; £50/year (~€59, MyGers Membership, optional priority)
+- GBP face-value range: £34–£39 (normal match); £39–£49 (big match)
+
+### West Ham United
+
+- Guide: https://facevaluefc.com/clubs/west-ham/
+- Stadium: London Stadium, London, England
+- Official ticket portal: https://www.whufc.com/en/tickets
+- General-sale window: Tickets go on sale 4–6 weeks before kickoff. Members buy first; remaining seats often open to general sale afterwards.
+- Membership: not mandatory; £35/year (~€41, Claret & Blue Membership, optional priority)
+- GBP face-value range: £25–£45 (normal match); £35–£65 (big match)
