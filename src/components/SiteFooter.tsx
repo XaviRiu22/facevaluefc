@@ -26,6 +26,7 @@ export function SiteFooter() {
           <Link href="/clubs">{copy.navClubs}</Link>
           <Link href="/trip-finder">{copy.navTrip}</Link>
           <Link href="/scam-check">{copy.navScam}</Link>
+          <Link href="/guides/football-in-london-january">{copy.navLondon}</Link>
         </div>
       </div>
     </footer>

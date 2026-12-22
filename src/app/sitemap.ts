@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { clubs, clubsDataset } from "@/lib/clubs";
+import { londonGuide, londonGuidePath } from "@/lib/londonGuide";
 import { canonicalUrl } from "@/lib/seo";
 
 export const dynamic = "force-static";
@@ -12,6 +13,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: canonicalUrl("/clubs/"), lastModified, changeFrequency: "weekly", priority: 0.9 },
     { url: canonicalUrl("/trip-finder/"), lastModified, changeFrequency: "weekly", priority: 0.8 },
     { url: canonicalUrl("/scam-check/"), lastModified, changeFrequency: "monthly", priority: 0.7 },
+    {
+      url: canonicalUrl(londonGuidePath),
+      lastModified: new Date(`${londonGuide.checked}T00:00:00Z`),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
     ...clubs.map((club) => ({
       url: canonicalUrl(`/clubs/${club.id}/`),
       lastModified: new Date(`${club.last_verified}T00:00:00Z`),

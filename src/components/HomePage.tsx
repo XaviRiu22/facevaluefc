@@ -62,6 +62,10 @@ export function HomePage() {
       </section>
 
       <div className="wrap home-stack">
+        <Link href="/guides/football-in-london-january" className="guide-teaser">
+          <span>{copy.londonTeaser}</span>
+          <span aria-hidden="true">→</span>
+        </Link>
         <HomePaths />
         <FixtureExplorer filters={filters} onFiltersChange={setFilters} showFinder={false} placement="home" />
 

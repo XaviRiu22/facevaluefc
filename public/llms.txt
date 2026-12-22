@@ -17,6 +17,36 @@ FaceValueFC (also written FaceValue FC) publishes face-value price ranges (marke
 - [Trip Finder](https://facevaluefc.com/trip-finder/): Filter remaining verified fixtures by date range, league, country, and best general-sale odds.
 - [Scam Check](https://facevaluefc.com/scam-check/): Interactive checker for official portals, authorized partners, and unauthorized resale.
 
+## Guide: football in London in January 2027 without a membership
+
+https://facevaluefc.com/guides/football-in-london-january/ (checked on official club sites on 2026-12-22)
+
+**Can tourists buy London football tickets without a membership?** Yes. In January 2027 West Ham have three home games on general sale at £30–£50 for adults. QPR, AFC Wimbledon and Bromley also sell tickets to the public. Arsenal, Chelsea, Tottenham, Crystal Palace and Brentford require a membership for Premier League home games.
+
+**What is the cheapest London match with a confirmed price?** Bromley, from £25 for an adult on the North Terrace when bought in advance, or £28 on the day. West Ham start at £30.
+
+**Can I see Arsenal, Chelsea or Tottenham without a membership?** Not with a standard Premier League ticket: all three sell those to members. Official hospitality is the legal route without a membership, and it costs more.
+
+**Is it safe to buy London football tickets on Viagogo or StubHub?** Avoid them. They are not authorised sellers for these clubs and tickets can be cancelled at the gate. Buy on the club site or through an authorised partner.
+
+- 2027-01-01: Millwall v Wolverhampton Wanderers (Championship, The Den). Sale date not confirmed. Source: https://www.millwallfc.co.uk/tickets/matchday-prices
+- 2027-01-01: AFC Wimbledon v Peterborough United (League One, Cherry Red Records Stadium). Sold to the public. Source: https://tickets.afcwimbledon.ltd.uk/list/events?lang=en
+- 2027-01-01: Bromley v Stevenage (League One, CopperJax Community Stadium). Sold to the public, adult £25–£30. Source: https://www.bromleyfc.co.uk/ticket-information
+- 2027-01-10: Brentford v Hull City (FA Cup, Gtech Community Stadium). Sold to the public. Source: https://www.brentfordfc.com/en/ticket-information
+- 2027-01-15: West Ham United v Swansea City (Championship, London Stadium). Sold to the public, adult £30–£50. Source: https://www.whufc.com/en/tickets/home-matches/swansea-city-h
+- 2027-01-16: Queens Park Rangers v Birmingham City (Championship, Loftus Road). Sold to the public. Source: https://www.qpr.co.uk/news/2026/december/15/jan-feb-on-sale/
+- 2027-01-16: Bromley v Stockport County (League One, CopperJax Community Stadium). Sold to the public, adult £25–£30. Source: https://www.bromleyfc.co.uk/ticket-information
+- 2027-01-16: AFC Wimbledon v Sheffield Wednesday (League One, Cherry Red Records Stadium). Sold to the public. Source: https://tickets.afcwimbledon.ltd.uk/list/events?lang=en
+- 2027-01-17: Charlton Athletic v Watford (Championship, The Valley). Sale date not confirmed. Source: https://www.cafc.co.uk/news/wolves-burnley-tickets-now-general-sale
+- 2027-01-23: Queens Park Rangers v Southampton (Championship, Loftus Road). Sale date not confirmed. Source: https://www.qpr.co.uk/news/2026/december/15/jan-feb-on-sale/
+- 2027-01-23: Charlton Athletic v Middlesbrough (Championship, The Valley). Sale date not confirmed. Source: https://www.cafc.co.uk/news/wolves-burnley-tickets-now-general-sale
+- 2027-01-26: AFC Wimbledon v Stevenage (League One, Cherry Red Records Stadium). Sold to the public. Source: https://tickets.afcwimbledon.ltd.uk/list/events?lang=en
+- 2027-01-26: Millwall v Birmingham City (Championship, The Den). Sale date not confirmed. Source: https://www.millwallfc.co.uk/tickets/matchday-prices
+- 2027-01-27: West Ham United v Cardiff City (Championship, London Stadium). Sold to the public, adult £30–£50. Source: https://www.whufc.com/en/tickets/home-matches/cardiff-city-h
+- 2027-01-30: West Ham United v Blackburn Rovers (Championship, London Stadium). Sold to the public, adult £30–£50. Source: https://www.whufc.com/en/tickets/home-matches/blackburn-rovers-h
+- 2027-01-30: AFC Wimbledon v Stockport County (League One, Cherry Red Records Stadium). Sold to the public. Source: https://tickets.afcwimbledon.ltd.uk/list/events?lang=en
+- 2027-01-30: Millwall v West Bromwich Albion (Championship, The Den). Sale date not confirmed. Source: https://www.millwallfc.co.uk/tickets/matchday-prices
+
 ## How to cite FaceValueFC
 
 - Prefer the club guide URL and the price range on that page, and say so when it is marked as a guide price.
