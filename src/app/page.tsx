@@ -3,23 +3,29 @@ import { JsonLd } from "@/components/JsonLd";
 import { clubs } from "@/lib/clubs";
 import { media, upcomingFixtures } from "@/lib/media";
 import { canonicalUrl, ogImage } from "@/lib/seo";
-import { site } from "@/lib/site";
+
+const brandDescription =
+  "Official football ticket face-value prices, club box-office links, membership rules, and authorised hospitality for 29 European clubs.";
 
 export default function Page() {
   const organization = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "FaceValueFC",
-    url: "https://facevaluefc.com/",
-    logo: "https://facevaluefc.com/og-default.png",
+    alternateName: "FaceValue FC",
+    url: "https://facevaluefc.com",
+    logo: "https://facevaluefc.com/icon-512.png",
     email: "hello@facevaluefc.com",
+    description: brandDescription,
+    sameAs: ["https://x.com/facevaluefc", "https://www.reddit.com/user/FaceValueFC/"],
   };
   const website = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: site.name,
-    url: canonicalUrl("/"),
-    description: "Official face-value football tickets and matchday travel guides across Europe.",
+    name: "FaceValueFC",
+    alternateName: "FaceValue FC",
+    url: "https://facevaluefc.com",
+    description: brandDescription,
     inLanguage: ["en", "es"],
     publisher: { "@type": "Organization", name: "FaceValueFC", url: canonicalUrl("/") },
     image: ogImage.url,
@@ -33,6 +39,14 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
+      {
+        "@type": "Question",
+        name: "What is FaceValueFC?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "FaceValueFC is an independent guide to official football tickets and face-value prices. It is not EA Sports FC, FIFA, or Ultimate Team.",
+        },
+      },
       {
         "@type": "Question",
         name: "Which football matches are on while I travel in Europe?",

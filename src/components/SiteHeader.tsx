@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { BrandLockup } from "@/components/LogoMark";
 import { useLanguage } from "@/components/LanguageProvider";
 
 export function SiteHeader() {
@@ -9,9 +10,8 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <div className="wrap header-inner">
-        <Link href="/" className="wordmark">
-          <span className="wordmark-mark" aria-hidden="true" />
-          FaceValueFC
+        <Link href="/" className="wordmark" aria-label={copy.brand}>
+          <BrandLockup tone="on-dark" />
         </Link>
         <nav className="site-nav" aria-label={copy.brand}>
           <Link href="/fixtures">{copy.navFixtures}</Link>

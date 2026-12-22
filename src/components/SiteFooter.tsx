@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { BrandLockup } from "@/components/LogoMark";
 import { useLanguage } from "@/components/LanguageProvider";
 
 export function SiteFooter() {
@@ -9,7 +10,10 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="wrap footer-grid">
         <div>
-          <p className="wordmark">FaceValueFC</p>
+          <p className="wordmark">
+            <BrandLockup tone="on-dark" />
+          </p>
+          <p className="brand-line">{copy.brandLine}</p>
           <p>{copy.footerBlurb}</p>
         </div>
         <div>

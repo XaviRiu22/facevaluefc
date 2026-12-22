@@ -26,7 +26,7 @@ Pushes to `main` run `.github/workflows/deploy-pages.yml`, which builds the stat
 - Static assets directory: `out`
 - Production URL: `https://facevaluefc.com`
 
-Alert signups are validated in the browser and saved in `localStorage`. There is no server API on the static host.
+Ticket alerts are email-only. The static site posts to `NEXT_PUBLIC_ALERTS_API_URL` (for example `https://alerts.facevaluefc.com/api/subscribe`). The Cloudflare Worker + D1 package lives in `workers/alerts-api/`. If the API URL is unset, the form shows a preview fallback instead of saving locally.
 
 ## Affiliate IDs
 
@@ -46,4 +46,6 @@ Verified P1 Travel destinations live on each club in `src/data/clubs.json` (`p1_
 - `npm run dev` — local server
 - `npm run build` — static export to `out/`
 - `npm run check:p1` — verify P1 Travel affiliate links in `out/`
+- `npm run generate:llms` — rebuild `public/llms.txt` from `src/data/clubs.json`
+- `npm run generate:icons` — rasterize the square logo mark into favicon and app icons
 - `npm start` — preview the static `out/` folder

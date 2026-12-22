@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { AlertSignup } from "@/components/AlertSignup";
 import { ClubDirectory } from "@/components/ClubDirectory";
 import { FixtureExplorer } from "@/components/FixtureExplorer";
 import { HomePaths } from "@/components/HomePaths";
@@ -39,6 +38,7 @@ export function HomePage() {
         <div className="hero-overlay" />
         <div className="wrap hero-copy">
           <p className="eyebrow">{copy.heroKicker.replace("{count}", String(upcomingCount))}</p>
+          <p className="brand-line brand-line-hero">{copy.brandLine}</p>
           <h1>{copy.heroTitle}</h1>
           <p>{copy.heroLead}</p>
           <div className="hero-actions">
@@ -90,7 +90,6 @@ export function HomePage() {
           </div>
           <ClubDirectory showTable={false} />
         </section>
-        <AlertSignup source="home" />
       </div>
     </main>
   );

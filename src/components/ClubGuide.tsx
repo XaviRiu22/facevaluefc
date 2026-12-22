@@ -1,16 +1,17 @@
 "use client";
 
 import Link from "next/link";
-import { AlertSignup } from "@/components/AlertSignup";
+import { AlertSignupForm } from "@/components/AlertSignupForm";
+import { ClubFaq } from "@/components/ClubFaq";
 import { FixtureExplorer } from "@/components/FixtureExplorer";
 import { MatchdayOptions } from "@/components/MatchdayOptions";
 import { P1HospitalityModule } from "@/components/P1HospitalityModule";
+import { RelatedClubs } from "@/components/RelatedClubs";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
 import { officialTicketUrl, slugToAdrefPart } from "@/config/affiliates";
 import {
   cityLabel,
-  clubs,
   countryLabel,
   formatCapacity,
   formatPriceRange,
@@ -29,7 +30,6 @@ const tiers: MatchTier[] = ["normal_league", "big_derby", "ucl_knockout"];
 export function ClubGuide({ club }: { club: Club }) {
   const { locale, copy } = useLanguage();
   const media = getClubMedia(club.id);
-  const related = clubs.filter((item) => item.league === club.league && item.id !== club.id).slice(0, 4);
   const chip = membershipChip(club);
   const cost = membershipCost(club, locale);
   const normalPrice = formatPriceRange(club.face_value_range.normal_match, locale);
@@ -261,21 +261,11 @@ export function ClubGuide({ club }: { club: Club }) {
           ) : null}
         </section>
 
-        <AlertSignup clubId={club.id} source="club" />
+        <ClubFaq club={club} />
 
-        {related.length > 0 ? (
-          <section className="related-row">
-            {related.map((item) => {
-              const relatedMedia = getClubMedia(item.id);
-              return (
-                <Link key={item.id} href={`/clubs/${item.id}`} className="related-chip">
-                  <SafeImage src={relatedMedia?.crest_url ?? ""} alt="" kind="crest" className="crest-sm" width={22} height={22} />
-                  {item.name}
-                </Link>
-              );
-            })}
-          </section>
-        ) : null}
+        <AlertSignupForm scope="club" clubSlug={club.id} clubName={club.name} />
+
+        <RelatedClubs club={club} />
       </div>
     </article>
   );
