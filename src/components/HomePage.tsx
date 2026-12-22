@@ -40,7 +40,7 @@ export function HomePage() {
           <p className="eyebrow">{copy.heroKicker.replace("{count}", String(upcomingCount))}</p>
           <p className="brand-line brand-line-hero">{copy.brandLine}</p>
           <h1>{copy.heroTitle}</h1>
-          <p>{copy.heroLead}</p>
+          <p className="hero-lead">{copy.heroLead}</p>
           <div className="hero-actions">
             <Link href="/trip-finder" className="lime-btn">
               {copy.heroTripCta}

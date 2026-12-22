@@ -383,6 +383,7 @@ img { max-width: 100%; display: block; }
   display: grid;
   gap: 6px;
   cursor: pointer;
+  color: var(--ink);
   box-shadow: 0 8px 20px rgba(15, 23, 42, 0.04);
 }
 .match-chip:hover { border-color: var(--lime); background: #f7fee7; box-shadow: 0 10px 24px rgba(11, 18, 32, 0.08); }
@@ -575,6 +576,7 @@ img { max-width: 100%; display: block; }
   border-radius: 16px;
   padding: 10px;
   cursor: pointer;
+  color: var(--ink);
 }
 .fixture-row:hover { background: #f7fee7; border-color: var(--lime); }
 .date-badge {
@@ -954,38 +956,25 @@ img { max-width: 100%; display: block; }
     grid-template-areas:
       "brand lang"
       "nav nav";
-    gap: 8px 12px;
+    gap: 0 12px;
     min-height: 0;
-    padding: 8px 0 10px;
+    padding: 8px 0 2px;
   }
   .wordmark { grid-area: brand; margin-right: 0; }
   .lang-toggle { grid-area: lang; }
   .site-nav {
     grid-area: nav;
-    width: 100%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-    overflow: visible;
-    padding: 0;
-    mask-image: none;
-    -webkit-mask-image: none;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 4px 10px;
   }
   .site-nav a {
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    justify-content: center;
-    min-height: 42px;
-    padding: 8px 10px;
-    border-radius: 12px;
-    background: #122033;
-    border: 1px solid rgba(255, 255, 255, 0.14);
+    min-height: 44px;
     color: #ffffff;
     font-size: 0.88rem;
-    font-weight: 600;
-    white-space: normal;
-    text-align: center;
-    line-height: 1.2;
   }
   .club-hero { min-height: 320px; }
   .fixture-row {
@@ -1007,8 +996,107 @@ img { max-width: 100%; display: block; }
   }
   .matchday-option-icon { width: 32px; height: 32px; }
   .matchday-option-action { padding: 6px 8px; }
-  .fixture-ticket-ctas { grid-template-columns: 1fr; }
   .p1-cta { width: 100%; }
+}
+
+@media (min-width: 860px) {
+  .only-mobile { display: none !important; }
+}
+
+/* Mobile: less copy, crests always whole, shorter home. */
+@media (max-width: 859px) {
+  .only-desktop,
+  .is-mobile-extra { display: none !important; }
+
+  .hero-lead,
+  .home-paths,
+  .next-clubs .page-lead,
+  .intent-strip .page-lead,
+  .fixture-explorer.is-home .match-strip { display: none; }
+  .hero-actions { flex-wrap: nowrap; margin-top: 18px; }
+  .hero-actions a { flex: 1 1 0; justify-content: center; text-align: center; font-size: 0.88rem; padding: 11px 8px; line-height: 1.2; }
+
+  .trip-finder.is-compact { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .trip-finder.is-compact > label:first-child,
+  .trip-finder.is-compact > button { grid-column: 1 / -1; }
+  .trip-finder.is-compact:not(.is-expanded) .finder-extra { display: none; }
+  .finder-more {
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    font-weight: 600;
+    min-height: 40px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+  }
+
+  .next-club-card {
+    display: flex;
+    align-items: flex-end;
+    min-height: 172px;
+  }
+  .next-club-card:nth-child(n + 7) { display: none; }
+  .next-club-copy { position: relative; left: auto; right: auto; bottom: auto; padding: 12px; min-width: 0; }
+  .next-club-copy .crest-md,
+  .club-photo-copy .crest-md {
+    width: 44px;
+    height: 44px;
+    padding: 6px;
+    margin-bottom: 4px;
+    background: var(--white);
+    border-radius: 999px;
+  }
+  .next-club-copy strong { line-height: 1.2; }
+
+  .fixture-list-panel { padding: 14px 10px; }
+  .fixture-item { grid-template-columns: auto minmax(0, 1fr); }
+  .fixture-item > * { grid-column: 1 / -1; }
+  .fixture-item > .fixture-guide-link { grid-column: 1; margin: 0 4px; min-height: 40px; }
+  .fixture-item > .alert-card-compact.is-closed {
+    grid-column: 2;
+    justify-self: end;
+    border: 0;
+    padding: 0;
+    margin: 0;
+  }
+  .alert-card-compact.is-closed .alert-trigger { min-height: 40px; padding: 8px 12px; font-size: 0.82rem; }
+  .fixture-meta { gap: 2px; font-size: 0.86rem; }
+  .show-all-fixtures { width: 100%; }
+
+  .home-stack { grid-template-columns: minmax(0, 1fr); }
+  .intent-grid {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    margin: 12px -16px 0;
+    padding: 0 16px 8px;
+    scroll-padding: 0 16px;
+  }
+  .intent-card { flex: 0 0 78%; scroll-snap-align: start; }
+
+  .fixture-list-panel .panel-head p { margin: 0; }
+  .home-clubs .panel-head a,
+  .home-clubs .club-filters label:not(:first-child),
+  .home-clubs .club-directory > .fine-print,
+  .home-clubs .club-photo,
+  .home-clubs .club-photo-overlay,
+  .home-clubs .club-photo-copy em,
+  .home-clubs .club-photo-copy .odds-pill { display: none; }
+  .home-clubs .club-photo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 0; }
+  .home-clubs .club-photo-card {
+    min-height: 104px;
+    display: grid;
+    place-items: center;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    color: var(--ink);
+  }
+  .home-clubs .club-photo-copy { position: static; justify-items: center; text-align: center; padding: 10px 4px; min-width: 0; }
+  .home-clubs .club-photo-copy strong { color: var(--ink); text-shadow: none; font-size: 0.8rem; line-height: 1.2; overflow-wrap: anywhere; }
+  .home-clubs .club-photo-copy .crest-md { padding: 0; border-radius: 0; background: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

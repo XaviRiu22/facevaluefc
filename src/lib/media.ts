@@ -151,7 +151,7 @@ function timezoneAbbreviation(iso: string, timeZone: string): string {
     hour: "2-digit",
   }).formatToParts(new Date(iso));
   const raw = parts.find((part) => part.type === "timeZoneName")?.value ?? "";
-  if (raw === "GMT" || raw === "UTC") return timeZone === "Europe/London" || timeZone === "Europe/Lisbon" ? "GMT" : raw;
+  if (raw === "GMT" || raw === "UTC" || raw === "GMT+0") return timeZone === "Europe/London" || timeZone === "Europe/Lisbon" ? "GMT" : raw;
   if (raw === "GMT+1" || raw === "UTC+1") {
     if (timeZone === "Europe/London") return "BST";
     return "CET";
@@ -174,6 +174,18 @@ export function formatFixtureWhen(iso: string, locale: Locale, country?: string)
     hour12: false,
   }).format(date);
   return `${when} ${timezoneAbbreviation(iso, timeZone)}`;
+}
+
+/** Kick-off time only, for compact mobile cards that already show the date. */
+export function formatFixtureTime(iso: string, locale: Locale, country?: string): string {
+  const timeZone = stadiumTimeZone(country);
+  const time = new Intl.DateTimeFormat(localeTag(locale), {
+    hour: "2-digit",
+    minute: "2-digit",
+    timeZone,
+    hour12: false,
+  }).format(new Date(iso));
+  return `${time} ${timezoneAbbreviation(iso, timeZone)}`;
 }
 
 export function formatFixtureDay(

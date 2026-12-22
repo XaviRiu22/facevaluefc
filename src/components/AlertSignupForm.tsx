@@ -83,7 +83,7 @@ export function AlertSignupForm({
 
   return (
     <section
-      className={compact ? "alert-card alert-card-compact" : "alert-card"}
+      className={compact ? `alert-card alert-card-compact${open ? "" : " is-closed"}` : "alert-card"}
       id={scope === "club" ? "club-alerts" : undefined}
     >
       {compact && !open ? (
