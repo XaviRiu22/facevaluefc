@@ -12,7 +12,7 @@
     "generate:icons": "python3 scripts/generate-brand-icons.py"
   },
   "dependencies": {
-    "next": "15.5.9",
+    "next": "15.5.31",
     "react": "19.1.0",
     "react-dom": "19.1.0"
   },
@@ -22,8 +22,13 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "15.5.9",
+    "eslint-config-next": "15.5.31",
     "typescript": "^5",
     "wrangler": "^4.176.0"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "^8.5.23"
+    }
   }
 }
