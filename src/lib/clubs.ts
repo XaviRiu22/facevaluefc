@@ -24,9 +24,11 @@ export function typicalOdds(club: Club): OddsLevel {
 }
 
 export function priceForTier(club: Club, tier: MatchTier): string {
-  return tier === "normal_league"
-    ? club.face_value_range.normal_match
-    : club.face_value_range.big_match;
+  if (tier === "normal_league") return club.face_value_range.normal_match;
+  if (tier === "ucl_knockout" && club.face_value_range.european_match) {
+    return club.face_value_range.european_match;
+  }
+  return club.face_value_range.big_match;
 }
 
 export function officialPriceRange(club: Club): { normal: string; big: string } {

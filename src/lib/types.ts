@@ -32,6 +32,7 @@ export type Club = {
   face_value_range: {
     normal_match: string;
     big_match: string;
+    european_match?: string;
   };
   tourist_odds: Record<
     MatchTier,

@@ -3,7 +3,7 @@
 Independent bilingual guide to official face-value football tickets and matchday travel for 29 top European clubs.
 
 - Live site: [facevaluefc.com](https://facevaluefc.com)
-- Dataset: verified 20 December 2026, season 2026/27 (`src/data/clubs.json`)
+- Dataset: verified 22 December 2026, season 2026/27 (`src/data/clubs.json`)
 - English is the default language; Spanish is available from the header toggle
 
 This repository is a Next.js static export. `npm run build` writes the site to `out/`. Production can be served from Cloudflare Workers Static Assets or GitHub Pages (`facevaluefc.com`).

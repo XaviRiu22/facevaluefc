@@ -33,6 +33,9 @@ export function ClubGuide({ club }: { club: Club }) {
   const cost = membershipCost(club, locale);
   const normalPrice = formatPriceRange(club.face_value_range.normal_match, locale);
   const bigPrice = formatPriceRange(club.face_value_range.big_match, locale);
+  const europeanPrice = club.face_value_range.european_match
+    ? formatPriceRange(club.face_value_range.european_match, locale)
+    : null;
   const portalUrl = officialTicketUrl(club);
 
   return (
@@ -68,6 +71,12 @@ export function ClubGuide({ club }: { club: Club }) {
               <p className="kpi-price">{normalPrice}</p>
               <p className="fine-print">
                 {copy.bigMatchPrice}: {bigPrice}
+                {europeanPrice ? (
+                  <>
+                    <br />
+                    {copy.europeanMatchPrice}: {europeanPrice}
+                  </>
+                ) : null}
               </p>
             </div>
             <div className="kpi-tile">
@@ -113,6 +122,13 @@ export function ClubGuide({ club }: { club: Club }) {
           </details>
         </section>
 
+        {club.id === "aston-villa" ? (
+          <section className="quick-answer">
+            <h2>{copy.boxingDayTravelTitle}</h2>
+            <p>{copy.boxingDayTravel}</p>
+          </section>
+        ) : null}
+
         <FixtureExplorer clubId={club.id} showStrip />
 
         <section>
@@ -153,6 +169,12 @@ export function ClubGuide({ club }: { club: Club }) {
                   {copy.normalMatchPrice}: {normalPrice}
                   <br />
                   {copy.bigMatchPrice}: {bigPrice}
+                  {europeanPrice ? (
+                    <>
+                      <br />
+                      {copy.europeanMatchPrice}: {europeanPrice}
+                    </>
+                  ) : null}
                 </td>
               </tr>
               <tr>

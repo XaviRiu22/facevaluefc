@@ -6,14 +6,14 @@ FaceValueFC is an independent bilingual (English/Spanish) guide to official face
 
 - Site: https://facevaluefc.com/
 - Contact: hello@facevaluefc.com
-- Dataset verified: 20 December 2026, season 2026/27
+- Dataset verified: 22 December 2026, season 2026/27
 
 ## Hub pages
 
 - [Home](https://facevaluefc.com/): Find a match and the legal face-value ticket route.
 - [Fixtures](https://facevaluefc.com/fixtures/): Verified upcoming home fixtures with tourist ticket-access verdicts.
 - [Clubs](https://facevaluefc.com/clubs/): Directory of all 29 clubs, stadiums, and tourist difficulty.
-- [Trip Finder](https://facevaluefc.com/trip-finder/): Filter 135 fixtures by date range, league, country, and best general-sale odds.
+- [Trip Finder](https://facevaluefc.com/trip-finder/): Filter remaining verified fixtures by date range, league, country, and best general-sale odds.
 - [Scam Check](https://facevaluefc.com/scam-check/): Interactive checker for official portals, authorized partners, and unauthorized resale.
 
 ## Clubs
@@ -158,9 +158,10 @@ FaceValueFC is an independent bilingual (English/Spanish) guide to official face
 - Guide: https://facevaluefc.com/clubs/aston-villa/
 - Stadium: Villa Park, Birmingham, England
 - Official ticket portal: https://tickets.avfc.co.uk/
-- General-sale window: Member sales open ~4–5 weeks before kickoff; remaining seats (if any) open to general sale ~2–3 weeks prior.
-- Membership: required; £40/year (~€47, Claret Membership)
-- GBP face-value range: £47–£81 (normal match); £64–£97 (big match)
+- General-sale window: Tickets go first to Adult and Junior Members, typically about 4–5 weeks before kickoff. The club expects most 2026/27 home games to sell out in that members window.
+- Membership: required; £50/year (~€59, Adult Membership)
+- GBP face-value range: £49.50–£62 (normal match); £61–£86.50 (big match); £89.50–£99 (Champions League league phase)
+- Boxing Day travel: UK National Rail services do not run on 26 December 2026; plan coach, car, taxi, or local bus alternatives to Villa Park.
 
 ### AC Milan
 

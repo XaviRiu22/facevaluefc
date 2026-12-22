@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T18:55:00Z",
+  "generated_at": "2026-12-22T08:00:00Z",
   "season": "2026/27",
   "date_window": {
-    "from": "2026-12-21",
+    "from": "2026-12-22",
     "to": "2027-02-28"
   },
   "hero_media": {
@@ -18,7 +18,7 @@
     "clubs": 29,
     "verified_club_crests": 29,
     "verified_stadium_photos": 30,
-    "upcoming_fixtures": 135,
+    "upcoming_fixtures": 145,
     "forum_intents": 5
   },
   "club_media": {
@@ -351,7 +351,8 @@
       "date_iso": "2026-12-26T12:30:00Z",
       "city": "Birmingham",
       "stadium": "Villa Park",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "£61–£86.50"
     },
     {
       "id": "espn-401878731",
@@ -364,6 +365,19 @@
       "date_iso": "2026-12-26T15:00:00Z",
       "city": "London",
       "stadium": "Tottenham Hotspur Stadium",
+      "match_tier": "normal_league"
+    },
+    {
+      "id": "espn-401878302",
+      "home_club_id": "celtic",
+      "home_team": "Celtic",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+      "away_team": "Motherwell",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
+      "competition": "Scottish Premiership",
+      "date_iso": "2026-12-26T15:00:00Z",
+      "city": "Glasgow",
+      "stadium": "Celtic Park",
       "match_tier": "normal_league"
     },
     {
@@ -443,6 +457,19 @@
       "city": "Birmingham",
       "stadium": "Villa Park",
       "match_tier": "big_derby"
+    },
+    {
+      "id": "espn-401879182",
+      "home_club_id": "leeds-united",
+      "home_team": "Leeds United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "away_team": "Everton",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "competition": "Premier League",
+      "date_iso": "2027-01-01T20:00:00Z",
+      "city": "Leeds",
+      "stadium": "Elland Road",
+      "match_tier": "normal_league"
     },
     {
       "id": "espn-401879185",
@@ -601,6 +628,19 @@
       "match_tier": "big_derby"
     },
     {
+      "id": "espn-401879171",
+      "home_club_id": "leeds-united",
+      "home_team": "Leeds United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "away_team": "Manchester City",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "competition": "Premier League",
+      "date_iso": "2027-01-06T20:15:00Z",
+      "city": "Leeds",
+      "stadium": "Elland Road",
+      "match_tier": "big_derby"
+    },
+    {
       "id": "espn-401874787",
       "home_club_id": "napoli",
       "home_team": "SSC Napoli",
@@ -650,6 +690,19 @@
       "date_iso": "2027-01-09T13:00:00Z",
       "city": "Madrid",
       "stadium": "Riyadh Air Metropolitano",
+      "match_tier": "normal_league"
+    },
+    {
+      "id": "espn-401878283",
+      "home_club_id": "celtic",
+      "home_team": "Celtic",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+      "away_team": "Dundee",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
+      "competition": "Scottish Premiership",
+      "date_iso": "2027-01-09T15:00:00Z",
+      "city": "Glasgow",
+      "stadium": "Celtic Park",
       "match_tier": "normal_league"
     },
     {
@@ -742,6 +795,19 @@
       "city": "Munich",
       "stadium": "Allianz Arena",
       "match_tier": "big_derby"
+    },
+    {
+      "id": "espn-401878314",
+      "home_club_id": "celtic",
+      "home_team": "Celtic",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+      "away_team": "Hibernian",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
+      "competition": "Scottish Premiership",
+      "date_iso": "2027-01-13T19:45:00Z",
+      "city": "Glasgow",
+      "stadium": "Celtic Park",
+      "match_tier": "normal_league"
     },
     {
       "id": "espn-401884673",
@@ -991,6 +1057,19 @@
       "match_tier": "ucl_knockout"
     },
     {
+      "id": "espn-401915475",
+      "home_club_id": "celtic",
+      "home_team": "Celtic",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+      "away_team": "Marseille",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+      "competition": "UEFA Europa League",
+      "date_iso": "2027-01-21T20:00:00Z",
+      "city": "Glasgow",
+      "stadium": "Celtic Park",
+      "match_tier": "ucl_knockout"
+    },
+    {
       "id": "espn-401875675",
       "home_club_id": "ajax",
       "home_team": "Ajax",
@@ -1132,6 +1211,19 @@
       "city": "Valencia",
       "stadium": "Estadio de Mestalla",
       "match_tier": "normal_league"
+    },
+    {
+      "id": "espn-401879160",
+      "home_club_id": "leeds-united",
+      "home_team": "Leeds United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "away_team": "Chelsea",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "competition": "Premier League",
+      "date_iso": "2027-01-25T20:00:00Z",
+      "city": "Leeds",
+      "stadium": "Elland Road",
+      "match_tier": "big_derby"
     },
     {
       "id": "espn-401915346",
@@ -1342,6 +1434,19 @@
       "match_tier": "normal_league"
     },
     {
+      "id": "espn-401878271",
+      "home_club_id": "celtic",
+      "home_team": "Celtic",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+      "away_team": "Falkirk",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
+      "competition": "Scottish Premiership",
+      "date_iso": "2027-01-31T15:00:00Z",
+      "city": "Glasgow",
+      "stadium": "Celtic Park",
+      "match_tier": "normal_league"
+    },
+    {
       "id": "espn-401884654",
       "home_club_id": "borussia-dortmund",
       "home_team": "Borussia Dortmund",
@@ -1470,6 +1575,19 @@
       "city": "Manchester",
       "stadium": "Old Trafford",
       "match_tier": "big_derby"
+    },
+    {
+      "id": "espn-401878710",
+      "home_club_id": "leeds-united",
+      "home_team": "Leeds United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "away_team": "AFC Bournemouth",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "competition": "Premier League",
+      "date_iso": "2027-02-06T15:00:00Z",
+      "city": "Leeds",
+      "stadium": "Elland Road",
+      "match_tier": "normal_league"
     },
     {
       "id": "espn-401884646",
@@ -1641,6 +1759,19 @@
       "match_tier": "normal_league"
     },
     {
+      "id": "espn-401878260",
+      "home_club_id": "celtic",
+      "home_team": "Celtic",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+      "away_team": "Heart of Midlothian",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+      "competition": "Scottish Premiership",
+      "date_iso": "2027-02-13T15:00:00Z",
+      "city": "Glasgow",
+      "stadium": "Celtic Park",
+      "match_tier": "normal_league"
+    },
+    {
       "id": "espn-401874998",
       "home_club_id": "as-roma",
       "home_team": "AS Roma",
@@ -1797,6 +1928,19 @@
       "match_tier": "normal_league"
     },
     {
+      "id": "espn-401879136",
+      "home_club_id": "leeds-united",
+      "home_team": "Leeds United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "away_team": "Aston Villa",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "competition": "Premier League",
+      "date_iso": "2027-02-20T15:00:00Z",
+      "city": "Leeds",
+      "stadium": "Elland Road",
+      "match_tier": "normal_league"
+    },
+    {
       "id": "espn-401875702",
       "home_club_id": "ajax",
       "home_team": "Ajax",
@@ -1950,6 +2094,19 @@
       "date_iso": "2027-02-27T15:00:00Z",
       "city": "London",
       "stadium": "Tottenham Hotspur Stadium",
+      "match_tier": "big_derby"
+    },
+    {
+      "id": "espn-401878247",
+      "home_club_id": "celtic",
+      "home_team": "Celtic",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+      "away_team": "Rangers",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+      "competition": "Scottish Premiership",
+      "date_iso": "2027-02-27T15:00:00Z",
+      "city": "Glasgow",
+      "stadium": "Celtic Park",
       "match_tier": "big_derby"
     },
     {

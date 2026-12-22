@@ -12,7 +12,7 @@ export const copy = {
     navScam: "Scam Check",
     langToggle: "Language",
     skip: "Skip to content",
-    heroKicker: "Season 2026/27 · 135 verified home fixtures",
+    heroKicker: "Season 2026/27 · {count} verified home fixtures",
     heroTitle: "Find the match. Check the legal ticket route.",
     heroLead:
       "Search a club, opponent, city, or stadium, then set your travel dates. Every verdict uses the real fixture and the verified club rules.",
@@ -148,7 +148,7 @@ export const copy = {
     footerAffiliate:
       "Some hotel, stadium-tour, and package links are affiliate links. FaceValueFC may earn a commission if you book, at no extra cost to you.",
     footerData:
-      "Club rules come from the verified 20 December 2026 dataset. Fixtures, crests, and stadium photos cover 21 December 2026 to 28 February 2027.",
+      "Club rules come from the verified 22 December 2026 dataset. Fixtures, crests, and stadium photos cover remaining 2026/27 home games through 28 February 2027.",
     footerLegal: "Always confirm prices, sale times, and ID rules on the club’s official portal before you travel.",
     notFoundTitle: "Page not found",
     notFoundLead: "That club or page is not in the verified FaceValueFC dataset.",
@@ -177,6 +177,7 @@ export const copy = {
     officialPortalLink: "Official box office",
     normalMatchPrice: "Normal match",
     bigMatchPrice: "Big match",
+    europeanMatchPrice: "European match",
     scamCheckerTitle: "Check a website or seller",
     scamCheckerLead: "Paste a domain, URL, or seller scenario. FaceValueFC returns an instant verdict and the official club route.",
     scamCheckerPlaceholder: "stubhub.com, realmadrid.com, or “DM on X asking for bank transfer”",
@@ -187,6 +188,9 @@ export const copy = {
     scamVerdictRisk: "High Risk / Unauthorized Resale",
     tripAlertLead: "Get general-sale alerts for the clubs on your trip.",
     photoCredit: "Stadium photo",
+    boxingDayTravelTitle: "Boxing Day travel note",
+    boxingDayTravel:
+      "UK National Rail services do not run on Boxing Day (26 December 2026), and Birmingham New Street is closed for engineering work from 24–28 December. International fans travelling to Villa Park for Aston Villa vs Leeds United should plan coach, car, taxi, or local bus alternatives. West Midlands Railway to Witton or Aston will not run that day.",
     intentsTitle: "What travelling fans actually search",
     intentsLead: "Sale windows, sitting together, foreign cards, ID checks, and avoiding unauthorized resale.",
     menu: "Menu",
@@ -201,7 +205,7 @@ export const copy = {
     navScam: "Antiestafas",
     langToggle: "Idioma",
     skip: "Saltar al contenido",
-    heroKicker: "Temporada 2026/27 · 135 partidos locales verificados",
+    heroKicker: "Temporada 2026/27 · {count} partidos locales verificados",
     heroTitle: "Encuentra el partido. Comprueba la vía legal.",
     heroLead:
       "Busca club, rival, ciudad o estadio y marca tus fechas de viaje. Cada veredicto usa el partido real y las normas verificadas del club.",
@@ -337,7 +341,7 @@ export const copy = {
     footerAffiliate:
       "Algunos enlaces de hoteles, tours y paquetes son de afiliación. FaceValueFC puede cobrar comisión si reservas, sin coste extra para ti.",
     footerData:
-      "Las normas de club salen del dataset verificado el 20 de diciembre de 2026. Partidos, escudos y fotos cubren del 21 de diciembre de 2026 al 28 de febrero de 2027.",
+      "Las normas de club salen del dataset verificado el 22 de diciembre de 2026. Partidos, escudos y fotos cubren los partidos en casa restantes de 2026/27 hasta el 28 de febrero de 2027.",
     footerLegal: "Confirma siempre precios, plazos y normas de identidad en el portal oficial del club antes de viajar.",
     notFoundTitle: "Página no encontrada",
     notFoundLead: "Ese club o página no está en el dataset verificado de FaceValueFC.",
@@ -366,6 +370,7 @@ export const copy = {
     officialPortalLink: "Taquilla oficial",
     normalMatchPrice: "Partido normal",
     bigMatchPrice: "Partido grande",
+    europeanMatchPrice: "Partido europeo",
     scamCheckerTitle: "Revisa una web o un vendedor",
     scamCheckerLead: "Pega un dominio, una URL o un caso de venta. FaceValueFC da un veredicto al momento y la vía oficial del club.",
     scamCheckerPlaceholder: "stubhub.com, realmadrid.com o «MD en X pidiendo transferencia»",
@@ -376,6 +381,9 @@ export const copy = {
     scamVerdictRisk: "Alto riesgo / reventa no autorizada",
     tripAlertLead: "Recibe alertas de venta general de los clubes de tu viaje.",
     photoCredit: "Foto del estadio",
+    boxingDayTravelTitle: "Nota de viaje para Boxing Day",
+    boxingDayTravel:
+      "Los trenes de National Rail no circulan el Boxing Day (26 de diciembre de 2026) y Birmingham New Street está cerrada por obras del 24 al 28 de diciembre. Si viajas desde fuera a Villa Park para Aston Villa vs Leeds United, planifica autocar, coche, taxi o autobús local. West Midlands Railway hacia Witton o Aston no funcionará ese día.",
     intentsTitle: "Lo que de verdad buscan los aficionados de viaje",
     intentsLead: "Plazos de venta, sentarse juntos, tarjetas extranjeras, control de DNI y evitar la reventa no autorizada.",
     menu: "Menú",

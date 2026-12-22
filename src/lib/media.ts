@@ -1,4 +1,5 @@
 import mediaDataset from "@/data/media-and-fixtures.json";
+import { buildTimeMs, calendarDateLocal, laterDate, upcomingFixtures as filterUpcoming } from "@/lib/freshness";
 import type { Locale } from "@/lib/types";
 
 export type ClubMedia = {
@@ -24,6 +25,7 @@ export type Fixture = {
   city: string;
   stadium: string;
   match_tier: "normal_league" | "big_derby" | "ucl_knockout";
+  face_value?: string;
 };
 
 export type ForumIntent = {
@@ -59,21 +61,27 @@ export const media = mediaDataset as MediaDataset;
 export const fixtures = [...media.fixtures].sort((a, b) => a.date_iso.localeCompare(b.date_iso));
 export const clubMedia = media.club_media;
 export const forumIntents = media.forum_intents;
-export const fixtureCities = [...new Set(fixtures.map((fixture) => fixture.city))].sort();
-export const fixtureCompetitions = [...new Set(fixtures.map((fixture) => fixture.competition))].sort();
+
+export function upcomingFixtureList(nowMs = buildTimeMs()): Fixture[] {
+  return filterUpcoming(fixtures, nowMs);
+}
+
+export const upcomingFixtures = upcomingFixtureList();
+export const fixtureCities = [...new Set(upcomingFixtures.map((fixture) => fixture.city))].sort();
+export const fixtureCompetitions = [...new Set(upcomingFixtures.map((fixture) => fixture.competition))].sort();
 
 export function getClubMedia(clubId: string): ClubMedia | undefined {
   return clubMedia[clubId];
 }
 
-export function fixturesForClub(clubId: string): Fixture[] {
-  return fixtures.filter((fixture) => fixture.home_club_id === clubId);
+export function fixturesForClub(clubId: string, nowMs = buildTimeMs()): Fixture[] {
+  return upcomingFixtureList(nowMs).filter((fixture) => fixture.home_club_id === clubId);
 }
 
-export function nextHomeFixtures(limit = 8): Fixture[] {
+export function nextHomeFixtures(limit = 8, nowMs = buildTimeMs()): Fixture[] {
   const seen = new Set<string>();
   const rows: Fixture[] = [];
-  for (const fixture of fixtures) {
+  for (const fixture of upcomingFixtureList(nowMs)) {
     if (seen.has(fixture.home_club_id)) continue;
     seen.add(fixture.home_club_id);
     rows.push(fixture);
@@ -102,11 +110,11 @@ export type FixtureFilters = {
   bestOdds: string;
 };
 
-export function emptyFilters(): FixtureFilters {
+export function emptyFilters(nowMs = buildTimeMs()): FixtureFilters {
   return {
     query: "",
     city: "all",
-    from: media.date_window.from,
+    from: laterDate(media.date_window.from, calendarDateLocal(nowMs)),
     to: media.date_window.to,
     competition: "all",
     access: "all",

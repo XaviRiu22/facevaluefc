@@ -1,7 +1,7 @@
 import { HomePage } from "@/components/HomePage";
 import { JsonLd } from "@/components/JsonLd";
 import { clubs } from "@/lib/clubs";
-import { fixtures, media } from "@/lib/media";
+import { media, upcomingFixtures } from "@/lib/media";
 import { canonicalUrl, ogImage } from "@/lib/seo";
 import { site } from "@/lib/site";
 
@@ -38,7 +38,7 @@ export default function Page() {
         name: "Which football matches are on while I travel in Europe?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: `FaceValueFC lists ${fixtures.length} verified home fixtures from ${media.date_window.from} to ${media.date_window.to} across ${clubs.length} top European clubs.`,
+          text: `FaceValueFC lists ${upcomingFixtures.length} verified home fixtures from ${media.date_window.from} to ${media.date_window.to} across ${clubs.length} top European clubs.`,
         },
       },
       {
