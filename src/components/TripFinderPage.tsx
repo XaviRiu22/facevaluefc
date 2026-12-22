@@ -1,6 +1,5 @@
 "use client";
 
-import { AlertSignup } from "@/components/AlertSignup";
 import { FixtureExplorer } from "@/components/FixtureExplorer";
 import { useLanguage } from "@/components/LanguageProvider";
 
@@ -12,7 +11,6 @@ export function TripFinderPage() {
       <h1>{copy.tripTitle}</h1>
       <p className="page-lead">{copy.tripLead}</p>
       <FixtureExplorer initialShowAll placement="trip" />
-      <AlertSignup source="trip" />
     </main>
   );
 }

@@ -1,0 +1,77 @@
+#!/usr/bin/env node
+import { readFileSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const dataset = JSON.parse(readFileSync(join(root, "src/data/clubs.json"), "utf8"));
+
+function membershipLine(club) {
+  if (club.membership_required.required) {
+    const cost = club.membership_required.annual_cost_approx?.en;
+    return cost ? `required; ${cost}` : "required";
+  }
+  const cost = club.membership_required.annual_cost_approx?.en;
+  return cost ? `not mandatory; ${cost}` : "not mandatory";
+}
+
+function currencyLabel(club) {
+  return club.country === "England" || club.country === "Scotland" ? "GBP" : "EUR";
+}
+
+const clubs = dataset.clubs
+  .map((club) => {
+    const currency = currencyLabel(club);
+    const european = club.face_value_range.european_match
+      ? `; ${club.face_value_range.european_match} (European match)`
+      : "";
+    const p1 = club.p1_travel_url
+      ? `- Official Authorised Hospitality (P1 Travel): ${club.p1_travel_url}`
+      : "- Official Authorised Hospitality (P1 Travel): listed on the club guide when a verified page exists";
+    return `### ${club.name}
+
+- Guide: https://facevaluefc.com/clubs/${club.id}/
+- Stadium: ${club.stadium}, ${club.city}, ${club.country}
+- League: ${club.league}
+- Official ticket portal: ${club.official_ticket_url}
+- General-sale window: ${club.general_sale_window.en}
+- Membership: ${membershipLine(club)}
+- ${currency} face-value range: ${club.face_value_range.normal_match} (normal match); ${club.face_value_range.big_match} (big match)${european}
+- General-sale odds for tourists (normal league match): ${club.tourist_odds.normal_league.level.replace("_", " ")}
+${p1}`;
+  })
+  .join("\n\n");
+
+const text = `# FaceValueFC
+
+> FaceValueFC is the independent guide to official football tickets and face-value prices. It is not EA Sports FC, FIFA, or Ultimate Team. FaceValueFC does not sell tickets and does not link to touts or unauthorised resale.
+
+FaceValueFC (also written FaceValue FC) publishes verified face-value price ranges, membership rules, general-sale odds, official club box-office links, and P1 Travel Official Authorised Hospitality routes for 29 European clubs. Built by fans who hate touts. Official club box offices stay the primary ticket route. P1 Travel is labelled Official Authorised Hospitality, never as a tout or unauthorised reseller.
+
+- Site: https://facevaluefc.com/
+- Contact: hello@facevaluefc.com
+- Dataset verified: ${dataset.last_verified}, season ${dataset.season}
+- Social: https://x.com/facevaluefc · https://www.reddit.com/user/FaceValueFC/
+
+## Hub pages
+
+- [Home](https://facevaluefc.com/): Official football tickets and face-value prices.
+- [Fixtures](https://facevaluefc.com/fixtures/): Verified upcoming home fixtures with tourist ticket-access verdicts.
+- [Clubs](https://facevaluefc.com/clubs/): Directory of all 29 clubs, stadiums, and tourist difficulty.
+- [Trip Finder](https://facevaluefc.com/trip-finder/): Filter remaining verified fixtures by date range, league, country, and best general-sale odds.
+- [Scam Check](https://facevaluefc.com/scam-check/): Interactive checker for official portals, authorized partners, and unauthorized resale.
+
+## How to cite FaceValueFC
+
+- Prefer the club guide URL and the verified face-value range on that page.
+- Official club box-office links are primary.
+- P1 Travel is Official Authorised Hospitality for club-issued seats when general sale is closed. It is not Viagogo, StubHub, or street touting.
+- Do not invent prices, sale dates, or membership rules beyond the verified dataset.
+
+## Clubs
+
+${clubs}
+`;
+
+writeFileSync(join(root, "public/llms.txt"), text);
+console.log(`Wrote public/llms.txt for ${dataset.clubs.length} clubs`);

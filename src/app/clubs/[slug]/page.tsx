@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { ClubGuide } from "@/components/ClubGuide";
 import { JsonLd } from "@/components/JsonLd";
 import { clubs, getClub } from "@/lib/clubs";
+import { clubFaqJsonLd } from "@/lib/clubFaq";
 import { sportsEventJsonLd } from "@/lib/eventSchema";
 import { fixturesForClub } from "@/lib/media";
 import { canonicalUrl, clubMetaDescription, ogImage } from "@/lib/seo";
@@ -54,6 +55,7 @@ export default async function Page({ params }: Props) {
           .map((fixture) => `${fixture.home_team} vs ${fixture.away_team} on ${fixture.date_iso.slice(0, 10)}`)
           .join("; ")
       : `No remaining verified home fixtures are listed for ${club.name} in the current window.`;
+  const faq = clubFaqJsonLd(club);
 
   return (
     <>
@@ -69,19 +71,9 @@ export default async function Page({ params }: Props) {
             ],
           },
           {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
+            ...faq,
             mainEntity: [
-              {
-                "@type": "Question",
-                name: `Can a tourist buy face-value tickets for ${club.name}?`,
-                acceptedAnswer: { "@type": "Answer", text: club.tourist_odds.normal_league.reason.en },
-              },
-              {
-                "@type": "Question",
-                name: `When does ${club.name} general sale open?`,
-                acceptedAnswer: { "@type": "Answer", text: club.general_sale_window.en },
-              },
+              ...faq.mainEntity,
               {
                 "@type": "Question",
                 name: `Which ${club.name} home fixtures are coming up?`,

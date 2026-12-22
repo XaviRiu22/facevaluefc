@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { AccessPill } from "@/components/AccessPill";
+import { AlertSignupForm } from "@/components/AlertSignupForm";
 import { FixtureTicketCtas } from "@/components/FixtureTicketCtas";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
@@ -62,6 +63,16 @@ export function FixtureRow({
         <Link href={`/clubs/${club.id}`} className="fixture-guide-link">
           {copy.clubGuideLink}: {club.name}
         </Link>
+      ) : null}
+      {club && (placement === "home" || placement === "fixture") ? (
+        <AlertSignupForm
+          compact
+          scope="match"
+          clubSlug={club.id}
+          clubName={club.name}
+          fixtureId={fixture.id}
+          fixtureLabel={`${fixture.home_team} vs ${fixture.away_team} · ${fixture.date_iso.slice(0, 10)}`}
+        />
       ) : null}
     </div>
   );
