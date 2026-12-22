@@ -50,6 +50,11 @@ export type Club = {
     tour_name: Localized;
   };
   p1_travel_partner: boolean;
+  p1_travel_page?: "organizer" | "league";
+  p1_travel_url?: string;
+  p1_travel_url_es?: string;
+  p1_travel_note?: string;
+  p1_travel_verified?: string;
   last_verified: string;
 };
 

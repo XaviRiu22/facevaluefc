@@ -28,7 +28,7 @@ export function MatchdayOption({
       className="matchday-option"
       href={href}
       target="_blank"
-      rel="noopener noreferrer sponsored"
+      rel="sponsored noopener noreferrer"
       aria-label={`${title}. ${hint}. ${copy.ctaCheck} (${copy.opensNewTab})`}
     >
       <span className="matchday-option-icon" aria-hidden="true">

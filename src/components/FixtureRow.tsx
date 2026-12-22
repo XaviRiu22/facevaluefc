@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { AccessPill } from "@/components/AccessPill";
+import { FixtureTicketCtas } from "@/components/FixtureTicketCtas";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
 import { cityLabel, getClub } from "@/lib/clubs";
@@ -12,10 +13,12 @@ export function FixtureRow({
   fixture,
   selected,
   onSelect,
+  placement,
 }: {
   fixture: Fixture;
   selected?: boolean;
   onSelect: (fixture: Fixture) => void;
+  placement: "home" | "fixture" | "club" | "trip";
 }) {
   const { locale, copy } = useLanguage();
   const club = getClub(fixture.home_club_id);
@@ -54,6 +57,7 @@ export function FixtureRow({
         </span>
         <AccessPill access={access} locale={locale} />
       </button>
+      {club ? <FixtureTicketCtas fixture={fixture} club={club} placement={placement} /> : null}
       {club ? (
         <Link href={`/clubs/${club.id}`} className="fixture-guide-link">
           {copy.clubGuideLink}: {club.name}

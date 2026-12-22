@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "check:p1": "node scripts/check-p1-travel-links.mjs"
   },
   "dependencies": {
     "next": "15.5.9",
