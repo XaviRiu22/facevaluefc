@@ -10,7 +10,7 @@ export function FixturesPage() {
       <p className="eyebrow">{copy.navFixtures}</p>
       <h1>{copy.upcoming}</h1>
       <p className="page-lead">{copy.fixturesLead}</p>
-      <FixtureExplorer initialShowAll />
+      <FixtureExplorer initialShowAll placement="fixture" />
     </main>
   );
 }

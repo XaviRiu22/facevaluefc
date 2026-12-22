@@ -96,7 +96,12 @@
       "face_value_range": {
         "normal_match": "€55–€165",
         "big_match": "€120–€350"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/real-madrid",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/real-madrid",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/real-madrid returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "fc-barcelona",
@@ -190,7 +195,12 @@
       "face_value_range": {
         "normal_match": "€59–€175",
         "big_match": "€140–€390"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/fc-barcelona",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/fc-barcelona",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/fc-barcelona returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "atletico-madrid",
@@ -280,7 +290,12 @@
       "face_value_range": {
         "normal_match": "€35–€110",
         "big_match": "€90–€240"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/atletico-madrid",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/atletico-madrid",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/atletico-madrid returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "sevilla-fc",
@@ -367,7 +382,12 @@
       "face_value_range": {
         "normal_match": "€30–€95",
         "big_match": "€80–€195"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/sevilla",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/sevilla",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/sevilla returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "real-betis",
@@ -454,7 +474,12 @@
       "face_value_range": {
         "normal_match": "€30–€95",
         "big_match": "€75–€190"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/real-betis",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/real-betis",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/real-betis returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "athletic-club",
@@ -544,7 +569,12 @@
       "face_value_range": {
         "normal_match": "€40–€115",
         "big_match": "€90–€210"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/athletic-bilbao",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/athletic-bilbao",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/athletic-bilbao returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "valencia-cf",
@@ -631,7 +661,12 @@
       "face_value_range": {
         "normal_match": "€25–€90",
         "big_match": "€70–€180"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/valencia",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/valencia",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/valencia returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "real-sociedad",
@@ -718,7 +753,12 @@
       "face_value_range": {
         "normal_match": "€30–€95",
         "big_match": "€80–€185"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/real-sociedad",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/real-sociedad",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/real-sociedad returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "arsenal",
@@ -812,7 +852,12 @@
       "face_value_range": {
         "normal_match": "£32–£97",
         "big_match": "£81–£168"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/arsenal",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/arsenal",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/arsenal returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "liverpool",
@@ -902,7 +947,12 @@
       "face_value_range": {
         "normal_match": "£41–£64",
         "big_match": "£47–£72"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/liverpool",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/liverpool",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/liverpool returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "manchester-city",
@@ -992,7 +1042,12 @@
       "face_value_range": {
         "normal_match": "£30–£72",
         "big_match": "£64–£97"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/manchester-city",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/manchester-city",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/manchester-city returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "manchester-united",
@@ -1082,7 +1137,12 @@
       "face_value_range": {
         "normal_match": "£38–£72",
         "big_match": "£64–£102"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/manchester-united",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/manchester-united",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/manchester-united returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "chelsea",
@@ -1172,7 +1232,12 @@
       "face_value_range": {
         "normal_match": "£28–£69",
         "big_match": "£59–£81"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/chelsea",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/chelsea",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/chelsea returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "tottenham-hotspur",
@@ -1262,7 +1327,12 @@
       "face_value_range": {
         "normal_match": "£38–£81",
         "big_match": "£72–£110"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/tottenham-hotspur",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/tottenham-hotspur",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/tottenham-hotspur returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "newcastle-united",
@@ -1352,7 +1422,12 @@
       "face_value_range": {
         "normal_match": "£38–£72",
         "big_match": "£55–£89"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/newcastle-united",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/newcastle-united",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/newcastle-united returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "aston-villa",
@@ -1447,7 +1522,12 @@
         "normal_match": "£49.50–£62",
         "big_match": "£61–£86.50",
         "european_match": "£89.50–£99"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/aston-villa",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/aston-villa",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/aston-villa returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "ac-milan",
@@ -1541,7 +1621,12 @@
       "face_value_range": {
         "normal_match": "€25–€115",
         "big_match": "€65–€260"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/ac-milan",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/ac-milan",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/ac-milan returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "inter-milan",
@@ -1631,7 +1716,12 @@
       "face_value_range": {
         "normal_match": "€25–€120",
         "big_match": "€65–€260"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/fc-internazionale-milano",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/fc-internazionale-milano",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/fc-internazionale-milano returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "juventus",
@@ -1721,7 +1811,12 @@
       "face_value_range": {
         "normal_match": "€35–€125",
         "big_match": "€75–€230"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/juventus",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/juventus",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/juventus returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "as-roma",
@@ -1812,7 +1907,12 @@
       "face_value_range": {
         "normal_match": "€25–€110",
         "big_match": "€60–€210"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/as-roma",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/as-roma",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/as-roma returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "napoli",
@@ -1906,7 +2006,12 @@
       "face_value_range": {
         "normal_match": "€25–€115",
         "big_match": "€55–€210"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/napoli",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/napoli",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/napoli returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "bayern-munich",
@@ -1996,7 +2101,12 @@
       "face_value_range": {
         "normal_match": "€35–€85",
         "big_match": "€50–€120"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/fc-bayern-munich",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/fc-bayern-munich",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/fc-bayern-munich returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "borussia-dortmund",
@@ -2086,7 +2196,12 @@
       "face_value_range": {
         "normal_match": "€35–€75",
         "big_match": "€55–€95"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/borussia-dortmund",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/borussia-dortmund",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/borussia-dortmund returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "psg",
@@ -2176,7 +2291,12 @@
       "face_value_range": {
         "normal_match": "€40–€145",
         "big_match": "€110–€320"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/paris-saint-germain",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/paris-saint-germain",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/paris-saint-germain returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "ajax",
@@ -2266,7 +2386,12 @@
       "face_value_range": {
         "normal_match": "€30–€85",
         "big_match": "€55–€125"
-      }
+      },
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/ajax",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/ajax",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/ajax returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "leeds-united",
@@ -2360,7 +2485,12 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-21",
+      "p1_travel_page": "league",
+      "p1_travel_url": "https://www.p1travel.com/en/series/premier-league-2026-2027",
+      "p1_travel_url_es": "https://www.p1travel.com/es/series/premier-league-2026-2027",
+      "p1_travel_note": "No dedicated Leeds United organizer page on P1 Travel as of 22 Dec 2026; verified Premier League 2026/27 series page used instead.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "celtic",
@@ -2454,7 +2584,12 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-21",
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/celtic-fc",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/celtic-fc",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/celtic-fc returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "rangers",
@@ -2544,7 +2679,12 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-21",
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/rangers-fc",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/rangers-fc",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/rangers-fc returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     },
     {
       "id": "west-ham",
@@ -2634,7 +2774,12 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-21",
+      "p1_travel_page": "organizer",
+      "p1_travel_url": "https://www.p1travel.com/en/organizer/west-ham-united",
+      "p1_travel_url_es": "https://www.p1travel.com/es/organizer/west-ham-united",
+      "p1_travel_note": "Verified P1 Travel organizer page /organizer/west-ham-united returned HTTP 200 on 22 Dec 2026.",
+      "p1_travel_verified": "2026-12-22"
     }
   ]
 }

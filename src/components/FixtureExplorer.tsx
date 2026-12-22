@@ -29,6 +29,7 @@ export function FixtureExplorer({
   showStrip = true,
   clubId,
   initialShowAll = false,
+  placement = "fixture",
 }: {
   initialFilters?: Partial<FixtureFilters>;
   filters?: FixtureFilters;
@@ -37,6 +38,7 @@ export function FixtureExplorer({
   showStrip?: boolean;
   clubId?: string;
   initialShowAll?: boolean;
+  placement?: "home" | "fixture" | "club" | "trip";
 }) {
   const { locale, copy } = useLanguage();
   const nowMs = useUpcomingNow();
@@ -130,6 +132,7 @@ export function FixtureExplorer({
                     fixture={fixture}
                     selected={selected?.id === fixture.id}
                     onSelect={selectFixture}
+                    placement={placement}
                   />
                 ))}
               </div>
@@ -142,7 +145,7 @@ export function FixtureExplorer({
           ) : null}
         </section>
         <aside className="spotlight-aside">
-          {selected ? <FixtureVerdict fixture={selected} /> : <p>{copy.selectFixture}</p>}
+          {selected ? <FixtureVerdict fixture={selected} placement={placement} /> : <p>{copy.selectFixture}</p>}
         </aside>
       </div>
     </div>

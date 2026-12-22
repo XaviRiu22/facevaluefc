@@ -11,7 +11,7 @@ export function TripFinderPage() {
       <p className="eyebrow">{copy.navTrip}</p>
       <h1>{copy.tripTitle}</h1>
       <p className="page-lead">{copy.tripLead}</p>
-      <FixtureExplorer initialShowAll />
+      <FixtureExplorer initialShowAll placement="trip" />
       <AlertSignup source="trip" />
     </main>
   );

@@ -4,9 +4,10 @@ import Link from "next/link";
 import { AlertSignup } from "@/components/AlertSignup";
 import { FixtureExplorer } from "@/components/FixtureExplorer";
 import { MatchdayOptions } from "@/components/MatchdayOptions";
+import { P1HospitalityModule } from "@/components/P1HospitalityModule";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
-import { officialTicketUrl } from "@/config/affiliates";
+import { officialTicketUrl, slugToAdrefPart } from "@/config/affiliates";
 import {
   cityLabel,
   clubs,
@@ -37,6 +38,7 @@ export function ClubGuide({ club }: { club: Club }) {
     ? formatPriceRange(club.face_value_range.european_match, locale)
     : null;
   const portalUrl = officialTicketUrl(club);
+  const clubAdref = slugToAdrefPart(club.id);
 
   return (
     <article className="club-guide">
@@ -102,8 +104,11 @@ export function ClubGuide({ club }: { club: Club }) {
                 {portalUrl.replace(/^https?:\/\//, "")}
               </a>
             </p>
+          </div>
+          <P1HospitalityModule club={club} adref={`club_${clubAdref}_hospitality`} />
+          <div className="buy-block">
             <p className="kpi-label matchday-label">{copy.matchdayOptions}</p>
-            <MatchdayOptions club={club} />
+            <MatchdayOptions club={club} p1Adref={`club_${clubAdref}_steps`} />
             <p className="fine-print affiliate-line">{copy.affiliateNote}</p>
           </div>
           <details className="stadium-tips">
@@ -129,7 +134,7 @@ export function ClubGuide({ club }: { club: Club }) {
           </section>
         ) : null}
 
-        <FixtureExplorer clubId={club.id} showStrip />
+        <FixtureExplorer clubId={club.id} showStrip placement="club" />
 
         <section>
           <h2>{copy.quickFacts}</h2>
@@ -246,7 +251,7 @@ export function ClubGuide({ club }: { club: Club }) {
             <a className="lime-btn buy-primary" href={portalUrl} target="_blank" rel="noopener noreferrer">
               {copy.officialPortal}
             </a>
-            <MatchdayOptions club={club} />
+            <MatchdayOptions club={club} p1Adref={`club_${clubAdref}_footer`} />
           </div>
           <p className="fine-print">{copy.affiliateNote}</p>
           {media ? (

@@ -62,7 +62,7 @@ export function HomePage() {
 
       <div className="wrap home-stack">
         <HomePaths />
-        <FixtureExplorer filters={filters} onFiltersChange={setFilters} showFinder={false} />
+        <FixtureExplorer filters={filters} onFiltersChange={setFilters} showFinder={false} placement="home" />
 
         <section className="intent-strip">
           <div className="panel-head">

@@ -34,13 +34,16 @@ Tracking values live in `src/config/affiliates.ts`:
 
 - GetYourGuide `partner_id=X0OJ6EH`
 - Travelpayouts Drive script `https://emrldtp.com/NjIxMzEx.js?t=621311`
-- P1 Travel UTM / partner id
+- P1 Travel Partnerize `camref:1100l6BcuN` via `buildP1TravelLink()` in `src/config/affiliates.ts`
 - Booking.com `aid`
 
 Official club ticket URLs always come from the verified dataset and are not rewritten.
+
+Verified P1 Travel destinations live on each club in `src/data/clubs.json` (`p1_travel_url`). Date-matched fixture pages live in `src/data/p1-travel-events.json`. After `npm run build`, run `npm run check:p1` to confirm every generated hospitality link uses the live camref, a unique `adref`, and a verified destination.
 
 ## Scripts
 
 - `npm run dev` — local server
 - `npm run build` — static export to `out/`
+- `npm run check:p1` — verify P1 Travel affiliate links in `out/`
 - `npm start` — preview the static `out/` folder

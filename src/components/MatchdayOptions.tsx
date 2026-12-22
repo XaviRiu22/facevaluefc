@@ -2,12 +2,23 @@
 
 import { MatchdayOption } from "@/components/MatchdayOption";
 import { useLanguage } from "@/components/LanguageProvider";
-import { hotelsNearStadiumUrl, p1TravelUrl, stadiumTourUrl } from "@/config/affiliates";
+import { hotelsNearStadiumUrl, p1TravelClubLink, p1TravelFixtureLink, stadiumTourUrl } from "@/config/affiliates";
 import type { Club } from "@/lib/types";
+import type { Fixture } from "@/lib/media";
 
-export function MatchdayOptions({ club }: { club: Club }) {
+export function MatchdayOptions({
+  club,
+  p1Adref,
+  fixture,
+}: {
+  club: Club;
+  p1Adref: string;
+  fixture?: Fixture;
+}) {
   const { locale, copy } = useLanguage();
-  const p1 = p1TravelUrl(club, locale);
+  const p1 = fixture
+    ? p1TravelFixtureLink(fixture, club, locale, p1Adref)
+    : p1TravelClubLink(club, locale, p1Adref);
   const tour = stadiumTourUrl(club, locale);
   const hotels = hotelsNearStadiumUrl(club, locale);
 

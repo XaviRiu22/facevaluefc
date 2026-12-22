@@ -1,0 +1,774 @@
+{
+  "verified_at": "2026-12-22",
+  "source": "P1 Travel football events sitemap plus live page startDate checks",
+  "notes": [
+    "Event URLs are stored only when the live P1 Travel page startDate matches the FaceValueFC fixture date.",
+    "Fixtures without a date-matched event page fall back to the club organizer or league URL in clubs.json.",
+    "Leeds United, Valencia, Ajax, and most Celtic home fixtures currently have no date-matched P1 event page.",
+    "PSG vs Lens on 28 Feb 2027 is not linked to the P1 event page because that page is dated 27 Feb 2027."
+  ],
+  "events": {
+    "espn-401882765": {
+      "en": "https://www.p1travel.com/en/football/la-liga/athletic-bilbao-vs-real-betis",
+      "es": "https://www.p1travel.com/es/football/la-liga/athletic-bilbao-vs-real-betis",
+      "start_date": "2026-12-21T21:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879202": {
+      "en": "https://www.p1travel.com/en/football/premier-league/chelsea-vs-aston-villa",
+      "es": "https://www.p1travel.com/es/football/premier-league/chelsea-vs-aston-villa",
+      "start_date": "2026-12-21T20:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878737": {
+      "en": "https://www.p1travel.com/en/football/premier-league/aston-villa-vs-leeds-united",
+      "es": "https://www.p1travel.com/es/football/premier-league/aston-villa-vs-leeds-united",
+      "start_date": "2026-12-26T12:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878731": {
+      "en": "https://www.p1travel.com/en/football/premier-league/tottenham-hotspur-vs-bournemouth-fc",
+      "es": "https://www.p1travel.com/es/football/premier-league/tottenham-hotspur-vs-bournemouth-fc",
+      "start_date": "2026-12-26T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878732": {
+      "en": "https://www.p1travel.com/en/football/premier-league/newcastle-united-vs-manchester-city",
+      "es": "https://www.p1travel.com/es/football/premier-league/newcastle-united-vs-manchester-city",
+      "start_date": "2026-12-26T20:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879195": {
+      "en": "https://www.p1travel.com/en/football/premier-league/manchester-united-vs-nottingham-forest",
+      "es": "https://www.p1travel.com/es/football/premier-league/manchester-united-vs-nottingham-forest",
+      "start_date": "2026-12-27T16:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879186": {
+      "en": "https://www.p1travel.com/en/football/premier-league/tottenham-hotspur-vs-brighton-and-hove-albion",
+      "es": "https://www.p1travel.com/es/football/premier-league/tottenham-hotspur-vs-brighton-and-hove-albion",
+      "start_date": "2026-12-29T19:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879188": {
+      "en": "https://www.p1travel.com/en/football/premier-league/manchester-united-vs-sunderland",
+      "es": "https://www.p1travel.com/es/football/premier-league/manchester-united-vs-sunderland",
+      "start_date": "2026-12-30T19:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879187": {
+      "en": "https://www.p1travel.com/en/football/premier-league/newcastle-united-vs-nottingham-forest",
+      "es": "https://www.p1travel.com/es/football/premier-league/newcastle-united-vs-nottingham-forest",
+      "start_date": "2026-12-30T19:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879194": {
+      "en": "https://www.p1travel.com/en/football/premier-league/aston-villa-vs-liverpool",
+      "es": "https://www.p1travel.com/es/football/premier-league/aston-villa-vs-liverpool",
+      "start_date": "2026-12-30T20:15:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879185": {
+      "en": "https://www.p1travel.com/en/football/premier-league/arsenal-vs-ipswich-town",
+      "es": "https://www.p1travel.com/es/football/premier-league/arsenal-vs-ipswich-town",
+      "start_date": "2027-01-02T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879181": {
+      "en": "https://www.p1travel.com/en/football/premier-league/liverpool-vs-coventry-city",
+      "es": "https://www.p1travel.com/es/football/premier-league/liverpool-vs-coventry-city",
+      "start_date": "2027-01-02T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401875076": {
+      "en": "https://www.p1travel.com/en/football/serie-a/as-roma-vs-frosinone",
+      "es": "https://www.p1travel.com/es/football/serie-a/as-roma-vs-frosinone",
+      "start_date": "2027-01-02T18:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882748": {
+      "en": "https://www.p1travel.com/en/football/la-liga/real-sociedad-vs-osasuna",
+      "es": "https://www.p1travel.com/es/football/la-liga/real-sociedad-vs-osasuna",
+      "start_date": "2027-01-02T18:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401874793": {
+      "en": "https://www.p1travel.com/en/football/serie-a/fc-internazionale-milano-vs-sassuolo",
+      "es": "https://www.p1travel.com/es/football/serie-a/fc-internazionale-milano-vs-sassuolo",
+      "start_date": "2027-01-03T12:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879183": {
+      "en": "https://www.p1travel.com/en/football/premier-league/chelsea-vs-newcastle-united",
+      "es": "https://www.p1travel.com/es/football/premier-league/chelsea-vs-newcastle-united",
+      "start_date": "2027-01-03T14:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882749": {
+      "en": "https://www.p1travel.com/en/football/la-liga/real-madrid-vs-getafe",
+      "es": "https://www.p1travel.com/es/football/la-liga/real-madrid-vs-getafe",
+      "start_date": "2027-01-03T16:15:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879180": {
+      "en": "https://www.p1travel.com/en/football/premier-league/manchester-city-vs-tottenham-hotspur",
+      "es": "https://www.p1travel.com/es/football/premier-league/manchester-city-vs-tottenham-hotspur",
+      "start_date": "2027-01-03T16:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882756": {
+      "en": "https://www.p1travel.com/en/football/la-liga/real-betis-vs-alaves",
+      "es": "https://www.p1travel.com/es/football/la-liga/real-betis-vs-alaves",
+      "start_date": "2027-01-04T21:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879177": {
+      "en": "https://www.p1travel.com/en/football/premier-league/arsenal-vs-brentford",
+      "es": "https://www.p1travel.com/es/football/premier-league/arsenal-vs-brentford",
+      "start_date": "2027-01-05T19:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401875034": {
+      "en": "https://www.p1travel.com/en/football/serie-a/ac-milan-vs-acf-fiorentina",
+      "es": "https://www.p1travel.com/es/football/serie-a/ac-milan-vs-acf-fiorentina",
+      "start_date": "2027-01-05T20:45:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401875070": {
+      "en": "https://www.p1travel.com/en/football/serie-a/juventus-vs-torino",
+      "es": "https://www.p1travel.com/es/football/serie-a/juventus-vs-torino",
+      "start_date": "2027-01-06T12:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401874787": {
+      "en": "https://www.p1travel.com/en/football/serie-a/napoli-vs-cagliari",
+      "es": "https://www.p1travel.com/es/football/serie-a/napoli-vs-cagliari",
+      "start_date": "2027-01-07T20:45:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879170": {
+      "en": "https://www.p1travel.com/en/football/premier-league/manchester-united-vs-newcastle-united",
+      "es": "https://www.p1travel.com/es/football/premier-league/manchester-united-vs-newcastle-united",
+      "start_date": "2027-01-07T20:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401884691": {
+      "en": "https://www.p1travel.com/en/football/bundesliga/borussia-dortmund-vs-1-fsv-mainz-05",
+      "es": "https://www.p1travel.com/es/football/bundesliga/borussia-dortmund-vs-1-fsv-mainz-05",
+      "start_date": "2027-01-08T20:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882744": {
+      "en": "https://www.p1travel.com/en/football/la-liga/atletico-madrid-vs-racing-santander",
+      "es": "https://www.p1travel.com/es/football/la-liga/atletico-madrid-vs-racing-santander",
+      "start_date": "2027-01-09T14:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401875089": {
+      "en": "https://www.p1travel.com/en/football/serie-a/as-roma-vs-ac-milan",
+      "es": "https://www.p1travel.com/es/football/serie-a/as-roma-vs-ac-milan",
+      "start_date": "2027-01-09T18:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882739": {
+      "en": "https://www.p1travel.com/en/football/la-liga/real-madrid-vs-levante",
+      "es": "https://www.p1travel.com/es/football/la-liga/real-madrid-vs-levante",
+      "start_date": "2027-01-09T21:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882745": {
+      "en": "https://www.p1travel.com/en/football/la-liga/athletic-bilbao-vs-villarreal",
+      "es": "https://www.p1travel.com/es/football/la-liga/athletic-bilbao-vs-villarreal",
+      "start_date": "2027-01-10T18:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401875035": {
+      "en": "https://www.p1travel.com/en/football/serie-a/fc-internazionale-milano-vs-juventus",
+      "es": "https://www.p1travel.com/es/football/serie-a/fc-internazionale-milano-vs-juventus",
+      "start_date": "2027-01-10T20:45:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882738": {
+      "en": "https://www.p1travel.com/en/football/la-liga/sevilla-vs-celta-de-vigo",
+      "es": "https://www.p1travel.com/es/football/la-liga/sevilla-vs-celta-de-vigo",
+      "start_date": "2027-01-11T21:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401884682": {
+      "en": "https://www.p1travel.com/en/football/bundesliga/fc-bayern-munich-vs-bayer-04-leverkusen",
+      "es": "https://www.p1travel.com/es/football/bundesliga/fc-bayern-munich-vs-bayer-04-leverkusen",
+      "start_date": "2027-01-13T20:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401884673": {
+      "en": "https://www.p1travel.com/en/football/bundesliga/borussia-dortmund-vs-sport-club-freiburg",
+      "es": "https://www.p1travel.com/es/football/bundesliga/borussia-dortmund-vs-sport-club-freiburg",
+      "start_date": "2027-01-16T15:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879167": {
+      "en": "https://www.p1travel.com/en/football/premier-league/chelsea-vs-sunderland",
+      "es": "https://www.p1travel.com/es/football/premier-league/chelsea-vs-sunderland",
+      "start_date": "2027-01-16T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879166": {
+      "en": "https://www.p1travel.com/en/football/premier-league/liverpool-vs-crystal-palace",
+      "es": "https://www.p1travel.com/es/football/premier-league/liverpool-vs-crystal-palace",
+      "start_date": "2027-01-16T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878722": {
+      "en": "https://www.p1travel.com/en/football/premier-league/manchester-city-vs-nottingham-forest",
+      "es": "https://www.p1travel.com/es/football/premier-league/manchester-city-vs-nottingham-forest",
+      "start_date": "2027-01-16T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878721": {
+      "en": "https://www.p1travel.com/en/football/premier-league/newcastle-united-vs-fulham",
+      "es": "https://www.p1travel.com/es/football/premier-league/newcastle-united-vs-fulham",
+      "start_date": "2027-01-16T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878725": {
+      "en": "https://www.p1travel.com/en/football/premier-league/aston-villa-vs-manchester-united",
+      "es": "https://www.p1travel.com/es/football/premier-league/aston-villa-vs-manchester-united",
+      "start_date": "2027-01-16T17:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401875092": {
+      "en": "https://www.p1travel.com/en/football/serie-a/napoli-vs-acf-fiorentina",
+      "es": "https://www.p1travel.com/es/football/serie-a/napoli-vs-acf-fiorentina",
+      "start_date": "2027-01-16T20:45:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879165": {
+      "en": "https://www.p1travel.com/en/football/premier-league/tottenham-hotspur-vs-leeds-united",
+      "es": "https://www.p1travel.com/es/football/premier-league/tottenham-hotspur-vs-leeds-united",
+      "start_date": "2027-01-17T16:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401875010": {
+      "en": "https://www.p1travel.com/en/football/serie-a/ac-milan-vs-torino",
+      "es": "https://www.p1travel.com/es/football/serie-a/ac-milan-vs-torino",
+      "start_date": "2027-01-17T18:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401875059": {
+      "en": "https://www.p1travel.com/en/football/serie-a/juventus-vs-genoa",
+      "es": "https://www.p1travel.com/es/football/serie-a/juventus-vs-genoa",
+      "start_date": "2027-01-17T20:45:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882736": {
+      "en": "https://www.p1travel.com/en/football/la-liga/atletico-madrid-vs-real-sociedad",
+      "es": "https://www.p1travel.com/es/football/la-liga/atletico-madrid-vs-real-sociedad",
+      "start_date": "2027-01-17T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882733": {
+      "en": "https://www.p1travel.com/en/football/la-liga/fc-barcelona-vs-elche",
+      "es": "https://www.p1travel.com/es/football/la-liga/fc-barcelona-vs-elche",
+      "start_date": "2027-01-17T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882735": {
+      "en": "https://www.p1travel.com/en/football/la-liga/real-betis-vs-deportivo-de-la-coruna",
+      "es": "https://www.p1travel.com/es/football/la-liga/real-betis-vs-deportivo-de-la-coruna",
+      "start_date": "2027-01-17T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401915279": {
+      "en": "https://www.p1travel.com/en/football/champions-league/aston-villa-vs-borussia-dortmund",
+      "es": "https://www.p1travel.com/es/football/champions-league/aston-villa-vs-borussia-dortmund",
+      "start_date": "2027-01-19T20:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401915360": {
+      "en": "https://www.p1travel.com/en/football/champions-league/fc-internazionale-milano-vs-liverpool",
+      "es": "https://www.p1travel.com/es/football/champions-league/fc-internazionale-milano-vs-liverpool",
+      "start_date": "2027-01-19T21:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401915280": {
+      "en": "https://www.p1travel.com/en/football/champions-league/real-madrid-vs-lask",
+      "es": "https://www.p1travel.com/es/football/champions-league/real-madrid-vs-lask",
+      "start_date": "2027-01-19T21:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401915357": {
+      "en": "https://www.p1travel.com/en/football/champions-league/manchester-united-vs-fc-bayern-munchen",
+      "es": "https://www.p1travel.com/es/football/champions-league/manchester-united-vs-fc-bayern-munchen",
+      "start_date": "2027-01-20T20:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401915275": {
+      "en": "https://www.p1travel.com/en/football/champions-league/real-betis-vs-arsenal",
+      "es": "https://www.p1travel.com/es/football/champions-league/real-betis-vs-arsenal",
+      "start_date": "2027-01-20T21:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401874856": {
+      "en": "https://www.p1travel.com/en/football/serie-a/fc-internazionale-milano-vs-venezia",
+      "es": "https://www.p1travel.com/es/football/serie-a/fc-internazionale-milano-vs-venezia",
+      "start_date": "2027-01-23T18:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878720": {
+      "en": "https://www.p1travel.com/en/football/premier-league/arsenal-vs-newcastle-united",
+      "es": "https://www.p1travel.com/es/football/premier-league/arsenal-vs-newcastle-united",
+      "start_date": "2027-01-23T17:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401874824": {
+      "en": "https://www.p1travel.com/en/football/serie-a/as-roma-vs-udinese",
+      "es": "https://www.p1travel.com/es/football/serie-a/as-roma-vs-udinese",
+      "start_date": "2027-01-23T20:45:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401876344": {
+      "en": "https://www.p1travel.com/en/football/ligue-1/paris-saint-germain-vs-aj-auxerre",
+      "es": "https://www.p1travel.com/es/football/ligue-1/paris-saint-germain-vs-aj-auxerre",
+      "start_date": "2027-01-23T20:45:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878718": {
+      "en": "https://www.p1travel.com/en/football/premier-league/manchester-united-vs-liverpool",
+      "es": "https://www.p1travel.com/es/football/premier-league/manchester-united-vs-liverpool",
+      "start_date": "2027-01-24T16:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401875012": {
+      "en": "https://www.p1travel.com/en/football/serie-a/juventus-vs-cagliari",
+      "es": "https://www.p1travel.com/es/football/serie-a/juventus-vs-cagliari",
+      "start_date": "2027-01-24T20:45:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882725": {
+      "en": "https://www.p1travel.com/en/football/la-liga/athletic-bilbao-vs-levante",
+      "es": "https://www.p1travel.com/es/football/la-liga/athletic-bilbao-vs-levante",
+      "start_date": "2027-01-24T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882719": {
+      "en": "https://www.p1travel.com/en/football/la-liga/real-madrid-vs-real-betis",
+      "es": "https://www.p1travel.com/es/football/la-liga/real-madrid-vs-real-betis",
+      "start_date": "2027-01-24T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882718": {
+      "en": "https://www.p1travel.com/en/football/la-liga/real-sociedad-vs-malaga-cf",
+      "es": "https://www.p1travel.com/es/football/la-liga/real-sociedad-vs-malaga-cf",
+      "start_date": "2027-01-24T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401915346": {
+      "en": "https://www.p1travel.com/en/football/champions-league/arsenal-vs-sabah-fc",
+      "es": "https://www.p1travel.com/es/football/champions-league/arsenal-vs-sabah-fc",
+      "start_date": "2027-01-27T20:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401915354": {
+      "en": "https://www.p1travel.com/en/football/champions-league/as-roma-vs-lille-osc",
+      "es": "https://www.p1travel.com/es/football/champions-league/as-roma-vs-lille-osc",
+      "start_date": "2027-01-27T21:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401915347": {
+      "en": "https://www.p1travel.com/en/football/champions-league/atletico-madrid-vs-fenerbahce-sk",
+      "es": "https://www.p1travel.com/es/football/champions-league/atletico-madrid-vs-fenerbahce-sk",
+      "start_date": "2027-01-27T21:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401915348": {
+      "en": "https://www.p1travel.com/en/football/champions-league/fc-bayern-munich-vs-real-betis",
+      "es": "https://www.p1travel.com/es/football/champions-league/fc-bayern-munich-vs-real-betis",
+      "start_date": "2027-01-27T21:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401915265": {
+      "en": "https://www.p1travel.com/en/football/champions-league/borussia-dortmund-vs-aek-athens",
+      "es": "https://www.p1travel.com/es/football/champions-league/borussia-dortmund-vs-aek-athens",
+      "start_date": "2027-01-27T21:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401915264": {
+      "en": "https://www.p1travel.com/en/football/champions-league/fc-barcelona-vs-como-1907",
+      "es": "https://www.p1travel.com/es/football/champions-league/fc-barcelona-vs-como-1907",
+      "start_date": "2027-01-27T21:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401915353": {
+      "en": "https://www.p1travel.com/en/football/champions-league/liverpool-vs-lens",
+      "es": "https://www.p1travel.com/es/football/champions-league/liverpool-vs-lens",
+      "start_date": "2027-01-27T20:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401915352": {
+      "en": "https://www.p1travel.com/en/football/champions-league/manchester-city-vs-sporting-cp",
+      "es": "https://www.p1travel.com/es/football/champions-league/manchester-city-vs-sporting-cp",
+      "start_date": "2027-01-27T20:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401915268": {
+      "en": "https://www.p1travel.com/en/football/champions-league/napoli-vs-viking-sk",
+      "es": "https://www.p1travel.com/es/football/champions-league/napoli-vs-viking-sk",
+      "start_date": "2027-01-27T21:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401915267": {
+      "en": "https://www.p1travel.com/en/football/champions-league/paris-saint-germain-vs-galatasaray",
+      "es": "https://www.p1travel.com/es/football/champions-league/paris-saint-germain-vs-galatasaray",
+      "start_date": "2027-01-27T21:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879155": {
+      "en": "https://www.p1travel.com/en/football/premier-league/liverpool-vs-everton",
+      "es": "https://www.p1travel.com/es/football/premier-league/liverpool-vs-everton",
+      "start_date": "2027-01-30T12:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878716": {
+      "en": "https://www.p1travel.com/en/football/premier-league/aston-villa-vs-ipswich-town",
+      "es": "https://www.p1travel.com/es/football/premier-league/aston-villa-vs-ipswich-town",
+      "start_date": "2027-01-30T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878713": {
+      "en": "https://www.p1travel.com/en/football/premier-league/newcastle-united-vs-brighton-and-hove-albion",
+      "es": "https://www.p1travel.com/es/football/premier-league/newcastle-united-vs-brighton-and-hove-albion",
+      "start_date": "2027-01-30T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401884655": {
+      "en": "https://www.p1travel.com/en/football/bundesliga/fc-bayern-munich-vs-fc-schalke-04",
+      "es": "https://www.p1travel.com/es/football/bundesliga/fc-bayern-munich-vs-fc-schalke-04",
+      "start_date": "2027-01-30T18:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878714": {
+      "en": "https://www.p1travel.com/en/football/premier-league/chelsea-vs-nottingham-forest",
+      "es": "https://www.p1travel.com/es/football/premier-league/chelsea-vs-nottingham-forest",
+      "start_date": "2027-01-30T17:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879153": {
+      "en": "https://www.p1travel.com/en/football/premier-league/tottenham-hotspur-vs-sunderland",
+      "es": "https://www.p1travel.com/es/football/premier-league/tottenham-hotspur-vs-sunderland",
+      "start_date": "2027-01-31T14:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401884654": {
+      "en": "https://www.p1travel.com/en/football/bundesliga/borussia-dortmund-vs-tsg-1899-hoffenheim",
+      "es": "https://www.p1travel.com/es/football/bundesliga/borussia-dortmund-vs-tsg-1899-hoffenheim",
+      "start_date": "2027-01-31T17:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879154": {
+      "en": "https://www.p1travel.com/en/football/premier-league/manchester-city-vs-arsenal",
+      "es": "https://www.p1travel.com/es/football/premier-league/manchester-city-vs-arsenal",
+      "start_date": "2027-01-31T16:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401875078": {
+      "en": "https://www.p1travel.com/en/football/serie-a/ac-milan-vs-juventus",
+      "es": "https://www.p1travel.com/es/football/serie-a/ac-milan-vs-juventus",
+      "start_date": "2027-01-31T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882716": {
+      "en": "https://www.p1travel.com/en/football/la-liga/atletico-madrid-vs-rcd-espanyol",
+      "es": "https://www.p1travel.com/es/football/la-liga/atletico-madrid-vs-rcd-espanyol",
+      "start_date": "2027-01-31T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882713": {
+      "en": "https://www.p1travel.com/en/football/la-liga/fc-barcelona-vs-valencia",
+      "es": "https://www.p1travel.com/es/football/la-liga/fc-barcelona-vs-valencia",
+      "start_date": "2027-01-31T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401875074": {
+      "en": "https://www.p1travel.com/en/football/serie-a/napoli-vs-fc-internazionale-milano",
+      "es": "https://www.p1travel.com/es/football/serie-a/napoli-vs-fc-internazionale-milano",
+      "start_date": "2027-01-31T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882715": {
+      "en": "https://www.p1travel.com/en/football/la-liga/real-betis-vs-elche",
+      "es": "https://www.p1travel.com/es/football/la-liga/real-betis-vs-elche",
+      "start_date": "2027-01-31T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882708": {
+      "en": "https://www.p1travel.com/en/football/la-liga/sevilla-vs-athletic-bilbao",
+      "es": "https://www.p1travel.com/es/football/la-liga/sevilla-vs-athletic-bilbao",
+      "start_date": "2027-01-31T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878712": {
+      "en": "https://www.p1travel.com/en/football/premier-league/arsenal-vs-liverpool",
+      "es": "https://www.p1travel.com/es/football/premier-league/arsenal-vs-liverpool",
+      "start_date": "2027-02-06T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879148": {
+      "en": "https://www.p1travel.com/en/football/premier-league/manchester-united-vs-chelsea",
+      "es": "https://www.p1travel.com/es/football/premier-league/manchester-united-vs-chelsea",
+      "start_date": "2027-02-06T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401884646": {
+      "en": "https://www.p1travel.com/en/football/bundesliga/fc-bayern-munich-vs-sv-elversberg",
+      "es": "https://www.p1travel.com/es/football/bundesliga/fc-bayern-munich-vs-sv-elversberg",
+      "start_date": "2027-02-07T15:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401876323": {
+      "en": "https://www.p1travel.com/en/football/ligue-1/paris-saint-germain-vs-olympique-marseille",
+      "es": "https://www.p1travel.com/es/football/ligue-1/paris-saint-germain-vs-olympique-marseille",
+      "start_date": "2027-02-07T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401875025": {
+      "en": "https://www.p1travel.com/en/football/serie-a/as-roma-vs-torino",
+      "es": "https://www.p1travel.com/es/football/serie-a/as-roma-vs-torino",
+      "start_date": "2027-02-07T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882705": {
+      "en": "https://www.p1travel.com/en/football/la-liga/athletic-bilbao-vs-osasuna",
+      "es": "https://www.p1travel.com/es/football/la-liga/athletic-bilbao-vs-osasuna",
+      "start_date": "2027-02-07T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401874812": {
+      "en": "https://www.p1travel.com/en/football/serie-a/fc-internazionale-milano-vs-cagliari",
+      "es": "https://www.p1travel.com/es/football/serie-a/fc-internazionale-milano-vs-cagliari",
+      "start_date": "2027-02-07T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401875069": {
+      "en": "https://www.p1travel.com/en/football/serie-a/juventus-vs-sassuolo",
+      "es": "https://www.p1travel.com/es/football/serie-a/juventus-vs-sassuolo",
+      "start_date": "2027-02-07T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882704": {
+      "en": "https://www.p1travel.com/en/football/la-liga/real-betis-vs-sevilla",
+      "es": "https://www.p1travel.com/es/football/la-liga/real-betis-vs-sevilla",
+      "start_date": "2027-02-07T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879146": {
+      "en": "https://www.p1travel.com/en/football/premier-league/aston-villa-vs-bournemouth-fc",
+      "es": "https://www.p1travel.com/es/football/premier-league/aston-villa-vs-bournemouth-fc",
+      "start_date": "2027-02-10T20:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879142": {
+      "en": "https://www.p1travel.com/en/football/premier-league/manchester-united-vs-brighton-and-hove-albion",
+      "es": "https://www.p1travel.com/es/football/premier-league/manchester-united-vs-brighton-and-hove-albion",
+      "start_date": "2027-02-10T20:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879141": {
+      "en": "https://www.p1travel.com/en/football/premier-league/newcastle-united-vs-chelsea",
+      "es": "https://www.p1travel.com/es/football/premier-league/newcastle-united-vs-chelsea",
+      "start_date": "2027-02-10T20:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879140": {
+      "en": "https://www.p1travel.com/en/football/premier-league/tottenham-hotspur-vs-manchester-city",
+      "es": "https://www.p1travel.com/es/football/premier-league/tottenham-hotspur-vs-manchester-city",
+      "start_date": "2027-02-10T20:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401884637": {
+      "en": "https://www.p1travel.com/en/football/bundesliga/borussia-dortmund-vs-stuttgart",
+      "es": "https://www.p1travel.com/es/football/bundesliga/borussia-dortmund-vs-stuttgart",
+      "start_date": "2027-02-13T15:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401875105": {
+      "en": "https://www.p1travel.com/en/football/serie-a/fc-internazionale-milano-vs-ac-milan",
+      "es": "https://www.p1travel.com/es/football/serie-a/fc-internazionale-milano-vs-ac-milan",
+      "start_date": "2027-02-14T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401874829": {
+      "en": "https://www.p1travel.com/en/football/serie-a/napoli-vs-juventus",
+      "es": "https://www.p1travel.com/es/football/serie-a/napoli-vs-juventus",
+      "start_date": "2027-02-14T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882691": {
+      "en": "https://www.p1travel.com/en/football/la-liga/real-madrid-vs-athletic-bilbao",
+      "es": "https://www.p1travel.com/es/football/la-liga/real-madrid-vs-athletic-bilbao",
+      "start_date": "2027-02-14T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882690": {
+      "en": "https://www.p1travel.com/en/football/la-liga/real-sociedad-vs-real-betis",
+      "es": "https://www.p1travel.com/es/football/la-liga/real-sociedad-vs-real-betis",
+      "start_date": "2027-02-14T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882689": {
+      "en": "https://www.p1travel.com/en/football/la-liga/sevilla-vs-rcd-espanyol",
+      "es": "https://www.p1travel.com/es/football/la-liga/sevilla-vs-rcd-espanyol",
+      "start_date": "2027-02-14T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401884628": {
+      "en": "https://www.p1travel.com/en/football/bundesliga/fc-bayern-munich-vs-fc-augsburg",
+      "es": "https://www.p1travel.com/es/football/bundesliga/fc-bayern-munich-vs-fc-augsburg",
+      "start_date": "2027-02-20T15:30:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878705": {
+      "en": "https://www.p1travel.com/en/football/premier-league/arsenal-vs-fulham",
+      "es": "https://www.p1travel.com/es/football/premier-league/arsenal-vs-fulham",
+      "start_date": "2027-02-20T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878704": {
+      "en": "https://www.p1travel.com/en/football/premier-league/chelsea-vs-ipswich-town",
+      "es": "https://www.p1travel.com/es/football/premier-league/chelsea-vs-ipswich-town",
+      "start_date": "2027-02-20T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878703": {
+      "en": "https://www.p1travel.com/en/football/premier-league/liverpool-vs-hull-city",
+      "es": "https://www.p1travel.com/es/football/premier-league/liverpool-vs-hull-city",
+      "start_date": "2027-02-20T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879135": {
+      "en": "https://www.p1travel.com/en/football/premier-league/manchester-city-vs-newcastle-united",
+      "es": "https://www.p1travel.com/es/football/premier-league/manchester-city-vs-newcastle-united",
+      "start_date": "2027-02-20T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401876307": {
+      "en": "https://www.p1travel.com/en/football/ligue-1/paris-saint-germain-vs-brest",
+      "es": "https://www.p1travel.com/es/football/ligue-1/paris-saint-germain-vs-brest",
+      "start_date": "2027-02-20T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401875066": {
+      "en": "https://www.p1travel.com/en/football/serie-a/ac-milan-vs-genoa",
+      "es": "https://www.p1travel.com/es/football/serie-a/ac-milan-vs-genoa",
+      "start_date": "2027-02-21T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882685": {
+      "en": "https://www.p1travel.com/en/football/la-liga/athletic-bilbao-vs-celta-de-vigo",
+      "es": "https://www.p1travel.com/es/football/la-liga/athletic-bilbao-vs-celta-de-vigo",
+      "start_date": "2027-02-21T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882684": {
+      "en": "https://www.p1travel.com/en/football/la-liga/atletico-madrid-vs-elche",
+      "es": "https://www.p1travel.com/es/football/la-liga/atletico-madrid-vs-elche",
+      "start_date": "2027-02-21T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882681": {
+      "en": "https://www.p1travel.com/en/football/la-liga/fc-barcelona-vs-levante",
+      "es": "https://www.p1travel.com/es/football/la-liga/fc-barcelona-vs-levante",
+      "start_date": "2027-02-21T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401874816": {
+      "en": "https://www.p1travel.com/en/football/serie-a/juventus-vs-bologna",
+      "es": "https://www.p1travel.com/es/football/serie-a/juventus-vs-bologna",
+      "start_date": "2027-02-21T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882678": {
+      "en": "https://www.p1travel.com/en/football/la-liga/sevilla-vs-real-madrid",
+      "es": "https://www.p1travel.com/es/football/la-liga/sevilla-vs-real-madrid",
+      "start_date": "2027-02-21T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879133": {
+      "en": "https://www.p1travel.com/en/football/premier-league/aston-villa-vs-chelsea",
+      "es": "https://www.p1travel.com/es/football/premier-league/aston-villa-vs-chelsea",
+      "start_date": "2027-02-27T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878697": {
+      "en": "https://www.p1travel.com/en/football/premier-league/manchester-united-vs-arsenal",
+      "es": "https://www.p1travel.com/es/football/premier-league/manchester-united-vs-arsenal",
+      "start_date": "2027-02-27T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879130": {
+      "en": "https://www.p1travel.com/en/football/premier-league/newcastle-united-vs-brentford",
+      "es": "https://www.p1travel.com/es/football/premier-league/newcastle-united-vs-brentford",
+      "start_date": "2027-02-27T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401879129": {
+      "en": "https://www.p1travel.com/en/football/premier-league/tottenham-hotspur-vs-liverpool",
+      "es": "https://www.p1travel.com/es/football/premier-league/tottenham-hotspur-vs-liverpool",
+      "start_date": "2027-02-27T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401884619": {
+      "en": "https://www.p1travel.com/en/football/bundesliga/borussia-dortmund-vs-union-berlin",
+      "es": "https://www.p1travel.com/es/football/bundesliga/borussia-dortmund-vs-union-berlin",
+      "start_date": "2027-02-27T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401874823": {
+      "en": "https://www.p1travel.com/en/football/serie-a/as-roma-vs-venezia",
+      "es": "https://www.p1travel.com/es/football/serie-a/as-roma-vs-venezia",
+      "start_date": "2027-02-28T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882676": {
+      "en": "https://www.p1travel.com/en/football/la-liga/athletic-bilbao-vs-fc-barcelona",
+      "es": "https://www.p1travel.com/es/football/la-liga/athletic-bilbao-vs-fc-barcelona",
+      "start_date": "2027-02-28T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401874839": {
+      "en": "https://www.p1travel.com/en/football/serie-a/fc-internazionale-milano-vs-atalanta-bergamo",
+      "es": "https://www.p1travel.com/es/football/serie-a/fc-internazionale-milano-vs-atalanta-bergamo",
+      "start_date": "2027-02-28T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882675": {
+      "en": "https://www.p1travel.com/en/football/la-liga/real-betis-vs-villarreal",
+      "es": "https://www.p1travel.com/es/football/la-liga/real-betis-vs-villarreal",
+      "start_date": "2027-02-28T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882668": {
+      "en": "https://www.p1travel.com/en/football/la-liga/real-madrid-vs-valencia",
+      "es": "https://www.p1travel.com/es/football/la-liga/real-madrid-vs-valencia",
+      "start_date": "2027-02-28T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401882667": {
+      "en": "https://www.p1travel.com/en/football/la-liga/real-sociedad-vs-elche",
+      "es": "https://www.p1travel.com/es/football/la-liga/real-sociedad-vs-elche",
+      "start_date": "2027-02-28T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401874998": {
+      "en": "https://www.p1travel.com/en/football/serie-a/as-roma-vs-parma-calcio-1913",
+      "es": "https://www.p1travel.com/es/football/serie-a/as-roma-vs-parma-calcio-1913",
+      "start_date": "2027-02-14T15:00:00",
+      "verified": "2026-12-22"
+    },
+    "espn-401878247": {
+      "en": "https://www.p1travel.com/en/football/scottish-premiership/celtic-fc-v-rangers-fc",
+      "es": "https://www.p1travel.com/es/football/scottish-premiership/celtic-fc-v-rangers-fc",
+      "start_date": "2027-02-27T15:00:00",
+      "verified": "2026-12-22"
+    }
+  }
+}

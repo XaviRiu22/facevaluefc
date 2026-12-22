@@ -4,16 +4,28 @@ import Link from "next/link";
 import { MatchdayOptions } from "@/components/MatchdayOptions";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
-import { officialTicketUrl } from "@/config/affiliates";
+import { fixtureAdref, officialTicketUrl, p1TravelFixtureLink } from "@/config/affiliates";
 import { cityLabel, formatPriceRange, membershipChip, membershipCost, saleDropSummary } from "@/lib/clubs";
 import { getClubMedia, formatFixtureWhen, type Fixture } from "@/lib/media";
 import { idLabel, membershipChipLabel, saleOddsLabel } from "@/lib/i18n";
 import { buildVerdict } from "@/lib/verdict";
 
-export function FixtureVerdict({ fixture }: { fixture: Fixture }) {
+export function FixtureVerdict({
+  fixture,
+  placement = "fixture",
+}: {
+  fixture: Fixture;
+  placement?: "home" | "fixture" | "club" | "trip";
+}) {
   const { locale, copy } = useLanguage();
   const verdict = buildVerdict(fixture, locale);
   if (!verdict) return null;
+  const hospitality = p1TravelFixtureLink(
+    fixture,
+    verdict.club,
+    locale,
+    fixtureAdref(placement, fixture, "spotlight"),
+  );
   const media = getClubMedia(fixture.home_club_id);
   const chip = membershipChip(verdict.club);
   const cost = membershipCost(verdict.club, locale);
@@ -72,8 +84,17 @@ export function FixtureVerdict({ fixture }: { fixture: Fixture }) {
           <a className="lime-btn buy-primary" href={officialTicketUrl(verdict.club)} target="_blank" rel="noopener noreferrer">
             {copy.officialPortal}
           </a>
+          {hospitality ? (
+            <a className="fixture-cta fixture-cta-hospitality p1-cta-block" href={hospitality} target="_blank" rel="sponsored noopener noreferrer">
+              {copy.officialHospitalityCta}
+            </a>
+          ) : null}
           <p className="kpi-label matchday-label">{copy.matchdayOptions}</p>
-          <MatchdayOptions club={verdict.club} />
+          <MatchdayOptions
+            club={verdict.club}
+            fixture={fixture}
+            p1Adref={fixtureAdref(placement, fixture, "matchday")}
+          />
           <p className="fine-print affiliate-line">{copy.affiliateNote}</p>
         </div>
 
