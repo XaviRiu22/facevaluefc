@@ -814,7 +814,7 @@ img { max-width: 100%; display: block; }
 .club-hero h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); margin: 10px 0 8px; color: #fff; text-shadow: 0 2px 18px rgba(2, 6, 23, 0.55); }
 .club-hero-copy > p { color: #f8fafc; text-shadow: 0 1px 12px rgba(2, 6, 23, 0.5); }
 .club-guide-body { padding: 24px 0 64px; display: grid; gap: 24px; }
-.crumb { display: flex; gap: 8px; color: var(--muted); }
+.crumb { display: flex; flex-wrap: wrap; gap: 8px; color: var(--muted); min-width: 0; }
 .quick-answer {
   background: var(--white);
   border: 1px solid var(--line);
@@ -977,6 +977,35 @@ img { max-width: 100%; display: block; }
     font-size: 0.88rem;
   }
   .club-hero { min-height: 320px; }
+  .club-guide-body,
+  .club-guide-body > *,
+  .quick-answer,
+  .buy-block,
+  .p1-module,
+  .facts-table {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .buy-block a,
+  .fine-print,
+  .facts-table td,
+  .facts-table th,
+  .facts-table a,
+  .club-hero-copy,
+  .club-hero-copy p {
+    overflow-wrap: anywhere;
+  }
+  .club-hero h1 { overflow-wrap: anywhere; }
+  .club-faq,
+  .club-faq-list,
+  .club-faq-item,
+  .club-faq h2,
+  .club-faq h3,
+  .club-faq p {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
   .fixture-row {
     grid-template-columns: 58px minmax(0, 1fr);
     align-items: start;
