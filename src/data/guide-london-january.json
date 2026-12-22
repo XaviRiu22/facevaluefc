@@ -1,0 +1,412 @@
+{
+  "slug": "football-in-london-january",
+  "checked": "2026-12-22",
+  "matches": [
+    {
+      "date_iso": "2027-01-01T12:30:00Z",
+      "home": "Millwall",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+      "away": "Wolverhampton Wanderers",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+      "venue": "The Den",
+      "competition": "Championship",
+      "status": "check",
+      "price": null,
+      "note": {
+        "en": "The club sells match tickets with a discount for members. On-sale date not confirmed by us.",
+        "es": "El club vende entradas sueltas con descuento para socios. No hemos confirmado la fecha de venta."
+      },
+      "buy_url": "https://www.millwallfc.co.uk/tickets/matchday-prices",
+      "source_url": "https://www.millwallfc.co.uk/tickets/matchday-prices"
+    },
+    {
+      "date_iso": "2027-01-01T15:00:00Z",
+      "home": "AFC Wimbledon",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3802.png",
+      "away": "Peterborough United",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/342.png",
+      "venue": "Cherry Red Records Stadium",
+      "competition": "League One",
+      "status": "general",
+      "price": null,
+      "note": {
+        "en": "Listed for sale on the club ticket site.",
+        "es": "A la venta en la web de entradas del club."
+      },
+      "buy_url": "https://tickets.afcwimbledon.ltd.uk/list/events?lang=en",
+      "source_url": "https://tickets.afcwimbledon.ltd.uk/list/events?lang=en"
+    },
+    {
+      "date_iso": "2027-01-01T15:00:00Z",
+      "home": "Bromley",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3129.png",
+      "away": "Stevenage",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/285.png",
+      "venue": "CopperJax Community Stadium",
+      "competition": "League One",
+      "status": "general",
+      "price": "£25–£30",
+      "note": {
+        "en": "Terrace standing £25–£27, seat £30 in advance; £2–£3 more on the day.",
+        "es": "De pie 25–27 £, asiento 30 £ por anticipado; 2–3 £ más el mismo día."
+      },
+      "buy_url": "https://www.bromleyfc.co.uk/ticket-information",
+      "source_url": "https://www.bromleyfc.co.uk/ticket-information"
+    },
+    {
+      "date_iso": "2027-01-10T14:30:00Z",
+      "home": "Brentford",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "away": "Hull City",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "venue": "Gtech Community Stadium",
+      "competition": "FA Cup",
+      "status": "general",
+      "price": null,
+      "note": {
+        "en": "General sale since 16 December, up to six tickets per account.",
+        "es": "Venta general desde el 16 de diciembre, hasta seis entradas por cuenta."
+      },
+      "buy_url": "https://www.brentfordfc.com/en/ticket-information",
+      "source_url": "https://www.brentfordfc.com/en/ticket-information"
+    },
+    {
+      "date_iso": "2027-01-15T20:00:00Z",
+      "home": "West Ham United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "away": "Swansea City",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
+      "venue": "London Stadium",
+      "competition": "Championship",
+      "status": "general",
+      "price": "£30–£50",
+      "note": {
+        "en": "General sale opened on 25 November.",
+        "es": "Venta general abierta desde el 25 de noviembre."
+      },
+      "buy_url": "https://www.whufc.com/en/tickets/home-matches/swansea-city-h",
+      "source_url": "https://www.whufc.com/en/tickets/home-matches/swansea-city-h"
+    },
+    {
+      "date_iso": "2027-01-16T12:30:00Z",
+      "home": "Queens Park Rangers",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
+      "away": "Birmingham City",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
+      "venue": "Loftus Road",
+      "competition": "Championship",
+      "status": "general",
+      "price": null,
+      "note": {
+        "en": "General sale opens four weeks before kick-off if seats remain: 19 December.",
+        "es": "La venta general abre cuatro semanas antes si quedan entradas: 19 de diciembre."
+      },
+      "buy_url": "https://www.qpr.co.uk/tickets/match-tickets",
+      "source_url": "https://www.qpr.co.uk/news/2026/december/15/jan-feb-on-sale/"
+    },
+    {
+      "date_iso": "2027-01-16T12:30:00Z",
+      "home": "Bromley",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3129.png",
+      "away": "Stockport County",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/400.png",
+      "venue": "CopperJax Community Stadium",
+      "competition": "League One",
+      "status": "general",
+      "price": "£25–£30",
+      "note": {
+        "en": "Terrace standing £25–£27, seat £30 in advance; £2–£3 more on the day.",
+        "es": "De pie 25–27 £, asiento 30 £ por anticipado; 2–3 £ más el mismo día."
+      },
+      "buy_url": "https://www.bromleyfc.co.uk/ticket-information",
+      "source_url": "https://www.bromleyfc.co.uk/ticket-information"
+    },
+    {
+      "date_iso": "2027-01-16T15:00:00Z",
+      "home": "AFC Wimbledon",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3802.png",
+      "away": "Sheffield Wednesday",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/399.png",
+      "venue": "Cherry Red Records Stadium",
+      "competition": "League One",
+      "status": "general",
+      "price": null,
+      "note": {
+        "en": "Listed for sale on the club ticket site.",
+        "es": "A la venta en la web de entradas del club."
+      },
+      "buy_url": "https://tickets.afcwimbledon.ltd.uk/list/events?lang=en",
+      "source_url": "https://tickets.afcwimbledon.ltd.uk/list/events?lang=en"
+    },
+    {
+      "date_iso": "2027-01-17T12:00:00Z",
+      "home": "Charlton Athletic",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
+      "away": "Watford",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
+      "venue": "The Valley",
+      "competition": "Championship",
+      "status": "check",
+      "price": null,
+      "note": {
+        "en": "Charlton puts home games on general sale. We have not confirmed the date for this one.",
+        "es": "El Charlton saca sus partidos a venta general. No hemos confirmado la fecha de este."
+      },
+      "buy_url": "https://booking.cafc.co.uk/en-GB/categories/Home%20Games",
+      "source_url": "https://www.cafc.co.uk/news/wolves-burnley-tickets-now-general-sale"
+    },
+    {
+      "date_iso": "2027-01-23T12:30:00Z",
+      "home": "Queens Park Rangers",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
+      "away": "Southampton",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+      "venue": "Loftus Road",
+      "competition": "Championship",
+      "status": "check",
+      "price": null,
+      "note": {
+        "en": "General sale opens four weeks before kick-off if seats remain: 26 December.",
+        "es": "La venta general abre cuatro semanas antes si quedan entradas: 26 de diciembre."
+      },
+      "buy_url": "https://www.qpr.co.uk/tickets/match-tickets",
+      "source_url": "https://www.qpr.co.uk/news/2026/december/15/jan-feb-on-sale/"
+    },
+    {
+      "date_iso": "2027-01-23T15:00:00Z",
+      "home": "Charlton Athletic",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
+      "away": "Middlesbrough",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
+      "venue": "The Valley",
+      "competition": "Championship",
+      "status": "check",
+      "price": null,
+      "note": {
+        "en": "Charlton puts home games on general sale. We have not confirmed the date for this one.",
+        "es": "El Charlton saca sus partidos a venta general. No hemos confirmado la fecha de este."
+      },
+      "buy_url": "https://booking.cafc.co.uk/en-GB/categories/Home%20Games",
+      "source_url": "https://www.cafc.co.uk/news/wolves-burnley-tickets-now-general-sale"
+    },
+    {
+      "date_iso": "2027-01-26T19:45:00Z",
+      "home": "AFC Wimbledon",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3802.png",
+      "away": "Stevenage",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/285.png",
+      "venue": "Cherry Red Records Stadium",
+      "competition": "League One",
+      "status": "general",
+      "price": null,
+      "note": {
+        "en": "Listed for sale on the club ticket site.",
+        "es": "A la venta en la web de entradas del club."
+      },
+      "buy_url": "https://tickets.afcwimbledon.ltd.uk/list/events?lang=en",
+      "source_url": "https://tickets.afcwimbledon.ltd.uk/list/events?lang=en"
+    },
+    {
+      "date_iso": "2027-01-26T19:45:00Z",
+      "home": "Millwall",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+      "away": "Birmingham City",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
+      "venue": "The Den",
+      "competition": "Championship",
+      "status": "check",
+      "price": null,
+      "note": {
+        "en": "The club sells match tickets with a discount for members. On-sale date not confirmed by us.",
+        "es": "El club vende entradas sueltas con descuento para socios. No hemos confirmado la fecha de venta."
+      },
+      "buy_url": "https://www.millwallfc.co.uk/tickets/matchday-prices",
+      "source_url": "https://www.millwallfc.co.uk/tickets/matchday-prices"
+    },
+    {
+      "date_iso": "2027-01-27T19:45:00Z",
+      "home": "West Ham United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "away": "Cardiff City",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
+      "venue": "London Stadium",
+      "competition": "Championship",
+      "status": "general",
+      "price": "£30–£50",
+      "note": {
+        "en": "General sale opened on 9 December.",
+        "es": "Venta general abierta desde el 9 de diciembre."
+      },
+      "buy_url": "https://www.whufc.com/en/tickets/home-matches/cardiff-city-h",
+      "source_url": "https://www.whufc.com/en/tickets/home-matches/cardiff-city-h"
+    },
+    {
+      "date_iso": "2027-01-30T15:00:00Z",
+      "home": "West Ham United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "away": "Blackburn Rovers",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
+      "venue": "London Stadium",
+      "competition": "Championship",
+      "status": "general",
+      "price": "£30–£50",
+      "note": {
+        "en": "General sale opened on 9 December.",
+        "es": "Venta general abierta desde el 9 de diciembre."
+      },
+      "buy_url": "https://www.whufc.com/en/tickets/home-matches/blackburn-rovers-h",
+      "source_url": "https://www.whufc.com/en/tickets/home-matches/blackburn-rovers-h"
+    },
+    {
+      "date_iso": "2027-01-30T15:00:00Z",
+      "home": "AFC Wimbledon",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3802.png",
+      "away": "Stockport County",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/400.png",
+      "venue": "Cherry Red Records Stadium",
+      "competition": "League One",
+      "status": "general",
+      "price": null,
+      "note": {
+        "en": "Listed for sale on the club ticket site.",
+        "es": "A la venta en la web de entradas del club."
+      },
+      "buy_url": "https://tickets.afcwimbledon.ltd.uk/list/events?lang=en",
+      "source_url": "https://tickets.afcwimbledon.ltd.uk/list/events?lang=en"
+    },
+    {
+      "date_iso": "2027-01-30T15:00:00Z",
+      "home": "Millwall",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+      "away": "West Bromwich Albion",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
+      "venue": "The Den",
+      "competition": "Championship",
+      "status": "check",
+      "price": null,
+      "note": {
+        "en": "The club sells match tickets with a discount for members. On-sale date not confirmed by us.",
+        "es": "El club vende entradas sueltas con descuento para socios. No hemos confirmado la fecha de venta."
+      },
+      "buy_url": "https://www.millwallfc.co.uk/tickets/matchday-prices",
+      "source_url": "https://www.millwallfc.co.uk/tickets/matchday-prices"
+    }
+  ],
+  "member_clubs": [
+    {
+      "name": "Arsenal",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "club_id": "arsenal",
+      "cost": {
+        "en": "£38 a season",
+        "es": "38 £ por temporada"
+      },
+      "rule": {
+        "en": "Ballot for members, usually four to six weeks before each league game.",
+        "es": "Sorteo entre socios, normalmente de cuatro a seis semanas antes de cada partido de liga."
+      },
+      "source_url": "https://help.arsenal.com/support/solutions/articles/101000579615-membership-overview"
+    },
+    {
+      "name": "Chelsea",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "club_id": "chelsea",
+      "cost": {
+        "en": "from £45 a season",
+        "es": "desde 45 £ por temporada"
+      },
+      "rule": {
+        "en": "Premier League tickets are sold only to members.",
+        "es": "Las entradas de Premier solo se venden a socios."
+      },
+      "source_url": "https://memberships.chelseafc.com/en"
+    },
+    {
+      "name": "Tottenham Hotspur",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "club_id": "tottenham-hotspur",
+      "cost": {
+        "en": "from £45 a year",
+        "es": "desde 45 £ al año"
+      },
+      "rule": {
+        "en": "Member sale in blocks, then the club’s Ticket Exchange.",
+        "es": "Venta a socios por bloques y después el Ticket Exchange del club."
+      },
+      "source_url": "https://www.tottenhamhotspur.com/membership"
+    },
+    {
+      "name": "Crystal Palace",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "cost": {
+        "en": "from £25 a season",
+        "es": "desde 25 £ por temporada"
+      },
+      "rule": {
+        "en": "Every buyer needs a season ticket or a membership.",
+        "es": "Todo comprador necesita abono o membresía."
+      },
+      "source_url": "https://www.cpfc.co.uk/tickets/tickets-on-sale-dates/"
+    },
+    {
+      "name": "Brentford",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "cost": {
+        "en": "£35 a season",
+        "es": "35 £ por temporada"
+      },
+      "rule": {
+        "en": "League games go to members. FA Cup v Hull City is on general sale.",
+        "es": "La liga es para socios. La FA Cup ante el Hull City está en venta general."
+      },
+      "source_url": "https://www.brentfordfc.com/en/ticket-information"
+    }
+  ],
+  "faq": [
+    {
+      "question": {
+        "en": "Can tourists buy London football tickets without a membership?",
+        "es": "¿Puede un turista comprar entradas de fútbol en Londres sin ser socio?"
+      },
+      "answer": {
+        "en": "Yes. In January 2027 West Ham have three home games on general sale at £30–£50 for adults. QPR, AFC Wimbledon and Bromley also sell tickets to the public. Arsenal, Chelsea, Tottenham, Crystal Palace and Brentford require a membership for Premier League home games.",
+        "es": "Sí. En enero de 2027 el West Ham tiene tres partidos en casa en venta general, a 30–50 £ por adulto. QPR, AFC Wimbledon y Bromley también venden al público. Arsenal, Chelsea, Tottenham, Crystal Palace y Brentford exigen membresía para la Premier en casa."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the cheapest London match with a confirmed price?",
+        "es": "¿Cuál es el partido más barato en Londres con precio confirmado?"
+      },
+      "answer": {
+        "en": "Bromley, from £25 for an adult on the North Terrace when bought in advance, or £28 on the day. West Ham start at £30.",
+        "es": "El del Bromley, desde 25 £ por adulto en la North Terrace comprando antes, o 28 £ el mismo día. El West Ham empieza en 30 £."
+      }
+    },
+    {
+      "question": {
+        "en": "Can I see Arsenal, Chelsea or Tottenham without a membership?",
+        "es": "¿Puedo ver al Arsenal, Chelsea o Tottenham sin ser socio?"
+      },
+      "answer": {
+        "en": "Not with a standard Premier League ticket: all three sell those to members. Official hospitality is the legal route without a membership, and it costs more.",
+        "es": "Con una entrada normal de Premier, no: los tres las venden a socios. La hospitalidad oficial es la vía legal sin membresía, y cuesta más."
+      }
+    },
+    {
+      "question": {
+        "en": "Is it safe to buy London football tickets on Viagogo or StubHub?",
+        "es": "¿Es seguro comprar entradas en Viagogo o StubHub?"
+      },
+      "answer": {
+        "en": "Avoid them. They are not authorised sellers for these clubs and tickets can be cancelled at the gate. Buy on the club site or through an authorised partner.",
+        "es": "Evítalos. No son vendedores autorizados de estos clubes y pueden anularte la entrada en la puerta. Compra en la web del club o con un colaborador autorizado."
+      }
+    }
+  ],
+  "not_checked": [
+    "Fulham",
+    "Leyton Orient",
+    "Barnet"
+  ]
+}

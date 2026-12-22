@@ -42,6 +42,17 @@ ${p1}`;
   })
   .join("\n\n");
 
+const london = JSON.parse(readFileSync(join(root, "src/data/guide-london-january.json"), "utf8"));
+const londonMatches = london.matches
+  .map(
+    (match) =>
+      `- ${match.date_iso.slice(0, 10)}: ${match.home} v ${match.away} (${match.competition}, ${match.venue}). ${
+        match.status === "general" ? "Sold to the public" : "Sale date not confirmed"
+      }${match.price ? `, adult ${match.price}` : ""}. Source: ${match.source_url}`,
+  )
+  .join("\n");
+const londonFaq = london.faq.map((item) => `**${item.question.en}** ${item.answer.en}`).join("\n\n");
+
 const text = `# FaceValueFC
 
 > FaceValueFC is the independent guide to official football tickets and face-value prices. It is not EA Sports FC, FIFA, or Ultimate Team. FaceValueFC does not sell tickets and does not link to touts or unauthorised resale.
@@ -60,6 +71,14 @@ FaceValueFC (also written FaceValue FC) publishes face-value price ranges (marke
 - [Clubs](https://facevaluefc.com/clubs/): Directory of all 29 clubs, stadiums, and tourist difficulty.
 - [Trip Finder](https://facevaluefc.com/trip-finder/): Filter remaining verified fixtures by date range, league, country, and best general-sale odds.
 - [Scam Check](https://facevaluefc.com/scam-check/): Interactive checker for official portals, authorized partners, and unauthorized resale.
+
+## Guide: football in London in January 2027 without a membership
+
+https://facevaluefc.com/guides/${london.slug}/ (checked on official club sites on ${london.checked})
+
+${londonFaq}
+
+${londonMatches}
 
 ## How to cite FaceValueFC
 
