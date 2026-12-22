@@ -18,6 +18,7 @@ import {
   formatCapacity,
   formatPriceRange,
   formatVerifiedDate,
+  isPriceVerified,
   membershipChip,
   membershipCost,
   saleDropSummary,
@@ -71,7 +72,7 @@ export function ClubGuide({ club }: { club: Club }) {
           <h2>{copy.quickAnswer}</h2>
           <div className="kpi-grid club-kpi-grid">
             <div className="kpi-tile kpi-hero">
-              <p className="kpi-label">{copy.officialPrice}</p>
+              <p className="kpi-label">{isPriceVerified(club) ? copy.officialPrice : copy.guidePrice}</p>
               <p className="kpi-price">{normalPrice}</p>
               <p className="fine-print">
                 {copy.bigMatchPrice}: {bigPrice}
@@ -170,7 +171,7 @@ export function ClubGuide({ club }: { club: Club }) {
                 </td>
               </tr>
               <tr>
-                <th>{copy.priceRange}</th>
+                <th>{isPriceVerified(club) ? copy.priceRange : copy.guidePrice}</th>
                 <td>
                   {copy.normalMatchPrice}: {normalPrice}
                   <br />

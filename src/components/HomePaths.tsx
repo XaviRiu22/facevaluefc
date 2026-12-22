@@ -63,13 +63,13 @@ export function HomePaths() {
                     {copy.vs} {fixture.away_team}
                   </em>
                   <em className="only-mobile">
-                    {day.day} {day.month} · {formatFixtureTime(fixture.date_iso, locale, club.country)}
+                    {day.day} {day.month} · {formatFixtureTime(fixture, locale, club.country)}
                   </em>
                   <em className="only-desktop">
                     {copy.nextHomeLabel}: {fixture.home_team} {copy.vs} {fixture.away_team}
                   </em>
                   <em className="only-desktop">
-                    {formatFixtureWhen(fixture.date_iso, locale, club.country)} · {cityLabel(fixture.city, locale)}
+                    {formatFixtureWhen(fixture, locale, club.country)} · {cityLabel(fixture.city, locale)}
                   </em>
                 </span>
               </Link>

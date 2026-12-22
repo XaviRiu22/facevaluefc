@@ -79,6 +79,8 @@ export const copy = {
     membershipChipOptional: "Optional",
     membershipChipYes: "Yes (ballot)",
     officialPrice: "Official price",
+    guidePrice: "Guide price · not confirmed by the club",
+    soldOut: "Sold out",
     idCheck: "ID / passport check",
     idStandard: "Standard",
     idModerate: "Moderate",
@@ -194,7 +196,7 @@ export const copy = {
     footerAffiliate:
       "Some hotel, stadium-tour, and P1 Travel hospitality links are affiliate links. FaceValueFC may earn a commission if you book, at no extra cost to you.",
     footerData:
-      "Club rules come from the verified 22 December 2026 dataset. Fixtures, crests, and stadium photos cover remaining 2026/27 home games through 28 February 2027.",
+      "Club rules were last reviewed on 22 December 2026. Prices marked as a guide are not confirmed by the club. Fixtures, crests, and stadium photos cover remaining 2026/27 home games through 28 February 2027.",
     footerLegal: "Always confirm prices, sale times, and ID rules on the club’s official portal before you travel.",
     notFoundTitle: "Page not found",
     notFoundLead: "That club or page is not in the verified FaceValueFC dataset.",
@@ -321,6 +323,8 @@ export const copy = {
     membershipChipOptional: "Opcional",
     membershipChipYes: "Sí (sorteo)",
     officialPrice: "Precio oficial",
+    guidePrice: "Precio orientativo · sin confirmar por el club",
+    soldOut: "Agotado",
     idCheck: "Control de DNI / pasaporte",
     idStandard: "Estándar",
     idModerate: "Moderado",
@@ -436,7 +440,7 @@ export const copy = {
     footerAffiliate:
       "Algunos enlaces de hoteles, tours y hospitalidad de P1 Travel son de afiliación. FaceValueFC puede cobrar comisión si reservas, sin coste extra para ti.",
     footerData:
-      "Las normas de club salen del dataset verificado el 22 de diciembre de 2026. Partidos, escudos y fotos cubren los partidos en casa restantes de 2026/27 hasta el 28 de febrero de 2027.",
+      "Las normas de los clubes se revisaron por última vez el 22 de diciembre de 2026. Los precios orientativos no están confirmados por el club. Partidos, escudos y fotos cubren los partidos en casa restantes de 2026/27 hasta el 28 de febrero de 2027.",
     footerLegal: "Confirma siempre precios, plazos y normas de identidad en el portal oficial del club antes de viajar.",
     notFoundTitle: "Página no encontrada",
     notFoundLead: "Ese club o página no está en el dataset verificado de FaceValueFC.",
@@ -526,6 +530,7 @@ export function idLabel(locale: Locale, level: IdCheckLevel): string {
 
 export function accessLabel(locale: Locale, access: AccessStatus): string {
   const c = copy[locale];
+  if (access === "sold_out") return c.soldOut;
   if (access === "face_value") return c.faceValueLikely;
   if (access === "member_window") return c.memberWindow;
   return c.hospitalityOnly;

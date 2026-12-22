@@ -20,13 +20,13 @@
           "es": "35 €/año (Madridista Premium, opcional para acceso anticipado)"
         },
         "note": {
-          "en": "Not mandatory for general sale, but Madridista Premium (€35/yr) opens a 24–48h priority window before the public.",
-          "es": "No es obligatoria para venta general, pero Madridista Premium (35 €/año) da acceso prioritario 24–48 h antes que al público general."
+          "en": "Not mandatory for general sale, but Madridista Premium (€35/yr) buys earlier: from about 20 hours to 5 days before the public, depending on the match.",
+          "es": "No es obligatoria para venta general, pero Madridista Premium (35 €/año) compra antes: entre unas 20 horas y 5 días antes que el público, según el partido."
         }
       },
       "general_sale_window": {
-        "en": "Usually opens 3–5 days before kickoff (often 48–72h for high-demand games), after Socios and Madridista Premium windows.",
-        "es": "Suele abrir 3–5 días antes del partido (a menudo 48–72 h en duelos grandes), tras los plazos de Socios y Madridista Premium."
+        "en": "Varies by match and is published on each match page. General sale opens 6 days before Getafe (3 January) and 3 weeks before LASK (19 January), after Socios and Madridista Premium.",
+        "es": "Varía según el partido y se publica en la página de cada uno. La venta general abre 6 días antes del Getafe (3 de enero) y 3 semanas antes del LASK (19 de enero), tras Socios y Madridista Premium."
       },
       "id_check_strictness": {
         "level": "standard",
@@ -39,8 +39,8 @@
         "normal_league": {
           "level": "moderate",
           "reason": {
-            "en": "Mid-table LaLiga games release public seats in upper tiers 3–5 days before kickoff, plus last-minute season-ticket cesiones.",
-            "es": "En partidos normales de Liga salen entradas públicas en gradas altas 3–5 días antes y cesiones de abonados de última hora."
+            "en": "Mid-table LaLiga games release public seats in upper tiers, plus last-minute season-ticket cesiones.",
+            "es": "En partidos normales de Liga salen entradas públicas en gradas altas y cesiones de abonados de última hora."
           }
         },
         "big_derby": {
@@ -92,9 +92,9 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-22",
       "face_value_range": {
-        "normal_match": "€55–€165",
+        "normal_match": "€75–€235",
         "big_match": "€120–€350"
       },
       "p1_travel_page": "organizer",
@@ -124,8 +124,8 @@
         }
       },
       "general_sale_window": {
-        "en": "Basic/VIP tickets often appear weeks ahead, while standard face-value seats release in waves 1–2 weeks before kickoff; exact seats are assigned 24–48h prior.",
-        "es": "Las entradas suelen salir por oleadas 1–2 semanas antes del partido (VIP antes); la asignación exacta de asiento se envía 24–48 h antes."
+        "en": "Tickets go on sale several weeks ahead: the Elche and Valencia games in January were already on sale on 22 December. Culers Premium gets 2 hours of priority over the general public.",
+        "es": "Las entradas salen con varias semanas de antelación: los partidos de enero ante Elche y Valencia ya estaban a la venta el 22 de diciembre. Culers Premium tiene 2 horas de prioridad."
       },
       "id_check_strictness": {
         "level": "moderate",
@@ -191,7 +191,7 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-22",
       "face_value_range": {
         "normal_match": "€59–€175",
         "big_match": "€140–€390"
@@ -315,8 +315,8 @@
         }
       },
       "general_sale_window": {
-        "en": "Typically opens 2–4 weeks before kickoff on Sevilla's official portal.",
-        "es": "Suele abrir 2–4 semanas antes del partido en el portal oficial del Sevilla FC."
+        "en": "All 2026/27 home league games have been on sale since 26 June 2026 on the official portal.",
+        "es": "Todos los partidos de liga en casa de 2026/27 están a la venta desde el 26 de junio de 2026 en el portal oficial."
       },
       "id_check_strictness": {
         "level": "standard",
@@ -378,7 +378,7 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-22",
       "face_value_range": {
         "normal_match": "€30–€95",
         "big_match": "€80–€195"
@@ -594,8 +594,8 @@
         }
       },
       "general_sale_window": {
-        "en": "Usually opens 2–4 weeks before kickoff on valenciacf.com/entradas.",
-        "es": "Suele abrir 2–4 semanas antes del partido en valenciacf.com/entradas."
+        "en": "Sold in blocks on valenciacf.com/entradas. First-half league games went on sale in August 2026; most second-half games were not on sale yet on 22 December.",
+        "es": "Venta por bloques en valenciacf.com/entradas. Los partidos de la primera vuelta salieron en agosto de 2026; la mayoría de los de la segunda aún no estaban a la venta el 22 de diciembre."
       },
       "id_check_strictness": {
         "level": "standard",
@@ -657,7 +657,7 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-22",
       "face_value_range": {
         "normal_match": "€25–€90",
         "big_match": "€70–€180"
@@ -676,7 +676,7 @@
       "city": "San Sebastián",
       "stadium": "Estadio de Anoeta (Reale Arena)",
       "capacity": 39313,
-      "official_ticket_url": "https://entradas.realsociedad.eus/",
+      "official_ticket_url": "https://ticketing.realsociedad.eus/",
       "membership_required": {
         "required": false,
         "annual_cost_approx": null,
@@ -686,8 +686,8 @@
         }
       },
       "general_sale_window": {
-        "en": "Usually opens 2–3 weeks before kickoff via entradas.realsociedad.eus.",
-        "es": "Suele abrir 2–3 semanas antes del partido en entradas.realsociedad.eus."
+        "en": "Usually opens 2–3 weeks before kickoff via ticketing.realsociedad.eus.",
+        "es": "Suele abrir 2–3 semanas antes del partido en ticketing.realsociedad.eus."
       },
       "id_check_strictness": {
         "level": "standard",
@@ -871,12 +871,12 @@
       "membership_required": {
         "required": true,
         "annual_cost_approx": {
-          "en": "£42.99/year (~€51, All Red Full Membership)",
-          "es": "42,99 £/año (~51 €, All Red Full Membership)"
+          "en": "All Red Light from £10, Full from £28.99 (seen 22 December 2026)",
+          "es": "All Red Light desde 10 £, Full desde 28,99 £ (visto el 22 de diciembre de 2026)"
         },
         "note": {
-          "en": "Mandatory: All Red Membership (£42.99/yr) is required to enter twice-yearly member ballots, and big games also require prior match credits.",
-          "es": "Obligatoria: All Red Membership (42,99 £/año) para entrar en los sorteos semestrales; los partidos grandes exigen además créditos previos."
+          "en": "Mandatory: an All Red Membership is required to enter the member ballots and sales, and big games also require prior match credits.",
+          "es": "Obligatoria: hace falta una All Red Membership para entrar en los sorteos y ventas de socios; los partidos grandes exigen además créditos previos."
         }
       },
       "general_sale_window": {
@@ -923,8 +923,8 @@
           "es": "Anfield es uno de los mayores focos de estafas de Europa: nunca compres PDFs ni 'cuentas prestadas' en redes o reventa no oficial."
         },
         {
-          "en": "Official adult face value is among the cheapest in the Premier League (£41–£64 for many league games), which is why demand massively outstrips supply.",
-          "es": "El precio oficial adulto es de los más baratos de la Premier (41–64 £ en muchos partidos de liga), motivo por el cual la demanda multiplica la oferta."
+          "en": "Official adult face value is among the cheapest in the Premier League (£30–£62.75 for league games), which is why demand massively outstrips supply.",
+          "es": "El precio oficial adulto es de los más baratos de la Premier (30–62,75 £ en partidos de liga), motivo por el cual la demanda multiplica la oferta."
         }
       ],
       "transit_to_stadium": {
@@ -943,16 +943,22 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-22",
       "face_value_range": {
-        "normal_match": "£41–£64",
-        "big_match": "£47–£72"
+        "normal_match": "£30–£62.75",
+        "big_match": "£30–£62.75",
+        "european_match": "£30–£62.75"
       },
       "p1_travel_page": "organizer",
       "p1_travel_url": "https://www.p1travel.com/en/organizer/liverpool",
       "p1_travel_url_es": "https://www.p1travel.com/es/organizer/liverpool",
       "p1_travel_note": "Verified P1 Travel organizer page /organizer/liverpool returned HTTP 200 on 22 Dec 2026.",
-      "p1_travel_verified": "2026-12-22"
+      "p1_travel_verified": "2026-12-22",
+      "verified_prices": [
+        "normal_match",
+        "big_match",
+        "european_match"
+      ]
     },
     {
       "id": "manchester-city",
@@ -1156,12 +1162,12 @@
       "membership_required": {
         "required": true,
         "annual_cost_approx": {
-          "en": "£35–£40/year (~€42–€47, True Blue Membership)",
-          "es": "35–40 £/año (~42–47 €, True Blue Membership)"
+          "en": "£45/season (CFC Blue); True Blue £60",
+          "es": "45 £/temporada (CFC Blue); True Blue 60 £"
         },
         "note": {
-          "en": "Strict members-only rule for Premier League home games; True Blue Membership is required, plus loyalty points for top fixtures.",
-          "es": "Regla estricta solo para socios en Premier League: exige True Blue Membership y puntos de fidelidad en partidos grandes."
+          "en": "Premier League home tickets are sold only to members. CFC Blue (£45) gives access to the second ticket allocation and True Blue (£60) to the first; top fixtures also need loyalty points.",
+          "es": "Las entradas de Premier en casa solo se venden a socios. CFC Blue (45 £) da acceso al segundo cupo y True Blue (60 £) al primero; los partidos grandes exigen además puntos de fidelidad."
         }
       },
       "general_sale_window": {
@@ -1208,8 +1214,8 @@
           "es": "El metro Fulham Broadway suele cerrar temporalmente o acumular colas tras el partido; camina 15 min a Earl's Court o West Brompton."
         },
         {
-          "en": "One ticket per True Blue Membership in initial sales—you cannot buy 2+ seats on a single membership.",
-          "es": "Solo 1 entrada por cada True Blue Membership en la venta inicial; no puedes comprar varias plazas con una sola cuenta."
+          "en": "One ticket per membership in initial sales—you cannot buy 2+ seats on a single membership.",
+          "es": "Solo 1 entrada por cada membresía en la venta inicial; no puedes comprar varias plazas con una sola cuenta."
         }
       ],
       "transit_to_stadium": {
@@ -1228,16 +1234,20 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-22",
       "face_value_range": {
-        "normal_match": "£28–£69",
-        "big_match": "£59–£81"
+        "normal_match": "£27–£67",
+        "big_match": "£27–£78"
       },
       "p1_travel_page": "organizer",
       "p1_travel_url": "https://www.p1travel.com/en/organizer/chelsea",
       "p1_travel_url_es": "https://www.p1travel.com/es/organizer/chelsea",
       "p1_travel_note": "Verified P1 Travel organizer page /organizer/chelsea returned HTTP 200 on 22 Dec 2026.",
-      "p1_travel_verified": "2026-12-22"
+      "p1_travel_verified": "2026-12-22",
+      "verified_prices": [
+        "normal_match",
+        "big_match"
+      ]
     },
     {
       "id": "tottenham-hotspur",
@@ -1260,8 +1270,8 @@
         }
       },
       "general_sale_window": {
-        "en": "Member sales open in scheduled windows 6–8 weeks ahead; official Ticket Exchange opens to One Hotspur members once sold out.",
-        "es": "Las ventanas para socios abren 6–8 semanas antes; al agotarse, se abre el Ticket Exchange oficial para miembros One Hotspur."
+        "en": "Member sales open in blocks of several games, about 5–12 weeks ahead: One Hotspur+ first, One Hotspur 24 hours later. After that, members use the official Ticket Exchange.",
+        "es": "La venta para socios abre por bloques de varios partidos, unas 5–12 semanas antes: primero One Hotspur+ y 24 horas después One Hotspur. Más tarde, los socios usan el Ticket Exchange oficial."
       },
       "id_check_strictness": {
         "level": "moderate",
@@ -1323,16 +1333,20 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-22",
       "face_value_range": {
-        "normal_match": "£38–£81",
-        "big_match": "£72–£110"
+        "normal_match": "£38–£96",
+        "big_match": "£71–£109"
       },
       "p1_travel_page": "organizer",
       "p1_travel_url": "https://www.p1travel.com/en/organizer/tottenham-hotspur",
       "p1_travel_url_es": "https://www.p1travel.com/es/organizer/tottenham-hotspur",
       "p1_travel_note": "Verified P1 Travel organizer page /organizer/tottenham-hotspur returned HTTP 200 on 22 Dec 2026.",
-      "p1_travel_verified": "2026-12-22"
+      "p1_travel_verified": "2026-12-22",
+      "verified_prices": [
+        "normal_match",
+        "big_match"
+      ]
     },
     {
       "id": "newcastle-united",
@@ -1450,8 +1464,8 @@
         }
       },
       "general_sale_window": {
-        "en": "Tickets go first to Adult and Junior Members, typically about 4–5 weeks before kickoff. The club expects most 2026/27 home games to sell out in that members window; any remaining seats would open later.",
-        "es": "Las entradas salen primero para socios Adult y Junior, normalmente unas 4–5 semanas antes. El club prevé que la mayoría de partidos de 2026/27 se agoten en esa ventana; si sobran plazas, se abrirían después."
+        "en": "Tickets go first to Adult and Junior Members, about 3–4 weeks before kickoff. Some games list a later general sale; the biggest games also require past booking history.",
+        "es": "Las entradas salen primero para socios Adult y Junior, unas 3–4 semanas antes. Algunos partidos anuncian después una venta general; los más grandes exigen además historial de compra."
       },
       "id_check_strictness": {
         "level": "moderate",
@@ -1527,7 +1541,12 @@
       "p1_travel_url": "https://www.p1travel.com/en/organizer/aston-villa",
       "p1_travel_url_es": "https://www.p1travel.com/es/organizer/aston-villa",
       "p1_travel_note": "Verified P1 Travel organizer page /organizer/aston-villa returned HTTP 200 on 22 Dec 2026.",
-      "p1_travel_verified": "2026-12-22"
+      "p1_travel_verified": "2026-12-22",
+      "verified_prices": [
+        "normal_match",
+        "big_match",
+        "european_match"
+      ]
     },
     {
       "id": "ac-milan",
@@ -1550,8 +1569,8 @@
         }
       },
       "general_sale_window": {
-        "en": "Usually opens 2–4 weeks before kickoff after Season Ticket and CRN Card priority phases.",
-        "es": "Suele abrir 2–4 semanas antes del partido tras las fases de abonados y titulares de tarjeta CRN."
+        "en": "Recent games opened to general sale about 6–7 weeks before kickoff, after the season-ticket and Milan Club phases.",
+        "es": "Los últimos partidos abrieron la venta general unas 6–7 semanas antes, tras las fases de abonados y Milan Club."
       },
       "id_check_strictness": {
         "level": "strict",
@@ -1617,7 +1636,7 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-22",
       "face_value_range": {
         "normal_match": "€25–€115",
         "big_match": "€65–€260"
@@ -1640,8 +1659,8 @@
       "membership_required": {
         "required": false,
         "annual_cost_approx": {
-          "en": "€15/10 years (Siamo Noi Card, optional for priority)",
-          "es": "15 €/10 años (tarjeta Siamo Noi, opcional para prioridad)"
+          "en": "€15/6 years (Siamo Noi Card, optional for priority)",
+          "es": "15 €/6 años (tarjeta Siamo Noi, opcional para prioridad)"
         },
         "note": {
           "en": "No membership required for general sale, though Siamo Noi cardholders and Inter Club members get early windows for top matches.",
@@ -1712,10 +1731,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-22",
       "face_value_range": {
-        "normal_match": "€25–€120",
-        "big_match": "€65–€260"
+        "normal_match": "€7–€150",
+        "big_match": "€90–€399",
+        "european_match": "€50–€210"
       },
       "p1_travel_page": "organizer",
       "p1_travel_url": "https://www.p1travel.com/en/organizer/fc-internazionale-milano",
@@ -1735,12 +1755,12 @@
       "membership_required": {
         "required": false,
         "annual_cost_approx": {
-          "en": "€50–€75/year (Juventus Membership, optional priority)",
-          "es": "50–75 €/año (Juventus Membership, prioridad opcional)"
+          "en": "from €45 (Black&White), J1897 €189.70; optional priority",
+          "es": "desde 45 € (Black&White), J1897 189,70 €; prioridad opcional"
         },
         "note": {
-          "en": "Not mandatory for general sale, but Juventus Membership or Juventus Card gives priority access that is often decisive for big matches.",
-          "es": "No es obligatoria para venta general, pero Juventus Membership o Juventus Card dan prioridad decisiva en partidos grandes."
+          "en": "Not mandatory for general sale, but the North and South stands, the cheapest seats, require an active Juventus Card.",
+          "es": "No es obligatoria para venta general, pero las gradas Norte y Sur, las más baratas, exigen una Juventus Card activa."
         }
       },
       "general_sale_window": {
@@ -1807,10 +1827,10 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-22",
       "face_value_range": {
-        "normal_match": "€35–€125",
-        "big_match": "€75–€230"
+        "normal_match": "€45–€135",
+        "big_match": "€50–€285"
       },
       "p1_travel_page": "organizer",
       "p1_travel_url": "https://www.p1travel.com/en/organizer/juventus",
@@ -1903,10 +1923,10 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-22",
       "face_value_range": {
-        "normal_match": "€25–€110",
-        "big_match": "€60–€210"
+        "normal_match": "€34–€105",
+        "big_match": "€50–€250"
       },
       "p1_travel_page": "organizer",
       "p1_travel_url": "https://www.p1travel.com/en/organizer/as-roma",
@@ -1935,8 +1955,8 @@
         }
       },
       "general_sale_window": {
-        "en": "Typically opens 7–14 days before kickoff on TicketOne (sscnapoli.ticketone.it) after Season Ticket and Fidelity Card phases.",
-        "es": "Suele abrir 7–14 días antes en TicketOne (sscnapoli.ticketone.it) tras las fases de abonados y Fidelity Card."
+        "en": "Opens shortly before each game, after the Season Ticket and Fidelity Card phases. For Cagliari (7 January), general sale opens on 29 December at 12:00 if tickets remain.",
+        "es": "Abre poco antes de cada partido, tras las fases de abonados y Fidelity Card. Para el Cagliari (7 de enero), la venta general abre el 29 de diciembre a las 12:00 si quedan entradas."
       },
       "id_check_strictness": {
         "level": "strict",
@@ -2002,10 +2022,10 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-22",
       "face_value_range": {
-        "normal_match": "€25–€115",
-        "big_match": "€55–€210"
+        "normal_match": "€20–€100",
+        "big_match": "€25–€115"
       },
       "p1_travel_page": "organizer",
       "p1_travel_url": "https://www.p1travel.com/en/organizer/napoli",
@@ -2116,7 +2136,7 @@
       "city": "Dortmund",
       "stadium": "Signal Iduna Park (Westfalenstadion)",
       "capacity": 81365,
-      "official_ticket_url": "https://www.bvb.de/de/en/service/tickets-and-season-tickets.html",
+      "official_ticket_url": "https://www.bvb.de/de/en/tickets/ticket-information/ticket-prices.html",
       "membership_required": {
         "required": false,
         "annual_cost_approx": {
@@ -2129,8 +2149,8 @@
         }
       },
       "general_sale_window": {
-        "en": "Member sales open ~4–5 weeks before kickoff; official BVB Zweitmarkt (Secondary Market) opens closer to matchday and occasionally unlocks to non-members.",
-        "es": "La venta para socios abre 4–5 semanas antes; el Zweitmarkt oficial se abre cerca del partido y a veces se desbloquea para no socios."
+        "en": "Public sale usually opens 4–6 weeks before kickoff, with BVB members 1–2 days earlier. Some matches are members-only.",
+        "es": "La venta pública suele abrir 4–6 semanas antes, y los socios del BVB compran 1–2 días antes. Algunos partidos son solo para socios."
       },
       "id_check_strictness": {
         "level": "standard",
@@ -2192,16 +2212,19 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-22",
       "face_value_range": {
-        "normal_match": "€35–€75",
-        "big_match": "€55–€95"
+        "normal_match": "€18.50–€95",
+        "big_match": "€18.50–€114"
       },
       "p1_travel_page": "organizer",
       "p1_travel_url": "https://www.p1travel.com/en/organizer/borussia-dortmund",
       "p1_travel_url_es": "https://www.p1travel.com/es/organizer/borussia-dortmund",
       "p1_travel_note": "Verified P1 Travel organizer page /organizer/borussia-dortmund returned HTTP 200 on 22 Dec 2026.",
-      "p1_travel_verified": "2026-12-22"
+      "p1_travel_verified": "2026-12-22",
+      "verified_prices": [
+        "normal_match"
+      ]
     },
     {
       "id": "psg",
@@ -2425,7 +2448,7 @@
         }
       },
       "face_value_range": {
-        "normal_match": "£35.50–£49.50",
+        "normal_match": "£35.50–£54.50",
         "big_match": "£46.50–£62.50"
       },
       "tourist_odds": {
@@ -2485,12 +2508,16 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-21",
+      "last_verified": "2026-12-22",
       "p1_travel_page": "league",
       "p1_travel_url": "https://www.p1travel.com/en/series/premier-league-2026-2027",
       "p1_travel_url_es": "https://www.p1travel.com/es/series/premier-league-2026-2027",
       "p1_travel_note": "No dedicated Leeds United organizer page on P1 Travel as of 22 Dec 2026; verified Premier League 2026/27 series page used instead.",
-      "p1_travel_verified": "2026-12-22"
+      "p1_travel_verified": "2026-12-22",
+      "verified_prices": [
+        "normal_match",
+        "big_match"
+      ]
     },
     {
       "id": "celtic",
@@ -2513,8 +2540,8 @@
         }
       },
       "general_sale_window": {
-        "en": "Selected league games reach general sale on celticfc.com/tickets, often 1–3 weeks before kickoff. Old Firm and many European nights sell out earlier to season-ticket holders.",
-        "es": "Algunos partidos de liga salen a venta general en celticfc.com/tickets, a menudo 1–3 semanas antes. El Old Firm y muchas noches europeas se agotan antes entre abonados."
+        "en": "Selected league games reach general sale on celticfc.com/tickets, often 4 weeks or more before kickoff. Boxing Day against Motherwell sold out. Old Firm tickets go to season-ticket holders.",
+        "es": "Algunos partidos de liga salen a venta general en celticfc.com/tickets, a menudo 4 semanas o más antes. El Boxing Day ante el Motherwell se agotó. El Old Firm es para abonados."
       },
       "id_check_strictness": {
         "level": "moderate",
@@ -2525,7 +2552,8 @@
       },
       "face_value_range": {
         "normal_match": "£37–£40",
-        "big_match": "£45–£55"
+        "big_match": "£58",
+        "european_match": "£45"
       },
       "tourist_odds": {
         "normal_league": {
@@ -2584,12 +2612,16 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-21",
+      "last_verified": "2026-12-22",
       "p1_travel_page": "organizer",
       "p1_travel_url": "https://www.p1travel.com/en/organizer/celtic-fc",
       "p1_travel_url_es": "https://www.p1travel.com/es/organizer/celtic-fc",
       "p1_travel_note": "Verified P1 Travel organizer page /organizer/celtic-fc returned HTTP 200 on 22 Dec 2026.",
-      "p1_travel_verified": "2026-12-22"
+      "p1_travel_verified": "2026-12-22",
+      "verified_prices": [
+        "big_match",
+        "european_match"
+      ]
     },
     {
       "id": "rangers",
@@ -2707,8 +2739,8 @@
         }
       },
       "general_sale_window": {
-        "en": "Tickets go on sale 4–6 weeks before kickoff. Members buy first; remaining seats often open to general sale afterwards.",
-        "es": "Las entradas salen 4–6 semanas antes. Los socios compran primero; si sobran plazas, suelen pasar a venta general."
+        "en": "Recent games went on sale about 7–8 weeks before kickoff: members first, then general sale the next day at 3pm.",
+        "es": "Los últimos partidos salieron a la venta unas 7–8 semanas antes: primero los socios y al día siguiente, a las 15:00, venta general."
       },
       "id_check_strictness": {
         "level": "standard",
@@ -2718,7 +2750,7 @@
         }
       },
       "face_value_range": {
-        "normal_match": "£25–£45",
+        "normal_match": "£25–£50",
         "big_match": "£35–£65"
       },
       "tourist_odds": {
@@ -2774,12 +2806,16 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-21",
+      "last_verified": "2026-12-22",
       "p1_travel_page": "organizer",
       "p1_travel_url": "https://www.p1travel.com/en/organizer/west-ham-united",
       "p1_travel_url_es": "https://www.p1travel.com/es/organizer/west-ham-united",
       "p1_travel_note": "Verified P1 Travel organizer page /organizer/west-ham-united returned HTTP 200 on 22 Dec 2026.",
-      "p1_travel_verified": "2026-12-22"
+      "p1_travel_verified": "2026-12-22",
+      "verified_prices": [
+        "normal_match",
+        "big_match"
+      ]
     }
   ]
 }

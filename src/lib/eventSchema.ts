@@ -1,4 +1,4 @@
-import { priceCurrency, priceForTier } from "@/lib/clubs";
+import { isPriceVerified, priceCurrency, priceForTier } from "@/lib/clubs";
 import { getClubMedia, type Fixture } from "@/lib/media";
 import { canonicalUrl, parsePriceRange } from "@/lib/seo";
 import { site } from "@/lib/site";
@@ -16,6 +16,7 @@ const COUNTRY_ISO: Record<string, string> = {
 };
 
 function officialOffers(club: Club, fixture: Fixture): Record<string, unknown> | undefined {
+  if (!fixture.face_value && !isPriceVerified(club, fixture.match_tier)) return undefined;
   const rangeText = fixture.face_value ?? priceForTier(club, fixture.match_tier);
   const range = parsePriceRange(rangeText);
   if (!range.lowPrice || !range.highPrice) return undefined;
@@ -25,7 +26,7 @@ function officialOffers(club: Club, fixture: Fixture): Record<string, unknown> |
     priceCurrency: priceCurrency(club),
     lowPrice: range.lowPrice,
     highPrice: range.highPrice,
-    availability: "https://schema.org/InStock",
+    availability: fixture.sold_out ? "https://schema.org/SoldOut" : "https://schema.org/InStock",
   };
 }
 
@@ -44,7 +45,7 @@ export function sportsEventJsonLd(
     "@type": "SportsEvent",
     name: `${fixture.home_team} vs ${fixture.away_team}`,
     description,
-    startDate: fixture.date_iso,
+    startDate: fixture.time_tbc ? fixture.date_iso.slice(0, 10) : fixture.date_iso,
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     eventStatus: "https://schema.org/EventScheduled",
     sport: "Soccer",

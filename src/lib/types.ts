@@ -34,6 +34,8 @@ export type Club = {
     big_match: string;
     european_match?: string;
   };
+  /** Ranges read on an official club page. Anything else is shown as a guide price. */
+  verified_prices?: Array<keyof Club["face_value_range"]>;
   tourist_odds: Record<
     MatchTier,
     {

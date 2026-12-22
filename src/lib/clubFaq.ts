@@ -1,5 +1,5 @@
 import { officialTicketUrl } from "@/config/affiliates";
-import { formatPriceRange, membershipCost } from "@/lib/clubs";
+import { formatPriceRange, isPriceVerified, membershipCost } from "@/lib/clubs";
 import type { Club, Locale } from "@/lib/types";
 
 export type ClubFaqItem = {
@@ -35,6 +35,11 @@ function priceAnswer(club: Club, locale: Locale): string {
   const european = club.face_value_range.european_match
     ? formatPriceRange(club.face_value_range.european_match, locale)
     : null;
+  if (!isPriceVerified(club)) {
+    return locale === "es"
+      ? `No hemos podido confirmar los precios actuales en la web de ${club.name}. Como orientación, calcula ${normal} en un partido normal y ${big} en un partido grande${european ? `; ${european} en un partido europeo` : ""}. Mira el precio real en ${officialTicketUrl(club)} antes de reservar viaje.`
+      : `We could not confirm current prices on the ${club.name} website. As a guide only, expect ${normal} for a normal match and ${big} for a big match${european ? `; ${european} for a European match` : ""}. Check the live price on ${officialTicketUrl(club)} before you book travel.`;
+  }
   if (locale === "es") {
     return `El rango oficial verificado de ${club.name} es ${normal} en un partido normal y ${big} en un partido grande${european ? `; ${european} en un partido europeo` : ""}. Confirma el precio vigente en ${officialTicketUrl(club)} antes de viajar.`;
   }

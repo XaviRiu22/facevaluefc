@@ -410,6 +410,7 @@ img { max-width: 100%; display: block; }
 .comp-badge, .soft-pill { background: var(--gray); color: var(--ink); }
 .access-face_value, .odds-easy { background: #d9f99d; color: #365314; }
 .access-member_window, .odds-moderate, .odds-hard { background: #fde68a; color: #854d0e; }
+.access-sold_out { background: var(--ink); color: #fff; }
 .access-hospitality, .odds-very_hard { background: #fecaca; color: #991b1b; }
 
 .fixture-explorer { display: grid; gap: 16px; }

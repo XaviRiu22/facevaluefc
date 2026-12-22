@@ -5,13 +5,28 @@ import { accessStatus } from "@/lib/verdict";
 
 const oddsRank = { easy: 0, moderate: 1, hard: 2, very_hard: 3 } as const;
 
+/** An unconfirmed match can land on any day of its league weekend, Friday to Monday. */
+export function possibleDays(fixture: Fixture): { first: string; last: string } {
+  const day = fixtureDate(fixture);
+  if (!fixture.time_tbc) return { first: day, last: day };
+  const shift = (days: number) => {
+    const date = new Date(`${day}T12:00:00Z`);
+    date.setUTCDate(date.getUTCDate() + days);
+    return date.toISOString().slice(0, 10);
+  };
+  const weekday = new Date(`${day}T12:00:00Z`).getUTCDay();
+  if (weekday === 0) return { first: shift(-2), last: shift(1) };
+  if (weekday === 6) return { first: shift(-1), last: shift(2) };
+  return { first: shift(-1), last: shift(1) };
+}
+
 export function filterFixtures(fixtures: Fixture[], filters: FixtureFilters, nowMs = Date.now()): Fixture[] {
   const q = filters.query.trim().toLowerCase();
   const rows = fixtures.filter((fixture) => {
     if (!isUpcomingFixture(fixture, nowMs)) return false;
-    const day = fixtureDate(fixture);
-    if (filters.from && day < filters.from) return false;
-    if (filters.to && day > filters.to) return false;
+    const { first, last } = possibleDays(fixture);
+    if (filters.from && last < filters.from) return false;
+    if (filters.to && first > filters.to) return false;
     if (filters.city !== "all" && fixture.city !== filters.city) return false;
     if (filters.competition !== "all" && fixture.competition !== filters.competition) return false;
     const club = getClub(fixture.home_club_id);
@@ -35,7 +50,7 @@ export function filterFixtures(fixtures: Fixture[], filters: FixtureFilters, now
     }
     if (filters.access !== "all") {
       if (!club) return false;
-      if (accessStatus(club, fixture.match_tier) !== filters.access) return false;
+      if (accessStatus(club, fixture) !== filters.access) return false;
     }
     if (filters.bestOdds === "best") {
       if (!club) return false;

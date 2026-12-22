@@ -21,7 +21,7 @@ export function MatchdayStrip({
     <div className="match-strip" aria-label={copy.upcoming}>
       {fixtures.map((fixture) => {
         const club = getClub(fixture.home_club_id);
-        const access = club ? accessStatus(club, fixture.match_tier) : "hospitality";
+        const access = club ? accessStatus(club, fixture) : "hospitality";
         return (
           <button
             key={fixture.id}
@@ -38,7 +38,7 @@ export function MatchdayStrip({
               {fixture.home_team} {copy.vs} {fixture.away_team}
             </strong>
             <em>
-              {formatFixtureWhen(fixture.date_iso, locale, club?.country)}
+              {formatFixtureWhen(fixture, locale, club?.country)}
             </em>
             <span className="comp-badge">{fixture.competition}</span>
             <AccessPill access={access} locale={locale} />
