@@ -5,7 +5,7 @@ compatibility_date = "2026-12-20"
 [[d1_databases]]
 binding = "DB"
 database_name = "facevaluefc-alerts"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "9dca80d8-6273-45be-9eef-18cafcd6ec95"
 
 [vars]
 FROM_EMAIL = "hello@facevaluefc.com"
