@@ -62,8 +62,9 @@ export function FixtureExplorer({
     }
   }, [filters, nowMs, setFilters]);
   const [showAll, setShowAll] = useState(initialShowAll);
-  const collapseOnMobile = placement === "home" && !showAll;
-  const listed = showAll ? visible : visible.slice(0, INITIAL_FIXTURE_COUNT);
+  const keepFullHtml = placement === "fixture" || placement === "trip";
+  const collapseOnMobile = (placement === "home" || keepFullHtml) && !showAll;
+  const listed = keepFullHtml || showAll ? visible : visible.slice(0, INITIAL_FIXTURE_COUNT);
   const [selectedId, setSelectedId] = useState(visible[0]?.id ?? scoped[0]?.id ?? "");
   const selected = visible.find((fixture) => fixture.id === selectedId) ?? visible[0] ?? null;
 
@@ -98,12 +99,24 @@ export function FixtureExplorer({
     () => new Set(collapseOnMobile ? listed.slice(MOBILE_HOME_FIXTURE_COUNT).map((fixture) => fixture.id) : []),
     [collapseOnMobile, listed],
   );
-  const canExpand = visible.length > INITIAL_FIXTURE_COUNT;
-  const canExpandOnMobile = placement === "home" && visible.length > MOBILE_HOME_FIXTURE_COUNT;
+  const canExpand = !keepFullHtml && visible.length > INITIAL_FIXTURE_COUNT;
+  const canExpandOnMobile =
+    (placement === "home" || keepFullHtml) && visible.length > MOBILE_HOME_FIXTURE_COUNT;
 
   function selectFixture(fixture: Fixture) {
     setSelectedId(fixture.id);
-    if (!showAll && visible.findIndex((item) => item.id === fixture.id) >= INITIAL_FIXTURE_COUNT) {
+    const index = visible.findIndex((item) => item.id === fixture.id);
+    if (!showAll && !keepFullHtml && index >= INITIAL_FIXTURE_COUNT) {
+      setShowAll(true);
+      return;
+    }
+    if (
+      !showAll &&
+      keepFullHtml &&
+      index >= MOBILE_HOME_FIXTURE_COUNT &&
+      typeof window !== "undefined" &&
+      window.matchMedia("(max-width: 859px)").matches
+    ) {
       setShowAll(true);
     }
   }
@@ -112,6 +125,7 @@ export function FixtureExplorer({
     <div className={placement === "home" ? "fixture-explorer is-home" : "fixture-explorer"}>
       {showFinder && !clubId ? (
         <TripFinder
+          compact
           filters={filters}
           onChange={setFilters}
           onSubmit={() => {
