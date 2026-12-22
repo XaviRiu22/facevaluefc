@@ -656,7 +656,7 @@
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
       "match_tier": "normal_league",
-      "face_value": "€7–€150"
+      "face_value": "€7–€159"
     },
     {
       "id": "espn-401878286",
@@ -709,7 +709,8 @@
       "date_iso": "2027-01-03T16:30:00Z",
       "city": "Manchester",
       "stadium": "Etihad Stadium",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "face_value": "£40–£60"
     },
     {
       "id": "espn-401882756",
