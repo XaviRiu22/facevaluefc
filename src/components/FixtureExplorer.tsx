@@ -7,7 +7,9 @@ import { MatchdayStrip } from "@/components/MatchdayStrip";
 import { TripFinder } from "@/components/TripFinder";
 import { useLanguage } from "@/components/LanguageProvider";
 import { filterFixtures } from "@/lib/filterFixtures";
-import { emptyFilters, fixtures as allFixtures, type Fixture, type FixtureFilters } from "@/lib/media";
+import { calendarDateLocal, laterDate } from "@/lib/freshness";
+import { emptyFilters, fixtures as allFixtures, media, type Fixture, type FixtureFilters } from "@/lib/media";
+import { useUpcomingNow } from "@/lib/useUpcomingNow";
 
 const INITIAL_FIXTURE_COUNT = 24;
 
@@ -37,6 +39,7 @@ export function FixtureExplorer({
   initialShowAll?: boolean;
 }) {
   const { locale, copy } = useLanguage();
+  const nowMs = useUpcomingNow();
   const [internalFilters, setInternalFilters] = useState<FixtureFilters>({
     ...emptyFilters(),
     ...initialFilters,
@@ -47,7 +50,14 @@ export function FixtureExplorer({
     () => (clubId ? allFixtures.filter((fixture) => fixture.home_club_id === clubId) : allFixtures),
     [clubId],
   );
-  const visible = useMemo(() => filterFixtures(scoped, filters), [scoped, filters]);
+  const visible = useMemo(() => filterFixtures(scoped, filters, nowMs), [scoped, filters, nowMs]);
+
+  useEffect(() => {
+    const minFrom = laterDate(media.date_window.from, calendarDateLocal(nowMs));
+    if (filters.from && filters.from < minFrom) {
+      setFilters({ ...filters, from: minFrom });
+    }
+  }, [filters, nowMs, setFilters]);
   const [showAll, setShowAll] = useState(initialShowAll);
   const listed = showAll ? visible : visible.slice(0, INITIAL_FIXTURE_COUNT);
   const [selectedId, setSelectedId] = useState(visible[0]?.id ?? scoped[0]?.id ?? "");

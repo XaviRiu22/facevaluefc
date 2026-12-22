@@ -56,7 +56,7 @@ export function buildVerdict(fixture: Fixture, locale: Locale): FixtureVerdict |
     odds: club.tourist_odds[tier].level,
     access: accessStatus(club, tier),
     reason: club.tourist_odds[tier].reason[locale],
-    price: priceForTier(club, tier),
+    price: fixture.face_value ?? priceForTier(club, tier),
     saleWindow: club.general_sale_window[locale],
     membershipNote: club.membership_required.note[locale],
     idNote: club.id_check_strictness.note[locale],

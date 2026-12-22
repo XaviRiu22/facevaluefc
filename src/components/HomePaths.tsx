@@ -5,10 +5,12 @@ import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
 import { cityLabel, getClub } from "@/lib/clubs";
 import { formatFixtureWhen, getClubMedia, nextHomeFixtures } from "@/lib/media";
+import { useUpcomingNow } from "@/lib/useUpcomingNow";
 
 export function HomePaths() {
   const { locale, copy } = useLanguage();
-  const nextHomes = nextHomeFixtures(8);
+  const nowMs = useUpcomingNow();
+  const nextHomes = nextHomeFixtures(8, nowMs);
 
   return (
     <>

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { AlertSignup } from "@/components/AlertSignup";
 import { ClubDirectory } from "@/components/ClubDirectory";
 import { FixtureExplorer } from "@/components/FixtureExplorer";
@@ -10,11 +10,20 @@ import { SafeImage } from "@/components/SafeImage";
 import { TripFinder } from "@/components/TripFinder";
 import { useLanguage } from "@/components/LanguageProvider";
 import { forumPain } from "@/lib/i18n";
-import { emptyFilters, forumIntents, media, type FixtureFilters } from "@/lib/media";
+import { calendarDateLocal, laterDate } from "@/lib/freshness";
+import { emptyFilters, forumIntents, media, upcomingFixtureList, type FixtureFilters } from "@/lib/media";
+import { useUpcomingNow } from "@/lib/useUpcomingNow";
 
 export function HomePage() {
   const { locale, copy } = useLanguage();
+  const nowMs = useUpcomingNow();
+  const upcomingCount = upcomingFixtureList(nowMs).length;
   const [filters, setFilters] = useState<FixtureFilters>(emptyFilters());
+
+  useEffect(() => {
+    const minFrom = laterDate(media.date_window.from, calendarDateLocal(nowMs));
+    if (filters.from < minFrom) setFilters((current) => ({ ...current, from: minFrom }));
+  }, [filters.from, nowMs]);
 
   return (
     <main id="content">
@@ -29,7 +38,7 @@ export function HomePage() {
         />
         <div className="hero-overlay" />
         <div className="wrap hero-copy">
-          <p className="eyebrow">{copy.heroKicker}</p>
+          <p className="eyebrow">{copy.heroKicker.replace("{count}", String(upcomingCount))}</p>
           <h1>{copy.heroTitle}</h1>
           <p>{copy.heroLead}</p>
           <div className="hero-actions">

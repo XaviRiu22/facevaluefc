@@ -1,12 +1,14 @@
 import { cityLabel, getClub } from "@/lib/clubs";
+import { isUpcomingFixture } from "@/lib/freshness";
 import { fixtureDate, type Fixture, type FixtureFilters } from "@/lib/media";
 import { accessStatus } from "@/lib/verdict";
 
 const oddsRank = { easy: 0, moderate: 1, hard: 2, very_hard: 3 } as const;
 
-export function filterFixtures(fixtures: Fixture[], filters: FixtureFilters): Fixture[] {
+export function filterFixtures(fixtures: Fixture[], filters: FixtureFilters, nowMs = Date.now()): Fixture[] {
   const q = filters.query.trim().toLowerCase();
   const rows = fixtures.filter((fixture) => {
+    if (!isUpcomingFixture(fixture, nowMs)) return false;
     const day = fixtureDate(fixture);
     if (filters.from && day < filters.from) return false;
     if (filters.to && day > filters.to) return false;

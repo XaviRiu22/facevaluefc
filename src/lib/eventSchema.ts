@@ -1,0 +1,78 @@
+import { priceCurrency, priceForTier } from "@/lib/clubs";
+import { getClubMedia, type Fixture } from "@/lib/media";
+import { canonicalUrl, parsePriceRange } from "@/lib/seo";
+import type { Club } from "@/lib/types";
+
+const COUNTRY_ISO: Record<string, string> = {
+  England: "GB",
+  Scotland: "GB",
+  Spain: "ES",
+  Italy: "IT",
+  Germany: "DE",
+  France: "FR",
+  Netherlands: "NL",
+  Portugal: "PT",
+};
+
+function officialOffers(club: Club, fixture: Fixture): Record<string, unknown> | undefined {
+  const rangeText = fixture.face_value ?? priceForTier(club, fixture.match_tier);
+  const range = parsePriceRange(rangeText);
+  if (!range.lowPrice || !range.highPrice) return undefined;
+  return {
+    "@type": "AggregateOffer",
+    url: club.official_ticket_url,
+    priceCurrency: priceCurrency(club),
+    lowPrice: range.lowPrice,
+    highPrice: range.highPrice,
+    availability: "https://schema.org/InStock",
+  };
+}
+
+export function sportsEventJsonLd(
+  fixture: Fixture,
+  club: Club | undefined,
+  options?: { includeContext?: boolean },
+): Record<string, unknown> {
+  const clubUrl = canonicalUrl(`/clubs/${fixture.home_club_id}/`);
+  const media = getClubMedia(fixture.home_club_id);
+  const country = club?.country;
+  const offers = club ? officialOffers(club, fixture) : undefined;
+  const description = `${fixture.home_team} vs ${fixture.away_team} at ${fixture.stadium} in ${fixture.city}. Official face-value ticket guide for this ${fixture.competition} fixture.`;
+
+  const event: Record<string, unknown> = {
+    "@type": "SportsEvent",
+    name: `${fixture.home_team} vs ${fixture.away_team}`,
+    description,
+    startDate: fixture.date_iso,
+    eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+    eventStatus: "https://schema.org/EventScheduled",
+    sport: "Soccer",
+    url: clubUrl,
+    image: media?.stadium_photo_url,
+    location: {
+      "@type": "StadiumOrArena",
+      name: fixture.stadium,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: fixture.city,
+        addressCountry: country ? (COUNTRY_ISO[country] ?? country) : undefined,
+      },
+    },
+    homeTeam: { "@type": "SportsTeam", name: fixture.home_team },
+    awayTeam: { "@type": "SportsTeam", name: fixture.away_team },
+    performer: [
+      { "@type": "SportsTeam", name: fixture.home_team },
+      { "@type": "SportsTeam", name: fixture.away_team },
+    ],
+    organizer: {
+      "@type": "SportsOrganization",
+      name: fixture.home_team,
+      url: club?.official_ticket_url ?? clubUrl,
+    },
+  };
+
+  if (offers) event.offers = offers;
+  if (!event.image) delete event.image;
+  if (options?.includeContext === false) return event;
+  return { "@context": "https://schema.org", ...event };
+}

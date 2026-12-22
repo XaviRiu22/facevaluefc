@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "season": "2026/27",
-  "last_verified": "2026-12-20",
+  "last_verified": "2026-12-22",
   "total_clubs": 29,
   "clubs": [
     {
@@ -1366,17 +1366,17 @@
       "membership_required": {
         "required": true,
         "annual_cost_approx": {
-          "en": "£40/year (~€47, Claret Membership)",
-          "es": "40 £/año (~47 €, Claret Membership)"
+          "en": "£50/year (~€59, Adult Membership)",
+          "es": "50 £/año (~59 €, Adult Membership)"
         },
         "note": {
-          "en": "Claret Membership is needed for priority access to Premier League games; occasional lower-demand fixtures reach limited general sale.",
-          "es": "La Claret Membership es necesaria para acceso prioritario en Premier; solo algunos partidos menores llegan a venta general limitada."
+          "en": "Adult (£50) or Junior (£30) Membership is needed for the priority members window. One ticket per Fan ID. With the North Stand closed in 2026/27, the club expects most home games to sell out to members.",
+          "es": "Hace falta Adult Membership (50 £) o Junior (30 £) para la ventana prioritaria de socios. Una entrada por Fan ID. Con el North Stand cerrado en 2026/27, el club prevé que la mayoría de partidos se agoten entre socios."
         }
       },
       "general_sale_window": {
-        "en": "Member sales open ~4–5 weeks before kickoff; remaining seats (if any) open to general sale ~2–3 weeks prior.",
-        "es": "La venta para socios abre 4–5 semanas antes; si sobran plazas, pasan a venta general 2–3 semanas antes."
+        "en": "Tickets go first to Adult and Junior Members, typically about 4–5 weeks before kickoff. The club expects most 2026/27 home games to sell out in that members window; any remaining seats would open later.",
+        "es": "Las entradas salen primero para socios Adult y Junior, normalmente unas 4–5 semanas antes. El club prevé que la mayoría de partidos de 2026/27 se agoten en esa ventana; si sobran plazas, se abrirían después."
       },
       "id_check_strictness": {
         "level": "moderate",
@@ -1387,10 +1387,10 @@
       },
       "tourist_odds": {
         "normal_league": {
-          "level": "moderate",
+          "level": "hard",
           "reason": {
-            "en": "Claret Members have a realistic shot at mid-table Premier League games if buying on the member release morning.",
-            "es": "Los miembros Claret tienen opciones reales en partidos normales comprando el primer día de ventana."
+            "en": "Adult or Junior Members have the realistic route for Premier League games, including Boxing Day vs Leeds, if they buy when the member window opens. Tourists without membership should not expect a public general sale.",
+            "es": "Los socios Adult o Junior tienen la vía realista en Premier, incluido el Boxing Day ante el Leeds, si compran al abrir la ventana. Sin membresía no conviene esperar una venta general pública."
           }
         },
         "big_derby": {
@@ -1414,17 +1414,21 @@
       },
       "scam_and_gotcha_warnings": [
         {
-          "en": "Villa Park's face-value prices are among the steeper ones outside London (£64–£97 for major games), so budget accordingly.",
-          "es": "Los precios de taquilla de Villa Park son de los más altos fuera de Londres (64–97 £ en partidos grandes)."
+          "en": "Official 2026/27 adult member prices are £49.50–£62 for Category 4 league games and £61–£86.50 for Category 3 fixtures such as Boxing Day vs Leeds United. Champions League league-phase adults are £89.50–£99.",
+          "es": "Los precios oficiales de adulto 2026/27 son 49,50–62 £ en liga de Categoría 4 y 61–86,50 £ en Categoría 3, como el Boxing Day ante el Leeds. En fase liga de Champions, 89,50–99 £."
         },
         {
           "en": "Witton and Aston train stations get heavily congested post-match; expect 30–40 min queues back to Birmingham New Street.",
           "es": "Las estaciones de Witton y Aston se congestionan mucho tras el partido; prevé 30–40 min de espera hacia Birmingham New Street."
+        },
+        {
+          "en": "UK National Rail services do not run on Boxing Day (26 December 2026). Birmingham New Street is also closed from 24–28 December, so plan coach, car, taxi, or local bus travel to Villa Park.",
+          "es": "Los trenes de National Rail no circulan el Boxing Day (26 de diciembre de 2026). Birmingham New Street también cierra del 24 al 28 de diciembre: planifica autocar, coche, taxi o autobús local hasta Villa Park."
         }
       ],
       "transit_to_stadium": {
-        "en": "West Midlands Railway from Birmingham New Street to Witton (5-min walk) or Aston station (15-min walk).",
-        "es": "Tren West Midlands Railway desde Birmingham New Street hasta Witton (5 min a pie) o Aston (15 min)."
+        "en": "On normal matchdays, West Midlands Railway runs from Birmingham New Street to Witton (5-min walk) or Aston (15-min walk). On Boxing Day (26 December 2026), UK National Rail services do not run and New Street is closed, so international fans need coach, car, taxi, or local bus alternatives.",
+        "es": "En jornadas normales, West Midlands Railway va de Birmingham New Street a Witton (5 min a pie) o Aston (15 min). El Boxing Day (26 de diciembre de 2026) no hay trenes National Rail y New Street está cerrada: hace falta autocar, coche, taxi o autobús local."
       },
       "pre_match_area": {
         "en": "Birmingham city centre (Colmore Row / Digbeth) before the 10-min train, or The Holte Pub right next to Villa Park.",
@@ -1438,10 +1442,11 @@
         }
       },
       "p1_travel_partner": true,
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-22",
       "face_value_range": {
-        "normal_match": "£47–£81",
-        "big_match": "£64–£97"
+        "normal_match": "£49.50–£62",
+        "big_match": "£61–£86.50",
+        "european_match": "£89.50–£99"
       }
     },
     {

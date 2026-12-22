@@ -3,13 +3,8 @@
 import { FormEvent } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 import { cityLabel, clubs, countryLabel, leagues } from "@/lib/clubs";
-import { fixtureCities, fixtureCompetitions, fixtures, type FixtureFilters } from "@/lib/media";
-
-const fixtureClubIds = new Set(fixtures.map((fixture) => fixture.home_club_id));
-const fixtureLeagues = leagues.filter((league) =>
-  clubs.some((club) => club.league === league && fixtureClubIds.has(club.id)),
-);
-const fixtureCountries = [...new Set(clubs.filter((club) => fixtureClubIds.has(club.id)).map((club) => club.country))].sort();
+import { upcomingFixtureList, type FixtureFilters } from "@/lib/media";
+import { useUpcomingNow } from "@/lib/useUpcomingNow";
 
 export function TripFinder({
   filters,
@@ -23,6 +18,15 @@ export function TripFinder({
   compact?: boolean;
 }) {
   const { locale, copy } = useLanguage();
+  const nowMs = useUpcomingNow();
+  const liveFixtures = upcomingFixtureList(nowMs);
+  const fixtureCities = [...new Set(liveFixtures.map((fixture) => fixture.city))].sort();
+  const fixtureCompetitions = [...new Set(liveFixtures.map((fixture) => fixture.competition))].sort();
+  const fixtureClubIds = new Set(liveFixtures.map((fixture) => fixture.home_club_id));
+  const fixtureLeagues = leagues.filter((league) =>
+    clubs.some((club) => club.league === league && fixtureClubIds.has(club.id)),
+  );
+  const fixtureCountries = [...new Set(clubs.filter((club) => fixtureClubIds.has(club.id)).map((club) => club.country))].sort();
 
   function update<K extends keyof FixtureFilters>(key: K, value: FixtureFilters[K]) {
     onChange({ ...filters, [key]: value });
