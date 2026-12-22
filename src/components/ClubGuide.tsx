@@ -4,7 +4,9 @@ import Link from "next/link";
 import { AlertSignupForm } from "@/components/AlertSignupForm";
 import { ClubFaq } from "@/components/ClubFaq";
 import { FixtureExplorer } from "@/components/FixtureExplorer";
+import { Fold } from "@/components/Fold";
 import { MatchdayOptions } from "@/components/MatchdayOptions";
+import { PhotoCredit } from "@/components/PhotoCredit";
 import { P1HospitalityModule } from "@/components/P1HospitalityModule";
 import { RelatedClubs } from "@/components/RelatedClubs";
 import { SafeImage } from "@/components/SafeImage";
@@ -136,8 +138,7 @@ export function ClubGuide({ club }: { club: Club }) {
 
         <FixtureExplorer clubId={club.id} showStrip placement="club" />
 
-        <section>
-          <h2>{copy.quickFacts}</h2>
+        <Fold title={copy.quickFacts}>
           <table className="facts-table">
             <tbody>
               <tr>
@@ -196,10 +197,9 @@ export function ClubGuide({ club }: { club: Club }) {
               </tr>
             </tbody>
           </table>
-        </section>
+        </Fold>
 
-        <section>
-          <h2>{copy.matchOdds}</h2>
+        <Fold title={copy.matchOdds}>
           <div className="odds-stack">
             {tiers.map((tier) => (
               <div key={tier} className="odds-row">
@@ -213,35 +213,31 @@ export function ClubGuide({ club }: { club: Club }) {
               </div>
             ))}
           </div>
-        </section>
+        </Fold>
 
         <section className="split-2">
-          <div>
-            <h2>{copy.bestSections}</h2>
+          <Fold as="div" title={copy.bestSections}>
             <p>{club.best_neutral_sections[locale]}</p>
-          </div>
-          <div>
-            <h2>{copy.scamTitle}</h2>
+          </Fold>
+          <Fold as="div" title={copy.scamTitle}>
             <ul>
               {club.scam_and_gotcha_warnings.map((warning) => (
                 <li key={warning.en}>{warning[locale]}</li>
               ))}
             </ul>
-          </div>
+          </Fold>
         </section>
 
         <section className="split-2">
-          <div>
-            <h2>{copy.transit}</h2>
+          <Fold as="div" title={copy.transit}>
             <p>{club.transit_to_stadium[locale]}</p>
-          </div>
-          <div>
-            <h2>{copy.preMatch}</h2>
+          </Fold>
+          <Fold as="div" title={copy.preMatch}>
             <p>{club.pre_match_area[locale]}</p>
-          </div>
+          </Fold>
         </section>
 
-        <section>
+        <section className="tour-hotels">
           <h2>{copy.tourHotels}</h2>
           <p>
             {club.has_stadium_tour.available ? copy.tourAvailable : copy.tourUnavailable}:{" "}
@@ -255,9 +251,7 @@ export function ClubGuide({ club }: { club: Club }) {
           </div>
           <p className="fine-print">{copy.affiliateNote}</p>
           {media ? (
-            <p className="fine-print">
-              {copy.photoCredit}: {media.stadium_photo_source} · {media.stadium_photo_license}
-            </p>
+            <PhotoCredit photo={media} />
           ) : null}
         </section>
 

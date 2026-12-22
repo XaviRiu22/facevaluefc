@@ -7,12 +7,15 @@
     "to": "2027-02-28"
   },
   "hero_media": {
-    "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Allianz_Arena_%28Bayern_Munich%29.jpg/1280px-Allianz_Arena_%28Bayern_Munich%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "stadium_photo_url": "/stadiums/hero-1280.webp",
     "stadium_photo_source": "File:Allianz Arena (Bayern Munich).jpg",
     "stadium_photo_license": "CC BY 2.0",
     "width": 6016,
     "height": 4000,
-    "caption": "Allianz Arena interior — European matchday atmosphere"
+    "caption": "Allianz Arena interior — European matchday atmosphere",
+    "stadium_photo_author": "MrT HK",
+    "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Allianz_Arena_(Bayern_Munich).jpg",
+    "stadium_photo_license_url": "https://creativecommons.org/licenses/by/2.0"
   },
   "counts": {
     "clubs": 29,
@@ -28,9 +31,12 @@
       "stadium": "Estadio Santiago Bernabéu",
       "city": "Madrid",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg/1280px-Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/real-madrid-1280.webp",
       "stadium_photo_source": "File:Estadio Santiago Bernabéu Madrid.jpg",
-      "stadium_photo_license": "CC BY 4.0"
+      "stadium_photo_license": "CC BY 4.0",
+      "stadium_photo_author": "Zoser",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by/4.0"
     },
     "fc-barcelona": {
       "club_id": "fc-barcelona",
@@ -38,9 +44,12 @@
       "stadium": "Spotify Camp Nou (partially reopened during renovation)",
       "city": "Barcelona",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Camp_Nou_aerial.jpg/1280px-Camp_Nou_aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/fc-barcelona-1280.webp",
       "stadium_photo_source": "File:Camp_Nou_aerial.jpg",
-      "stadium_photo_license": "CC BY 2.0"
+      "stadium_photo_license": "CC BY 2.0",
+      "stadium_photo_author": "Oh-Barcelona.com from Barcelona, Spain",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by/2.0"
     },
     "atletico-madrid": {
       "club_id": "atletico-madrid",
@@ -48,9 +57,12 @@
       "stadium": "Riyadh Air Metropolitano",
       "city": "Madrid",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Atleti_vs_Villarreal_-_September_2025.jpg/1280px-Atleti_vs_Villarreal_-_September_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/atletico-madrid-1280.webp",
       "stadium_photo_source": "File:Atleti_vs_Villarreal_-_September_2025.jpg",
-      "stadium_photo_license": "CC0"
+      "stadium_photo_license": "CC0",
+      "stadium_photo_author": "Elwin594",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Atleti_vs_Villarreal_-_September_2025.jpg",
+      "stadium_photo_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     "sevilla-fc": {
       "club_id": "sevilla-fc",
@@ -58,9 +70,12 @@
       "stadium": "Estadio Ramón Sánchez-Pizjuán",
       "city": "Seville",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2022-10-25_1_Estadio_Ram%C3%B3n_S%C3%A1nchez_Pizju%C3%A1n_%28Sevilla_FC%29.jpg/1280px-2022-10-25_1_Estadio_Ram%C3%B3n_S%C3%A1nchez_Pizju%C3%A1n_%28Sevilla_FC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/sevilla-fc-1280.webp",
       "stadium_photo_source": "File:2022-10-25_1_Estadio_Ramón_Sánchez_Pizjuán_(Sevilla_FC).jpg",
-      "stadium_photo_license": "CC BY-SA 4.0"
+      "stadium_photo_license": "CC BY-SA 4.0",
+      "stadium_photo_author": "Niels98",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:2022-10-25_1_Estadio_Ram%C3%B3n_S%C3%A1nchez_Pizju%C3%A1n_(Sevilla_FC).jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "real-betis": {
       "club_id": "real-betis",
@@ -68,9 +83,11 @@
       "stadium": "Estadio de La Cartuja (temporary home during Benito Villamarín rebuild)",
       "city": "Seville",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ciencias_vs_ElSalvador_2016.jpg/1280px-Ciencias_vs_ElSalvador_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/real-betis-1280.webp",
       "stadium_photo_source": "File:Ciencias vs ElSalvador 2016.jpg",
-      "stadium_photo_license": "Public domain"
+      "stadium_photo_license": "Public domain",
+      "stadium_photo_author": "JonnyJonny",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Ciencias_vs_ElSalvador_2016.jpg"
     },
     "athletic-club": {
       "club_id": "athletic-club",
@@ -78,9 +95,12 @@
       "stadium": "Estadio de San Mamés",
       "city": "Bilbao",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Panorama_im_San_Mam%C3%A9s_Stadion.jpg/1280px-Panorama_im_San_Mam%C3%A9s_Stadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/athletic-club-1280.webp",
       "stadium_photo_source": "File:Panorama_im_San_Mamés_Stadion.jpg",
-      "stadium_photo_license": "CC0"
+      "stadium_photo_license": "CC0",
+      "stadium_photo_author": "Marco Almbauer",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Panorama_im_San_Mam%C3%A9s_Stadion.jpg",
+      "stadium_photo_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     "valencia-cf": {
       "club_id": "valencia-cf",
@@ -88,9 +108,12 @@
       "stadium": "Estadio de Mestalla",
       "city": "Valencia",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Mestalla_Stadium_Valencia_vs_Villarreal_2026.7.jpg/1280px-Mestalla_Stadium_Valencia_vs_Villarreal_2026.7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/valencia-cf-1280.webp",
       "stadium_photo_source": "File:Mestalla_Stadium_Valencia_vs_Villarreal_2026.7.jpg",
-      "stadium_photo_license": "CC BY-SA 4.0"
+      "stadium_photo_license": "CC BY-SA 4.0",
+      "stadium_photo_author": "Byxelized",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Mestalla_Stadium_Valencia_vs_Villarreal_2026.7.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "real-sociedad": {
       "club_id": "real-sociedad",
@@ -98,9 +121,12 @@
       "stadium": "Estadio de Anoeta (Reale Arena)",
       "city": "San Sebastián",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Anoeta_estadioa_31%2C_Donostia%2C_Gipuzkoa%2C_Euskal_Herria.jpg/1280px-Anoeta_estadioa_31%2C_Donostia%2C_Gipuzkoa%2C_Euskal_Herria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/real-sociedad-1280.webp",
       "stadium_photo_source": "File:Anoeta_estadioa_31,_Donostia,_Gipuzkoa,_Euskal_Herria.jpg",
-      "stadium_photo_license": "CC BY-SA 4.0"
+      "stadium_photo_license": "CC BY-SA 4.0",
+      "stadium_photo_author": "Bhgh543bgf",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Anoeta_estadioa_31,_Donostia,_Gipuzkoa,_Euskal_Herria.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "arsenal": {
       "club_id": "arsenal",
@@ -108,9 +134,12 @@
       "stadium": "Emirates Stadium",
       "city": "London",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/London_Emirates_Stadium_arsenal.jpg/1280px-London_Emirates_Stadium_arsenal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/arsenal-1280.webp",
       "stadium_photo_source": "File:London_Emirates_Stadium_arsenal.jpg",
-      "stadium_photo_license": "CC BY-SA 3.0 de"
+      "stadium_photo_license": "CC BY-SA 3.0 de",
+      "stadium_photo_author": "Arne Müseler / www.arne-mueseler.com",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     "liverpool": {
       "club_id": "liverpool",
@@ -118,9 +147,12 @@
       "stadium": "Anfield",
       "city": "Liverpool",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Liverpool_anfield_road_stadium.jpg/1280px-Liverpool_anfield_road_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/liverpool-1280.webp",
       "stadium_photo_source": "File:Liverpool_anfield_road_stadium.jpg",
-      "stadium_photo_license": "CC BY-SA 3.0 de"
+      "stadium_photo_license": "CC BY-SA 3.0 de",
+      "stadium_photo_author": "Arne Müseler / www.arne-mueseler.com",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Liverpool_anfield_road_stadium.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     "manchester-city": {
       "club_id": "manchester-city",
@@ -128,9 +160,12 @@
       "stadium": "Etihad Stadium",
       "city": "Manchester",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/City_of_Manchester_Stadium_2023_cropped.jpg/1280px-City_of_Manchester_Stadium_2023_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/manchester-city-1280.webp",
       "stadium_photo_source": "File:City of Manchester Stadium 2023 cropped.jpg",
-      "stadium_photo_license": "CC BY-SA 3.0 de"
+      "stadium_photo_license": "CC BY-SA 3.0 de",
+      "stadium_photo_author": "Arne Müseler / www.arne-mueseler.com, cropped by Blackcat",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:City_of_Manchester_Stadium_2023_cropped.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     "manchester-united": {
       "club_id": "manchester-united",
@@ -138,9 +173,12 @@
       "stadium": "Old Trafford",
       "city": "Manchester",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2023_07_31_arne_mueseler_00060-Verbessert-RR_%2853106651455%29.jpg/1280px-2023_07_31_arne_mueseler_00060-Verbessert-RR_%2853106651455%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/manchester-united-1280.webp",
       "stadium_photo_source": "File:2023_07_31_arne_mueseler_00060-Verbessert-RR_(53106651455).jpg",
-      "stadium_photo_license": "CC BY-SA 2.0"
+      "stadium_photo_license": "CC BY-SA 2.0",
+      "stadium_photo_author": "Arne Müseler from Salzburg, AT",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:2023_07_31_arne_mueseler_00060-Verbessert-RR_(53106651455).jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     "chelsea": {
       "club_id": "chelsea",
@@ -148,9 +186,12 @@
       "stadium": "Stamford Bridge",
       "city": "London",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/London_Stamford_Bridge.jpg/1280px-London_Stamford_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/chelsea-1280.webp",
       "stadium_photo_source": "File:London_Stamford_Bridge.jpg",
-      "stadium_photo_license": "CC BY-SA 3.0 de"
+      "stadium_photo_license": "CC BY-SA 3.0 de",
+      "stadium_photo_author": "Arne Müseler / www.arne-mueseler.com",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:London_Stamford_Bridge.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     "tottenham-hotspur": {
       "club_id": "tottenham-hotspur",
@@ -158,9 +199,12 @@
       "stadium": "Tottenham Hotspur Stadium",
       "city": "London",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/London_Tottenham_Hotspur_Stadium.jpg/1280px-London_Tottenham_Hotspur_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/tottenham-hotspur-1280.webp",
       "stadium_photo_source": "File:London_Tottenham_Hotspur_Stadium.jpg",
-      "stadium_photo_license": "CC BY-SA 3.0 de"
+      "stadium_photo_license": "CC BY-SA 3.0 de",
+      "stadium_photo_author": "Arne Müseler / www.arne-mueseler.com",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:London_Tottenham_Hotspur_Stadium.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     "newcastle-united": {
       "club_id": "newcastle-united",
@@ -168,9 +212,12 @@
       "stadium": "St James' Park",
       "city": "Newcastle upon Tyne",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Newcastle_st-james-park_stadium.jpg/1280px-Newcastle_st-james-park_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/newcastle-united-1280.webp",
       "stadium_photo_source": "File:Newcastle_st-james-park_stadium.jpg",
-      "stadium_photo_license": "CC BY-SA 3.0 de"
+      "stadium_photo_license": "CC BY-SA 3.0 de",
+      "stadium_photo_author": "Arne Müseler / www.arne-mueseler.com",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Newcastle_st-james-park_stadium.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     "aston-villa": {
       "club_id": "aston-villa",
@@ -178,9 +225,12 @@
       "stadium": "Villa Park",
       "city": "Birmingham",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Birmingham_aston_villa_park_stadium.jpg/1280px-Birmingham_aston_villa_park_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/aston-villa-1280.webp",
       "stadium_photo_source": "File:Birmingham_aston_villa_park_stadium.jpg",
-      "stadium_photo_license": "CC BY-SA 3.0 de"
+      "stadium_photo_license": "CC BY-SA 3.0 de",
+      "stadium_photo_author": "Arne Müseler / www.arne-mueseler.com",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Birmingham_aston_villa_park_stadium.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     "ac-milan": {
       "club_id": "ac-milan",
@@ -188,9 +238,12 @@
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
       "city": "Milan",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Stadio_Meazza_2021_3.jpg/1280px-Stadio_Meazza_2021_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/ac-milan-1280.webp",
       "stadium_photo_source": "File:Stadio_Meazza_2021_3.jpg",
-      "stadium_photo_license": "CC BY-SA 4.0"
+      "stadium_photo_license": "CC BY-SA 4.0",
+      "stadium_photo_author": "Prelvini",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Stadio_Meazza_2021_3.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "inter-milan": {
       "club_id": "inter-milan",
@@ -198,9 +251,12 @@
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
       "city": "Milan",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2009-08_Derby-_AC_Milan_vs_Inter_at_San_Siro.jpg/1280px-2009-08_Derby-_AC_Milan_vs_Inter_at_San_Siro.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/inter-milan-1280.webp",
       "stadium_photo_source": "File:2009-08 Derby- AC Milan vs Inter at San Siro.jpg",
-      "stadium_photo_license": "CC BY 2.0"
+      "stadium_photo_license": "CC BY 2.0",
+      "stadium_photo_author": "nobbiwan",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:2009-08_Derby-_AC_Milan_vs_Inter_at_San_Siro.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by/2.0"
     },
     "juventus": {
       "club_id": "juventus",
@@ -208,9 +264,12 @@
       "stadium": "Allianz Stadium",
       "city": "Turin",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2021%E2%80%9322_UEFA_Women%27s_Champions_League_Final_in_Turin%2C_Italy_1.jpg/1280px-2021%E2%80%9322_UEFA_Women%27s_Champions_League_Final_in_Turin%2C_Italy_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/juventus-1280.webp",
       "stadium_photo_source": "File:2021–22_UEFA_Women's_Champions_League_Final_in_Turin,_Italy_1.jpg",
-      "stadium_photo_license": "CC BY-SA 4.0"
+      "stadium_photo_license": "CC BY-SA 4.0",
+      "stadium_photo_author": "Sebleouf",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:2021%E2%80%9322_UEFA_Women%27s_Champions_League_Final_in_Turin,_Italy_1.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "as-roma": {
       "club_id": "as-roma",
@@ -218,9 +277,12 @@
       "stadium": "Stadio Olimpico",
       "city": "Rome",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Stadio_Olimpico_2024.jpg/1280px-Stadio_Olimpico_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/as-roma-1280.webp",
       "stadium_photo_source": "File:Stadio_Olimpico_2024.jpg",
-      "stadium_photo_license": "CC BY-SA 4.0"
+      "stadium_photo_license": "CC BY-SA 4.0",
+      "stadium_photo_author": "Messapi, cropped by Blackcat",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_2024.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "napoli": {
       "club_id": "napoli",
@@ -228,9 +290,12 @@
       "stadium": "Stadio Diego Armando Maradona",
       "city": "Naples",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Stadio_Maradona_Serie_A.jpg/1280px-Stadio_Maradona_Serie_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/napoli-1280.webp",
       "stadium_photo_source": "File:Stadio Maradona Serie A.jpg",
-      "stadium_photo_license": "CC BY 4.0"
+      "stadium_photo_license": "CC BY 4.0",
+      "stadium_photo_author": "Gaetano Capaldo",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Stadio_Maradona_Serie_A.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by/4.0"
     },
     "bayern-munich": {
       "club_id": "bayern-munich",
@@ -238,9 +303,12 @@
       "stadium": "Allianz Arena",
       "city": "Munich",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Allianz_Arena_2008-02-09.jpg/1280px-Allianz_Arena_2008-02-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/bayern-munich-1280.webp",
       "stadium_photo_source": "File:Allianz_Arena_2008-02-09.jpg",
-      "stadium_photo_license": "CC BY-SA 4.0"
+      "stadium_photo_license": "CC BY-SA 4.0",
+      "stadium_photo_author": "2015 Michael 2015",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Allianz_Arena_2008-02-09.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "borussia-dortmund": {
       "club_id": "borussia-dortmund",
@@ -248,9 +316,12 @@
       "stadium": "Signal Iduna Park (Westfalenstadion)",
       "city": "Dortmund",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Signal_iduna_park_stadium_dortmund_4.jpg/1280px-Signal_iduna_park_stadium_dortmund_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/borussia-dortmund-1280.webp",
       "stadium_photo_source": "File:Signal_iduna_park_stadium_dortmund_4.jpg",
-      "stadium_photo_license": "CC BY-SA 3.0 de"
+      "stadium_photo_license": "CC BY-SA 3.0 de",
+      "stadium_photo_author": "Arne Müseler / www.arne-mueseler.com",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Signal_iduna_park_stadium_dortmund_4.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     "psg": {
       "club_id": "psg",
@@ -258,9 +329,12 @@
       "stadium": "Parc des Princes",
       "city": "Paris",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/09-09-07_011.jpg/1280px-09-09-07_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/psg-1280.webp",
       "stadium_photo_source": "File:09-09-07 011.jpg",
-      "stadium_photo_license": "CC BY-SA 3.0"
+      "stadium_photo_license": "CC BY-SA 3.0",
+      "stadium_photo_author": "Jamin",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:09-09-07_011.jpg",
+      "stadium_photo_license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     "ajax": {
       "club_id": "ajax",
@@ -268,9 +342,12 @@
       "stadium": "Johan Cruijff ArenA",
       "city": "Amsterdam",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Arena%2C_Ajax_stadion%2C_Amsterdam.JPG/1280px-Arena%2C_Ajax_stadion%2C_Amsterdam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/ajax-1280.webp",
       "stadium_photo_source": "File:Arena,_Ajax_stadion,_Amsterdam.JPG",
-      "stadium_photo_license": "CC0"
+      "stadium_photo_license": "CC0",
+      "stadium_photo_author": "Alf van Beem",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Arena,_Ajax_stadion,_Amsterdam.JPG",
+      "stadium_photo_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     "leeds-united": {
       "club_id": "leeds-united",
@@ -278,9 +355,12 @@
       "stadium": "Elland Road",
       "city": "Leeds",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Elland_Road_2023_cropped.jpg/1280px-Elland_Road_2023_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/leeds-united-1280.webp",
       "stadium_photo_source": "File:Elland Road 2023 cropped.jpg",
-      "stadium_photo_license": "CC BY-SA 3.0 de"
+      "stadium_photo_license": "CC BY-SA 3.0 de",
+      "stadium_photo_author": "Arne Müseler / www.arne-mueseler.com, cropped by Blackcat",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Elland_Road_2023_cropped.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     "celtic": {
       "club_id": "celtic",
@@ -288,9 +368,12 @@
       "stadium": "Celtic Park",
       "city": "Glasgow",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Celtic_Park_stadium_on_match_day_%28geograph_7857061%29.jpg/1280px-Celtic_Park_stadium_on_match_day_%28geograph_7857061%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/celtic-1280.webp",
       "stadium_photo_source": "File:Celtic Park stadium on match day (geograph 7857061).jpg",
-      "stadium_photo_license": "CC BY-SA 2.0"
+      "stadium_photo_license": "CC BY-SA 2.0",
+      "stadium_photo_author": "Thomas Nugent",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Celtic_Park_stadium_on_match_day_(geograph_7857061).jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     "rangers": {
       "club_id": "rangers",
@@ -298,9 +381,12 @@
       "stadium": "Ibrox Stadium",
       "city": "Glasgow",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Ibrox_Stadium.jpg/1280px-Ibrox_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/rangers-1280.webp",
       "stadium_photo_source": "File:Ibrox Stadium.jpg",
-      "stadium_photo_license": "CC BY-SA 3.0"
+      "stadium_photo_license": "CC BY-SA 3.0",
+      "stadium_photo_author": "Эдгар Брещанов",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:Ibrox_Stadium.jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     "west-ham": {
       "club_id": "west-ham",
@@ -308,9 +394,12 @@
       "stadium": "London Stadium",
       "city": "London",
       "crest_url": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
-      "stadium_photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/The_London_Stadium_%2853412905228%29.jpg/1280px-The_London_Stadium_%2853412905228%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "stadium_photo_url": "/stadiums/west-ham-1280.webp",
       "stadium_photo_source": "File:The London Stadium (53412905228).jpg",
-      "stadium_photo_license": "CC BY 2.0"
+      "stadium_photo_license": "CC BY 2.0",
+      "stadium_photo_author": "Bex Walton",
+      "stadium_photo_page": "https://commons.wikimedia.org/wiki/File:The_London_Stadium_(53412905228).jpg",
+      "stadium_photo_license_url": "https://creativecommons.org/licenses/by/2.0"
     }
   },
   "fixtures": [

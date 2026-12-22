@@ -2,15 +2,22 @@ import mediaDataset from "@/data/media-and-fixtures.json";
 import { buildTimeMs, calendarDateLocal, laterDate, upcomingFixtures as filterUpcoming } from "@/lib/freshness";
 import type { Locale } from "@/lib/types";
 
-export type ClubMedia = {
+export type PhotoAttribution = {
+  stadium_photo_source: string;
+  stadium_photo_author: string;
+  stadium_photo_page: string;
+  stadium_photo_license: string;
+  stadium_photo_license_url?: string;
+};
+
+export type ClubMedia = PhotoAttribution & {
   club_id: string;
   name: string;
   stadium: string;
   city: string;
   crest_url: string;
+  /** Self-hosted 1280px file; a 640px version sits next to it. */
   stadium_photo_url: string;
-  stadium_photo_source: string;
-  stadium_photo_license: string;
 };
 
 export type Fixture = {
@@ -43,10 +50,8 @@ export type MediaDataset = {
   generated_at: string;
   season: string;
   date_window: { from: string; to: string };
-  hero_media: {
+  hero_media: PhotoAttribution & {
     stadium_photo_url: string;
-    stadium_photo_source: string;
-    stadium_photo_license: string;
     width: number;
     height: number;
     caption: string;

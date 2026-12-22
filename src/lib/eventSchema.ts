@@ -1,6 +1,7 @@
 import { priceCurrency, priceForTier } from "@/lib/clubs";
 import { getClubMedia, type Fixture } from "@/lib/media";
 import { canonicalUrl, parsePriceRange } from "@/lib/seo";
+import { site } from "@/lib/site";
 import type { Club } from "@/lib/types";
 
 const COUNTRY_ISO: Record<string, string> = {
@@ -48,7 +49,7 @@ export function sportsEventJsonLd(
     eventStatus: "https://schema.org/EventScheduled",
     sport: "Soccer",
     url: clubUrl,
-    image: media?.stadium_photo_url,
+    image: media ? `${site.url}${media.stadium_photo_url}` : undefined,
     location: {
       "@type": "StadiumOrArena",
       name: fixture.stadium,

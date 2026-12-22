@@ -54,7 +54,7 @@ export function HomePaths() {
             const day = formatFixtureDay(fixture.date_iso, locale, club.country);
             return (
               <Link key={fixture.id} href={`/clubs/${club.id}`} className="next-club-card">
-                <SafeImage src={media?.stadium_photo_url ?? ""} alt={club.stadium} className="club-photo" width={1600} height={900} />
+                <SafeImage src={media?.stadium_photo_url ?? ""} alt={club.stadium} className="club-photo" width={1600} height={900} sizes="(max-width: 859px) 50vw, 300px" />
                 <span className="club-photo-overlay" />
                 <span className="next-club-copy">
                   <SafeImage src={media?.crest_url ?? ""} alt="" kind="crest" className="crest-md" width={36} height={36} />
