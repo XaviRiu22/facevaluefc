@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T08:00:00Z",
+  "generated_at": "2026-12-22T12:44:52Z",
   "season": "2026/27",
   "date_window": {
     "from": "2026-12-22",
@@ -21,7 +21,7 @@
     "clubs": 29,
     "verified_club_crests": 29,
     "verified_stadium_photos": 30,
-    "upcoming_fixtures": 145,
+    "upcoming_fixtures": 159,
     "forum_intents": 5
   },
   "club_media": {
@@ -454,7 +454,8 @@
       "date_iso": "2026-12-26T15:00:00Z",
       "city": "London",
       "stadium": "Tottenham Hotspur Stadium",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "£38–£81"
     },
     {
       "id": "espn-401878302",
@@ -467,7 +468,22 @@
       "date_iso": "2026-12-26T15:00:00Z",
       "city": "Glasgow",
       "stadium": "Celtic Park",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "sold_out": true
+    },
+    {
+      "id": "espn-401879679",
+      "home_club_id": "west-ham",
+      "home_team": "West Ham United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "away_team": "Norwich City",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
+      "competition": "Championship",
+      "date_iso": "2026-12-26T15:00:00Z",
+      "city": "London",
+      "stadium": "London Stadium",
+      "match_tier": "normal_league",
+      "face_value": "£30–£50"
     },
     {
       "id": "espn-401878732",
@@ -506,7 +522,8 @@
       "date_iso": "2026-12-29T19:30:00Z",
       "city": "London",
       "stadium": "Tottenham Hotspur Stadium",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "£49–£96"
     },
     {
       "id": "espn-401879188",
@@ -535,6 +552,19 @@
       "match_tier": "normal_league"
     },
     {
+      "id": "espn-401878292",
+      "home_club_id": "rangers",
+      "home_team": "Rangers",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+      "away_team": "Dundee",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
+      "competition": "Scottish Premiership",
+      "date_iso": "2026-12-30T19:45:00Z",
+      "city": "Glasgow",
+      "stadium": "Ibrox Stadium",
+      "match_tier": "normal_league"
+    },
+    {
       "id": "espn-401879194",
       "home_club_id": "aston-villa",
       "home_team": "Aston Villa",
@@ -558,7 +588,8 @@
       "date_iso": "2027-01-01T20:00:00Z",
       "city": "Leeds",
       "stadium": "Elland Road",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "£40.50–£54.50"
     },
     {
       "id": "espn-401879185",
@@ -597,7 +628,8 @@
       "date_iso": "2027-01-02T17:00:00Z",
       "city": "Rome",
       "stadium": "Stadio Olimpico",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "€34–€105"
     },
     {
       "id": "espn-401882748",
@@ -623,7 +655,21 @@
       "date_iso": "2027-01-03T11:30:00Z",
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "€7–€150"
+    },
+    {
+      "id": "espn-401878286",
+      "home_club_id": "rangers",
+      "home_team": "Rangers",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+      "away_team": "Celtic",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+      "competition": "Scottish Premiership",
+      "date_iso": "2027-01-03T12:00:00Z",
+      "city": "Glasgow",
+      "stadium": "Ibrox Stadium",
+      "match_tier": "big_derby"
     },
     {
       "id": "espn-401879183",
@@ -649,7 +695,8 @@
       "date_iso": "2027-01-03T15:15:00Z",
       "city": "Madrid",
       "stadium": "Estadio Santiago Bernabéu",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "€75–€235"
     },
     {
       "id": "espn-401879180",
@@ -714,7 +761,8 @@
       "date_iso": "2027-01-06T11:30:00Z",
       "city": "Turin",
       "stadium": "Allianz Stadium",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "face_value": "€50–€180"
     },
     {
       "id": "espn-401879171",
@@ -740,7 +788,8 @@
       "date_iso": "2027-01-07T19:45:00Z",
       "city": "Naples",
       "stadium": "Stadio Diego Armando Maradona",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "€20–€100"
     },
     {
       "id": "espn-401879170",
@@ -805,20 +854,8 @@
       "date_iso": "2027-01-09T17:00:00Z",
       "city": "Rome",
       "stadium": "Stadio Olimpico",
-      "match_tier": "big_derby"
-    },
-    {
-      "id": "espn-401882737",
-      "home_club_id": "valencia-cf",
-      "home_team": "Valencia CF",
-      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-      "away_team": "Málaga",
-      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-      "competition": "LaLiga",
-      "date_iso": "2027-01-09T17:30:00Z",
-      "city": "Valencia",
-      "stadium": "Estadio de Mestalla",
-      "match_tier": "normal_league"
+      "match_tier": "big_derby",
+      "face_value": "€50–€250"
     },
     {
       "id": "espn-401882739",
@@ -832,6 +869,20 @@
       "city": "Madrid",
       "stadium": "Estadio Santiago Bernabéu",
       "match_tier": "normal_league"
+    },
+    {
+      "id": "espn-401882737",
+      "home_club_id": "valencia-cf",
+      "home_team": "Valencia CF",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+      "away_team": "Málaga",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+      "competition": "LaLiga",
+      "date_iso": "2027-01-10T15:15:00Z",
+      "city": "Valencia",
+      "stadium": "Estadio de Mestalla",
+      "match_tier": "normal_league",
+      "adref_date": "2027-01-09"
     },
     {
       "id": "espn-401882745",
@@ -857,7 +908,8 @@
       "date_iso": "2027-01-10T19:45:00Z",
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "face_value": "€90–€399"
     },
     {
       "id": "espn-401882738",
@@ -897,6 +949,20 @@
       "city": "Glasgow",
       "stadium": "Celtic Park",
       "match_tier": "normal_league"
+    },
+    {
+      "id": "espn-401880575",
+      "home_club_id": "west-ham",
+      "home_team": "West Ham United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "away_team": "Swansea City",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
+      "competition": "Championship",
+      "date_iso": "2027-01-15T20:00:00Z",
+      "city": "London",
+      "stadium": "London Stadium",
+      "match_tier": "normal_league",
+      "face_value": "£30–£50"
     },
     {
       "id": "espn-401884673",
@@ -987,7 +1053,8 @@
       "date_iso": "2027-01-16T19:45:00Z",
       "city": "Naples",
       "stadium": "Stadio Diego Armando Maradona",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "€20–€100"
     },
     {
       "id": "espn-401875492",
@@ -1013,7 +1080,8 @@
       "date_iso": "2027-01-17T16:30:00Z",
       "city": "London",
       "stadium": "Tottenham Hotspur Stadium",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "£49–£96"
     },
     {
       "id": "espn-401875010",
@@ -1052,7 +1120,8 @@
       "date_iso": "2027-01-17T20:00:00Z",
       "city": "Madrid",
       "stadium": "Riyadh Air Metropolitano",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882733",
@@ -1065,7 +1134,8 @@
       "date_iso": "2027-01-17T20:00:00Z",
       "city": "Barcelona",
       "stadium": "Spotify Camp Nou (partially reopened during renovation)",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882735",
@@ -1078,7 +1148,8 @@
       "date_iso": "2027-01-17T20:00:00Z",
       "city": "Seville",
       "stadium": "Estadio de La Cartuja (temporary home during Benito Villamarín rebuild)",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401915279",
@@ -1104,7 +1175,8 @@
       "date_iso": "2027-01-19T20:00:00Z",
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
-      "match_tier": "ucl_knockout"
+      "match_tier": "ucl_knockout",
+      "face_value": "€50–€210"
     },
     {
       "id": "espn-401915280",
@@ -1117,7 +1189,8 @@
       "date_iso": "2027-01-19T20:00:00Z",
       "city": "Madrid",
       "stadium": "Estadio Santiago Bernabéu",
-      "match_tier": "ucl_knockout"
+      "match_tier": "ucl_knockout",
+      "face_value": "€90–€240"
     },
     {
       "id": "espn-401915357",
@@ -1146,6 +1219,19 @@
       "match_tier": "ucl_knockout"
     },
     {
+      "id": "espn-401915481",
+      "home_club_id": "real-sociedad",
+      "home_team": "Real Sociedad",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+      "away_team": "Viktoria Plzen",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
+      "competition": "UEFA Europa League",
+      "date_iso": "2027-01-21T17:45:00Z",
+      "city": "San Sebastián",
+      "stadium": "Estadio de Anoeta (Reale Arena)",
+      "match_tier": "ucl_knockout"
+    },
+    {
       "id": "espn-401915475",
       "home_club_id": "celtic",
       "home_team": "Celtic",
@@ -1157,6 +1243,19 @@
       "city": "Glasgow",
       "stadium": "Celtic Park",
       "match_tier": "ucl_knockout"
+    },
+    {
+      "id": "espn-401878274",
+      "home_club_id": "rangers",
+      "home_team": "Rangers",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+      "away_team": "St Johnstone",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
+      "competition": "Scottish Premiership",
+      "date_iso": "2027-01-23T15:00:00Z",
+      "city": "Glasgow",
+      "stadium": "Ibrox Stadium",
+      "match_tier": "normal_league"
     },
     {
       "id": "espn-401875675",
@@ -1182,7 +1281,8 @@
       "date_iso": "2027-01-23T17:00:00Z",
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "€10–€135"
     },
     {
       "id": "espn-401878720",
@@ -1260,7 +1360,8 @@
       "date_iso": "2027-01-24T20:00:00Z",
       "city": "Bilbao",
       "stadium": "Estadio de San Mamés",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882719",
@@ -1273,7 +1374,8 @@
       "date_iso": "2027-01-24T20:00:00Z",
       "city": "Madrid",
       "stadium": "Estadio Santiago Bernabéu",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "time_tbc": true
     },
     {
       "id": "espn-401882718",
@@ -1286,7 +1388,8 @@
       "date_iso": "2027-01-24T20:00:00Z",
       "city": "San Sebastián",
       "stadium": "Estadio de Anoeta (Reale Arena)",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882717",
@@ -1299,7 +1402,8 @@
       "date_iso": "2027-01-24T20:00:00Z",
       "city": "Valencia",
       "stadium": "Estadio de Mestalla",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401879160",
@@ -1313,6 +1417,19 @@
       "city": "Leeds",
       "stadium": "Elland Road",
       "match_tier": "big_derby"
+    },
+    {
+      "id": "espn-401880558",
+      "home_club_id": "west-ham",
+      "home_team": "West Ham United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "away_team": "Cardiff City",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
+      "competition": "Championship",
+      "date_iso": "2027-01-27T19:45:00Z",
+      "city": "London",
+      "stadium": "London Stadium",
+      "match_tier": "normal_league"
     },
     {
       "id": "espn-401915346",
@@ -1445,6 +1562,32 @@
       "match_tier": "ucl_knockout"
     },
     {
+      "id": "espn-401915456",
+      "home_club_id": "ac-milan",
+      "home_team": "AC Milan",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+      "away_team": "Ararat-Armenia",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
+      "competition": "UEFA Europa League",
+      "date_iso": "2027-01-28T20:00:00Z",
+      "city": "Milan",
+      "stadium": "Stadio Giuseppe Meazza (San Siro)",
+      "match_tier": "ucl_knockout"
+    },
+    {
+      "id": "espn-401915462",
+      "home_club_id": "juventus",
+      "home_team": "Juventus",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+      "away_team": "Real Sociedad",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+      "competition": "UEFA Europa League",
+      "date_iso": "2027-01-28T20:00:00Z",
+      "city": "Turin",
+      "stadium": "Allianz Stadium",
+      "match_tier": "ucl_knockout"
+    },
+    {
       "id": "espn-401879155",
       "home_club_id": "liverpool",
       "home_team": "Liverpool",
@@ -1484,6 +1627,19 @@
       "match_tier": "normal_league"
     },
     {
+      "id": "espn-401880546",
+      "home_club_id": "west-ham",
+      "home_team": "West Ham United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "away_team": "Blackburn Rovers",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
+      "competition": "Championship",
+      "date_iso": "2027-01-30T15:00:00Z",
+      "city": "London",
+      "stadium": "London Stadium",
+      "match_tier": "normal_league"
+    },
+    {
       "id": "espn-401884655",
       "home_club_id": "bayern-munich",
       "home_team": "Bayern Munich",
@@ -1520,7 +1676,8 @@
       "date_iso": "2027-01-31T14:00:00Z",
       "city": "London",
       "stadium": "Tottenham Hotspur Stadium",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "£49–£96"
     },
     {
       "id": "espn-401878271",
@@ -1572,7 +1729,8 @@
       "date_iso": "2027-01-31T20:00:00Z",
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "time_tbc": true
     },
     {
       "id": "espn-401882716",
@@ -1585,7 +1743,8 @@
       "date_iso": "2027-01-31T20:00:00Z",
       "city": "Madrid",
       "stadium": "Riyadh Air Metropolitano",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882713",
@@ -1598,7 +1757,8 @@
       "date_iso": "2027-01-31T20:00:00Z",
       "city": "Barcelona",
       "stadium": "Spotify Camp Nou (partially reopened during renovation)",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "time_tbc": true
     },
     {
       "id": "espn-401875074",
@@ -1611,7 +1771,8 @@
       "date_iso": "2027-01-31T20:00:00Z",
       "city": "Naples",
       "stadium": "Stadio Diego Armando Maradona",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "time_tbc": true
     },
     {
       "id": "espn-401882715",
@@ -1624,7 +1785,8 @@
       "date_iso": "2027-01-31T20:00:00Z",
       "city": "Seville",
       "stadium": "Estadio de La Cartuja (temporary home during Benito Villamarín rebuild)",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882708",
@@ -1637,6 +1799,20 @@
       "date_iso": "2027-01-31T20:00:00Z",
       "city": "Seville",
       "stadium": "Estadio Ramón Sánchez-Pizjuán",
+      "match_tier": "normal_league",
+      "time_tbc": true
+    },
+    {
+      "id": "espn-401878262",
+      "home_club_id": "rangers",
+      "home_team": "Rangers",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+      "away_team": "Kilmarnock",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
+      "competition": "Scottish Premiership",
+      "date_iso": "2027-02-03T19:45:00Z",
+      "city": "Glasgow",
+      "stadium": "Ibrox Stadium",
       "match_tier": "normal_league"
     },
     {
@@ -1715,7 +1891,8 @@
       "date_iso": "2027-02-07T20:00:00Z",
       "city": "Rome",
       "stadium": "Stadio Olimpico",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882705",
@@ -1728,7 +1905,8 @@
       "date_iso": "2027-02-07T20:00:00Z",
       "city": "Bilbao",
       "stadium": "Estadio de San Mamés",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401874812",
@@ -1741,7 +1919,8 @@
       "date_iso": "2027-02-07T20:00:00Z",
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401875069",
@@ -1754,7 +1933,8 @@
       "date_iso": "2027-02-07T20:00:00Z",
       "city": "Turin",
       "stadium": "Allianz Stadium",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882704",
@@ -1767,7 +1947,8 @@
       "date_iso": "2027-02-07T20:00:00Z",
       "city": "Seville",
       "stadium": "Estadio de La Cartuja (temporary home during Benito Villamarín rebuild)",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "time_tbc": true
     },
     {
       "id": "espn-401882697",
@@ -1780,7 +1961,8 @@
       "date_iso": "2027-02-07T20:00:00Z",
       "city": "Valencia",
       "stadium": "Estadio de Mestalla",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401879146",
@@ -1871,7 +2053,8 @@
       "date_iso": "2027-02-14T20:00:00Z",
       "city": "Rome",
       "stadium": "Stadio Olimpico",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401875105",
@@ -1884,7 +2067,8 @@
       "date_iso": "2027-02-14T20:00:00Z",
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "time_tbc": true
     },
     {
       "id": "espn-401874829",
@@ -1897,7 +2081,8 @@
       "date_iso": "2027-02-14T20:00:00Z",
       "city": "Naples",
       "stadium": "Stadio Diego Armando Maradona",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "time_tbc": true
     },
     {
       "id": "espn-401882691",
@@ -1910,7 +2095,8 @@
       "date_iso": "2027-02-14T20:00:00Z",
       "city": "Madrid",
       "stadium": "Estadio Santiago Bernabéu",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "time_tbc": true
     },
     {
       "id": "espn-401882690",
@@ -1923,7 +2109,8 @@
       "date_iso": "2027-02-14T20:00:00Z",
       "city": "San Sebastián",
       "stadium": "Estadio de Anoeta (Reale Arena)",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882689",
@@ -1936,7 +2123,8 @@
       "date_iso": "2027-02-14T20:00:00Z",
       "city": "Seville",
       "stadium": "Estadio Ramón Sánchez-Pizjuán",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882688",
@@ -1949,6 +2137,20 @@
       "date_iso": "2027-02-14T20:00:00Z",
       "city": "Valencia",
       "stadium": "Estadio de Mestalla",
+      "match_tier": "normal_league",
+      "time_tbc": true
+    },
+    {
+      "id": "espn-401880513",
+      "home_club_id": "west-ham",
+      "home_team": "West Ham United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "away_team": "Lincoln City",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+      "competition": "Championship",
+      "date_iso": "2027-02-16T19:45:00Z",
+      "city": "London",
+      "stadium": "London Stadium",
       "match_tier": "normal_league"
     },
     {
@@ -2030,16 +2232,16 @@
       "match_tier": "normal_league"
     },
     {
-      "id": "espn-401875702",
-      "home_club_id": "ajax",
-      "home_team": "Ajax",
-      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-      "away_team": "Go Ahead Eagles",
-      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-      "competition": "Eredivisie",
-      "date_iso": "2027-02-20T20:00:00Z",
-      "city": "Amsterdam",
-      "stadium": "Johan Cruijff ArenA",
+      "id": "espn-401878250",
+      "home_club_id": "rangers",
+      "home_team": "Rangers",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+      "away_team": "St Mirren",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
+      "competition": "Scottish Premiership",
+      "date_iso": "2027-02-20T15:00:00Z",
+      "city": "Glasgow",
+      "stadium": "Ibrox Stadium",
       "match_tier": "normal_league"
     },
     {
@@ -2053,7 +2255,35 @@
       "date_iso": "2027-02-20T20:00:00Z",
       "city": "Paris",
       "stadium": "Parc des Princes",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
+    },
+    {
+      "id": "espn-401880497",
+      "home_club_id": "west-ham",
+      "home_team": "West Ham United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "away_team": "Millwall",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+      "competition": "Championship",
+      "date_iso": "2027-02-21T12:00:00Z",
+      "city": "London",
+      "stadium": "London Stadium",
+      "match_tier": "big_derby"
+    },
+    {
+      "id": "espn-401875702",
+      "home_club_id": "ajax",
+      "home_team": "Ajax",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+      "away_team": "Go Ahead Eagles",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+      "competition": "Eredivisie",
+      "date_iso": "2027-02-21T13:30:00Z",
+      "city": "Amsterdam",
+      "stadium": "Johan Cruijff ArenA",
+      "match_tier": "normal_league",
+      "adref_date": "2027-02-20"
     },
     {
       "id": "espn-401875066",
@@ -2066,7 +2296,8 @@
       "date_iso": "2027-02-21T20:00:00Z",
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882685",
@@ -2079,7 +2310,8 @@
       "date_iso": "2027-02-21T20:00:00Z",
       "city": "Bilbao",
       "stadium": "Estadio de San Mamés",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882684",
@@ -2092,7 +2324,8 @@
       "date_iso": "2027-02-21T20:00:00Z",
       "city": "Madrid",
       "stadium": "Riyadh Air Metropolitano",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882681",
@@ -2105,7 +2338,8 @@
       "date_iso": "2027-02-21T20:00:00Z",
       "city": "Barcelona",
       "stadium": "Spotify Camp Nou (partially reopened during renovation)",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401874816",
@@ -2118,7 +2352,8 @@
       "date_iso": "2027-02-21T20:00:00Z",
       "city": "Turin",
       "stadium": "Allianz Stadium",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882678",
@@ -2131,7 +2366,8 @@
       "date_iso": "2027-02-21T20:00:00Z",
       "city": "Seville",
       "stadium": "Estadio Ramón Sánchez-Pizjuán",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "time_tbc": true
     },
     {
       "id": "espn-401879133",
@@ -2199,19 +2435,6 @@
       "match_tier": "big_derby"
     },
     {
-      "id": "espn-401875692",
-      "home_club_id": "ajax",
-      "home_team": "Ajax",
-      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-      "away_team": "Feyenoord Rotterdam",
-      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-      "competition": "Eredivisie",
-      "date_iso": "2027-02-27T20:00:00Z",
-      "city": "Amsterdam",
-      "stadium": "Johan Cruijff ArenA",
-      "match_tier": "big_derby"
-    },
-    {
       "id": "espn-401884619",
       "home_club_id": "borussia-dortmund",
       "home_team": "Borussia Dortmund",
@@ -2222,7 +2445,22 @@
       "date_iso": "2027-02-27T20:00:00Z",
       "city": "Dortmund",
       "stadium": "Signal Iduna Park (Westfalenstadion)",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
+    },
+    {
+      "id": "espn-401875692",
+      "home_club_id": "ajax",
+      "home_team": "Ajax",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+      "away_team": "Feyenoord Rotterdam",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+      "competition": "Eredivisie",
+      "date_iso": "2027-02-28T13:30:00Z",
+      "city": "Amsterdam",
+      "stadium": "Johan Cruijff ArenA",
+      "match_tier": "big_derby",
+      "adref_date": "2027-02-27"
     },
     {
       "id": "espn-401876296",
@@ -2248,7 +2486,8 @@
       "date_iso": "2027-02-28T20:00:00Z",
       "city": "Rome",
       "stadium": "Stadio Olimpico",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882676",
@@ -2261,7 +2500,8 @@
       "date_iso": "2027-02-28T20:00:00Z",
       "city": "Bilbao",
       "stadium": "Estadio de San Mamés",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "time_tbc": true
     },
     {
       "id": "espn-401874839",
@@ -2274,7 +2514,8 @@
       "date_iso": "2027-02-28T20:00:00Z",
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882675",
@@ -2287,7 +2528,8 @@
       "date_iso": "2027-02-28T20:00:00Z",
       "city": "Seville",
       "stadium": "Estadio de La Cartuja (temporary home during Benito Villamarín rebuild)",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     },
     {
       "id": "espn-401882668",
@@ -2300,7 +2542,8 @@
       "date_iso": "2027-02-28T20:00:00Z",
       "city": "Madrid",
       "stadium": "Estadio Santiago Bernabéu",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "time_tbc": true
     },
     {
       "id": "espn-401882667",
@@ -2313,7 +2556,8 @@
       "date_iso": "2027-02-28T20:00:00Z",
       "city": "San Sebastián",
       "stadium": "Estadio de Anoeta (Reale Arena)",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "time_tbc": true
     }
   ],
   "forum_intents": [

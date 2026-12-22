@@ -24,11 +24,16 @@ export function typicalOdds(club: Club): OddsLevel {
 }
 
 export function priceForTier(club: Club, tier: MatchTier): string {
-  if (tier === "normal_league") return club.face_value_range.normal_match;
-  if (tier === "ucl_knockout" && club.face_value_range.european_match) {
-    return club.face_value_range.european_match;
-  }
-  return club.face_value_range.big_match;
+  return club.face_value_range[rangeKeyForTier(club, tier)] ?? club.face_value_range.big_match;
+}
+
+function rangeKeyForTier(club: Club, tier: MatchTier): keyof Club["face_value_range"] {
+  if (tier === "normal_league") return "normal_match";
+  return tier === "ucl_knockout" && club.face_value_range.european_match ? "european_match" : "big_match";
+}
+
+export function isPriceVerified(club: Club, tier: MatchTier = "normal_league"): boolean {
+  return club.verified_prices?.includes(rangeKeyForTier(club, tier)) ?? false;
 }
 
 export function officialPriceRange(club: Club): { normal: string; big: string } {
@@ -70,35 +75,35 @@ export function membershipChip(club: Club): MembershipChip {
 }
 
 const saleDropShort: Record<string, { en: string; es: string }> = {
-  "real-madrid": { en: "3–5 days before", es: "3–5 días antes" },
-  "fc-barcelona": { en: "1–2 weeks before", es: "1–2 sem. antes" },
+  "real-madrid": { en: "Varies: 6 days to 3 weeks", es: "Varía: 6 días a 3 sem." },
+  "fc-barcelona": { en: "Several weeks ahead", es: "Varias semanas antes" },
   "atletico-madrid": { en: "3–6 weeks ahead", es: "3–6 sem. antes" },
-  "sevilla-fc": { en: "2–4 weeks before", es: "2–4 sem. antes" },
+  "sevilla-fc": { en: "League games on sale now", es: "Liga ya a la venta" },
   "real-betis": { en: "1–3 weeks before", es: "1–3 sem. antes" },
   "athletic-club": { en: "1–2 weeks before", es: "1–2 sem. antes" },
-  "valencia-cf": { en: "2–4 weeks before", es: "2–4 sem. antes" },
+  "valencia-cf": { en: "In blocks, months ahead", es: "Por bloques, meses antes" },
   "real-sociedad": { en: "2–3 weeks before", es: "2–3 sem. antes" },
   arsenal: { en: "Member ballot ~6 wks", es: "Sorteo socios ~6 sem." },
   liverpool: { en: "Member ballots only", es: "Solo sorteos de socios" },
   "manchester-city": { en: "July member sale", es: "Venta socios en julio" },
   "manchester-united": { en: "2–4 weeks, members", es: "2–4 sem., socios" },
   chelsea: { en: "4–6 weeks, members", es: "4–6 sem., socios" },
-  "tottenham-hotspur": { en: "6–8 weeks, members", es: "6–8 sem., socios" },
+  "tottenham-hotspur": { en: "5–12 weeks, members", es: "5–12 sem., socios" },
   "newcastle-united": { en: "Member ballot 4–5 wks", es: "Sorteo socios 4–5 sem." },
-  "aston-villa": { en: "4–5 weeks, members", es: "4–5 sem., socios" },
-  "ac-milan": { en: "2–4 weeks before", es: "2–4 sem. antes" },
+  "aston-villa": { en: "3–4 weeks, members", es: "3–4 sem., socios" },
+  "ac-milan": { en: "6–7 weeks before", es: "6–7 sem. antes" },
   "inter-milan": { en: "2–4 weeks before", es: "2–4 sem. antes" },
   juventus: { en: "2–4 weeks before", es: "2–4 sem. antes" },
   "as-roma": { en: "3–6 weeks before", es: "3–6 sem. antes" },
-  napoli: { en: "7–14 days before", es: "7–14 días antes" },
+  napoli: { en: "Shortly before, cards first", es: "Poco antes; tarjeta primero" },
   "bayern-munich": { en: "Ballot months ahead", es: "Sorteo meses antes" },
-  "borussia-dortmund": { en: "4–5 weeks, members", es: "4–5 sem., socios" },
+  "borussia-dortmund": { en: "4–6 weeks before", es: "4–6 sem. antes" },
   psg: { en: "3–6 weeks ahead", es: "3–6 sem. antes" },
   ajax: { en: "Summer & winter waves", es: "Oleadas verano/invierno" },
   "leeds-united": { en: "3–4 weeks, members", es: "3–4 sem., socios" },
-  celtic: { en: "1–3 weeks, public sale", es: "1–3 sem., venta pública" },
+  celtic: { en: "4+ weeks, public sale", es: "4+ sem., venta pública" },
   rangers: { en: "Members first, then ~2 wks", es: "Socios primero, luego ~2 sem." },
-  "west-ham": { en: "4–6 weeks before", es: "4–6 sem. antes" },
+  "west-ham": { en: "7–8 weeks before", es: "7–8 sem. antes" },
 };
 
 export function saleDropSummary(club: Club, locale: Locale): string {

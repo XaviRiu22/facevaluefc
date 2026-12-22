@@ -53,7 +53,7 @@ export function FixtureVerdict({
             {fixture.home_team} {copy.vs} {fixture.away_team}
           </h2>
           <p>
-            {formatFixtureWhen(fixture.date_iso, locale, verdict.club.country)}
+            {formatFixtureWhen(fixture, locale, verdict.club.country)}
           </p>
           <p>
             {fixture.stadium} · {cityLabel(fixture.city, locale)}
@@ -63,12 +63,16 @@ export function FixtureVerdict({
       <div className="spotlight-body">
         <div className="kpi-grid">
           <div className="kpi-tile kpi-hero">
-            <p className="kpi-label">{copy.officialPrice}</p>
+            <p className="kpi-label">{verdict.priceVerified ? copy.officialPrice : copy.guidePrice}</p>
             <p className="kpi-price">{formatPriceRange(verdict.price, locale)}</p>
           </div>
           <div className="kpi-tile">
             <p className="kpi-label">{copy.saleOdds}</p>
-            <span className={`odds-pill odds-${verdict.odds}`}>{saleOddsLabel(locale, verdict.odds)}</span>
+            {fixture.sold_out ? (
+              <span className="access-pill access-sold_out">{copy.soldOut}</span>
+            ) : (
+              <span className={`odds-pill odds-${verdict.odds}`}>{saleOddsLabel(locale, verdict.odds)}</span>
+            )}
           </div>
           <div className="kpi-tile">
             <p className="kpi-label">{copy.ticketsDrop}</p>

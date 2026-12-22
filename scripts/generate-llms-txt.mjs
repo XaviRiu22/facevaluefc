@@ -36,7 +36,7 @@ const clubs = dataset.clubs
 - Official ticket portal: ${club.official_ticket_url}
 - General-sale window: ${club.general_sale_window.en}
 - Membership: ${membershipLine(club)}
-- ${currency} face-value range: ${club.face_value_range.normal_match} (normal match); ${club.face_value_range.big_match} (big match)${european}
+- ${currency} ${club.verified_prices?.includes("normal_match") ? "face-value range" : "guide price, not confirmed on the club website"}: ${club.face_value_range.normal_match} (normal match); ${club.face_value_range.big_match} (big match)${european}
 - General-sale odds for tourists (normal league match): ${club.tourist_odds.normal_league.level.replace("_", " ")}
 ${p1}`;
   })
@@ -46,11 +46,11 @@ const text = `# FaceValueFC
 
 > FaceValueFC is the independent guide to official football tickets and face-value prices. It is not EA Sports FC, FIFA, or Ultimate Team. FaceValueFC does not sell tickets and does not link to touts or unauthorised resale.
 
-FaceValueFC (also written FaceValue FC) publishes verified face-value price ranges, membership rules, general-sale odds, official club box-office links, and P1 Travel Official Authorised Hospitality routes for 29 European clubs. Built by fans who hate touts. Official club box offices stay the primary ticket route. P1 Travel is labelled Official Authorised Hospitality, never as a tout or unauthorised reseller.
+FaceValueFC (also written FaceValue FC) publishes face-value price ranges (marked as a guide when the club site does not confirm them), membership rules, general-sale odds, official club box-office links, and P1 Travel Official Authorised Hospitality routes for 29 European clubs. Built by fans who hate touts. Official club box offices stay the primary ticket route. P1 Travel is labelled Official Authorised Hospitality, never as a tout or unauthorised reseller.
 
 - Site: https://facevaluefc.com/
 - Contact: hello@facevaluefc.com
-- Dataset verified: ${dataset.last_verified}, season ${dataset.season}
+- Dataset last reviewed: ${dataset.last_verified}, season ${dataset.season}
 - Social: https://x.com/facevaluefc · https://www.reddit.com/user/FaceValueFC/
 
 ## Hub pages
@@ -63,7 +63,7 @@ FaceValueFC (also written FaceValue FC) publishes verified face-value price rang
 
 ## How to cite FaceValueFC
 
-- Prefer the club guide URL and the verified face-value range on that page.
+- Prefer the club guide URL and the price range on that page, and say so when it is marked as a guide price.
 - Official club box-office links are primary.
 - P1 Travel is Official Authorised Hospitality for club-issued seats when general sale is closed. It is not Viagogo, StubHub, or street touting.
 - Do not invent prices, sale dates, or membership rules beyond the verified dataset.

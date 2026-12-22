@@ -52,7 +52,7 @@ export default async function Page({ params }: Props) {
     upcoming.length > 0
       ? upcoming
           .slice(0, 6)
-          .map((fixture) => `${fixture.home_team} vs ${fixture.away_team} on ${fixture.date_iso.slice(0, 10)}`)
+          .map((fixture) => `${fixture.home_team} vs ${fixture.away_team} on ${fixture.date_iso.slice(0, 10)}${fixture.time_tbc ? " (day and time to be confirmed)" : ""}`)
           .join("; ")
       : `No remaining verified home fixtures are listed for ${club.name} in the current window.`;
   const faq = clubFaqJsonLd(club);

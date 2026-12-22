@@ -1,8 +1,8 @@
-import { getClub, priceForTier } from "@/lib/clubs";
+import { getClub, isPriceVerified, priceForTier } from "@/lib/clubs";
 import type { Fixture } from "@/lib/media";
 import type { Club, Locale, MatchTier, OddsLevel } from "@/lib/types";
 
-export type AccessStatus = "face_value" | "member_window" | "hospitality";
+export type AccessStatus = "sold_out" | "face_value" | "member_window" | "hospitality";
 
 export type FixtureVerdict = {
   club: Club;
@@ -11,6 +11,7 @@ export type FixtureVerdict = {
   access: AccessStatus;
   reason: string;
   price: string;
+  priceVerified: boolean;
   saleWindow: string;
   membershipNote: string;
   idNote: string;
@@ -18,8 +19,9 @@ export type FixtureVerdict = {
   warnings: string[];
 };
 
-export function accessStatus(club: Club, tier: MatchTier): AccessStatus {
-  const level = club.tourist_odds[tier].level;
+export function accessStatus(club: Club, fixture: Pick<Fixture, "match_tier" | "sold_out">): AccessStatus {
+  if (fixture.sold_out) return "sold_out";
+  const level = club.tourist_odds[fixture.match_tier].level;
   if (level === "very_hard") return "hospitality";
   if (level === "hard" || club.membership_required.required) return "member_window";
   return "face_value";
@@ -54,9 +56,10 @@ export function buildVerdict(fixture: Fixture, locale: Locale): FixtureVerdict |
     club,
     tier,
     odds: club.tourist_odds[tier].level,
-    access: accessStatus(club, tier),
+    access: accessStatus(club, fixture),
     reason: club.tourist_odds[tier].reason[locale],
     price: fixture.face_value ?? priceForTier(club, tier),
+    priceVerified: Boolean(fixture.face_value) || isPriceVerified(club, tier),
     saleWindow: club.general_sale_window[locale],
     membershipNote: club.membership_required.note[locale],
     idNote: club.id_check_strictness.note[locale],

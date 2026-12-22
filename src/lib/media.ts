@@ -32,6 +32,11 @@ export type Fixture = {
   city: string;
   stadium: string;
   match_tier: "normal_league" | "big_derby" | "ucl_knockout";
+  sold_out?: boolean;
+  /** The league has not fixed the day and time yet; date_iso is a placeholder. */
+  time_tbc?: boolean;
+  /** Date used in partner tracking references when the match has since moved. */
+  adref_date?: string;
   face_value?: string;
 };
 
@@ -165,9 +170,22 @@ function timezoneAbbreviation(iso: string, timeZone: string): string {
   return raw;
 }
 
-export function formatFixtureWhen(iso: string, locale: Locale, country?: string): string {
+type KickOff = Pick<Fixture, "date_iso" | "time_tbc">;
+
+const TIME_TBC: Record<Locale, string> = { en: "Day & time TBC", es: "Día y hora por confirmar" };
+
+export function formatFixtureWhen(fixture: KickOff, locale: Locale, country?: string): string {
   const timeZone = stadiumTimeZone(country);
-  const date = new Date(iso);
+  const date = new Date(fixture.date_iso);
+  if (fixture.time_tbc) {
+    const day = new Intl.DateTimeFormat(localeTag(locale), {
+      day: "numeric",
+      month: "short",
+      year: "numeric",
+      timeZone,
+    }).format(date);
+    return `${locale === "es" ? "Hacia el" : "Around"} ${day} · ${TIME_TBC[locale]}`;
+  }
   const when = new Intl.DateTimeFormat(localeTag(locale), {
     weekday: "short",
     day: "numeric",
@@ -178,19 +196,26 @@ export function formatFixtureWhen(iso: string, locale: Locale, country?: string)
     timeZone,
     hour12: false,
   }).format(date);
-  return `${when} ${timezoneAbbreviation(iso, timeZone)}`;
+  return `${when} ${timezoneAbbreviation(fixture.date_iso, timeZone)}`;
 }
 
-/** Kick-off time only, for compact mobile cards that already show the date. */
-export function formatFixtureTime(iso: string, locale: Locale, country?: string): string {
+/** Kick-off for compact mobile cards that already show the date. */
+export function formatFixtureTime(
+  fixture: KickOff,
+  locale: Locale,
+  country?: string,
+  { weekday = false }: { weekday?: boolean } = {},
+): string {
+  if (fixture.time_tbc) return TIME_TBC[locale];
   const timeZone = stadiumTimeZone(country);
   const time = new Intl.DateTimeFormat(localeTag(locale), {
     hour: "2-digit",
     minute: "2-digit",
     timeZone,
     hour12: false,
-  }).format(new Date(iso));
-  return `${time} ${timezoneAbbreviation(iso, timeZone)}`;
+  }).format(new Date(fixture.date_iso));
+  const prefix = weekday ? `${formatFixtureDay(fixture.date_iso, locale, country).weekday} ` : "";
+  return `${prefix}${time} ${timezoneAbbreviation(fixture.date_iso, timeZone)}`;
 }
 
 export function formatFixtureDay(

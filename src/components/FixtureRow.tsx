@@ -27,7 +27,7 @@ export function FixtureRow({
   const { locale, copy } = useLanguage();
   const club = getClub(fixture.home_club_id);
   const day = formatFixtureDay(fixture.date_iso, locale, club?.country);
-  const access = club ? accessStatus(club, fixture.match_tier) : "hospitality";
+  const access = club ? accessStatus(club, fixture) : "hospitality";
 
   return (
     <div className={extra ? "fixture-item is-mobile-extra" : "fixture-item"}>
@@ -56,10 +56,10 @@ export function FixtureRow({
             {fixture.stadium} · {cityLabel(fixture.city, locale)}
           </em>
           <em className="only-desktop">
-            {formatFixtureWhen(fixture.date_iso, locale, club?.country)}
+            {formatFixtureWhen(fixture, locale, club?.country)}
           </em>
           <em className="only-mobile">
-            {day.weekday} {formatFixtureTime(fixture.date_iso, locale, club?.country)}
+            {formatFixtureTime(fixture, locale, club?.country, { weekday: true })}
           </em>
         </span>
         <AccessPill access={access} locale={locale} />

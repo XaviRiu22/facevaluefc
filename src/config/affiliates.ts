@@ -81,7 +81,7 @@ export function slugToAdrefPart(value: string): string {
 }
 
 export function fixtureAdrefDate(fixture: Fixture): string {
-  return fixture.date_iso.slice(0, 10).replace(/-/g, "");
+  return (fixture.adref_date ?? fixture.date_iso.slice(0, 10)).replace(/-/g, "");
 }
 
 export function fixtureAdref(
