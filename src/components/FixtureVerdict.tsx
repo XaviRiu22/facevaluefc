@@ -39,6 +39,7 @@ export function FixtureVerdict({
           className="spotlight-img"
           width={1600}
           height={900}
+          sizes="(max-width: 859px) 100vw, 440px"
         />
         <div className="spotlight-overlay" />
         <div className="spotlight-photo-copy">

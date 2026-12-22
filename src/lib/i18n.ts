@@ -234,6 +234,9 @@ export const copy = {
     scamVerdictRisk: "High Risk / Unauthorized Resale",
     tripAlertLead: "Get free email alerts for the clubs on your trip.",
     photoCredit: "Stadium photo",
+    photoResized: "resized",
+    showCompare: "Compare all clubs",
+    hideCompare: "Hide comparison",
     boxingDayTravelTitle: "Boxing Day travel note",
     boxingDayTravel:
       "UK National Rail services do not run on Boxing Day (26 December 2026), and Birmingham New Street is closed for engineering work from 24–28 December. International fans travelling to Villa Park for Aston Villa vs Leeds United should plan coach, car, taxi, or local bus alternatives. West Midlands Railway to Witton or Aston will not run that day.",
@@ -473,6 +476,9 @@ export const copy = {
     scamVerdictRisk: "Alto riesgo / reventa no autorizada",
     tripAlertLead: "Recibe alertas gratis por correo de los clubes de tu viaje.",
     photoCredit: "Foto del estadio",
+    photoResized: "redimensionada",
+    showCompare: "Comparar todos los clubes",
+    hideCompare: "Ocultar comparativa",
     boxingDayTravelTitle: "Nota de viaje para Boxing Day",
     boxingDayTravel:
       "Los trenes de National Rail no circulan el Boxing Day (26 de diciembre de 2026) y Birmingham New Street está cerrada por obras del 24 al 28 de diciembre. Si viajas desde fuera a Villa Park para Aston Villa vs Leeds United, planifica autocar, coche, taxi o autobús local. West Midlands Railway hacia Witton o Aston no funcionará ese día.",

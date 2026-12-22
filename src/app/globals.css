@@ -1106,8 +1106,52 @@ img { max-width: 100%; display: block; }
   .intent-card { flex: 0 0 78%; scroll-snap-align: start; }
 
   .fixture-list-panel .panel-head p { margin: 0; }
+  .next-clubs .panel-head a { display: none; }
+
+  /* Club guides: each buying route once, long reads folded. */
+  .fold-head { position: relative; margin: 0; padding: 14px 32px 14px 0; font-size: 1.15rem; }
+  .fold-toggle { position: absolute; inset: 0; width: 100%; border: 0; padding: 0; background: transparent; color: var(--ink); cursor: pointer; }
+  .fold-toggle::after { content: "+"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%); font-size: 1.4rem; font-weight: 600; }
+  .fold.is-open .fold-toggle::after { content: "–"; }
+  .fold-toggle:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
+  .fold:not(.is-open) > .fold-body { display: none; }
+  .fold-body { padding-bottom: 14px; }
+  .fold-body > p:first-child, .fold-body > ul { margin-top: 0; }
+  .club-guide-body { gap: 16px; padding-top: 16px; }
+  .club-guide-body .split-2 { gap: 0; }
+  .club-guide-body > .fold,
+  .club-guide-body .split-2 > .fold { border-top: 1px solid var(--line); }
+  .club-guide-body > .fold,
+  .club-guide-body > .split-2 { margin-bottom: -16px; }
+  .club-guide-body > .tour-hotels { margin-top: 16px; }
+  .tour-hotels h2, .tour-hotels > p, .tour-hotels > .buy-block { display: none; }
+  .tour-hotels > .photo-credit { display: block; margin: 0; }
+  .club-guide .quick-answer { padding: 14px; }
+  .club-guide .quick-answer > .stadium-tips,
+  .club-guide .quick-answer > .buy-block > .fine-print:not(.affiliate-line),
+  .club-guide .quick-answer .matchday-option.is-hospitality,
+  .club-guide .p1-lead,
+  .club-guide .p1-advantages span,
+  .club-guide .alert-points,
+  .fixture-explorer.is-club .match-strip,
+  .fixture-explorer.is-club .fixture-guide-link,
+  .fixture-explorer.is-club .spotlight-body > :not(.kpi-grid) { display: none; }
+  .club-guide .p1-advantages { gap: 6px; }
+  .club-guide .p1-advantages li { border: 0; background: none; padding: 0 0 0 22px; position: relative; }
+  .club-guide .p1-advantages li::before { content: "✓"; position: absolute; left: 0; color: var(--lime); font-weight: 800; }
+  .club-faq-list { gap: 0; }
+  .club-faq-item { border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 0; background: none; }
+  .club-faq-item .fold-head { font-size: 1rem; margin: 0; }
+
+  .club-directory:not(.is-expanded) .filter-extra { display: none; }
+  .club-photo-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .club-photo-card { display: flex; align-items: flex-end; min-height: 184px; }
+  .club-photo-copy { position: relative; left: auto; right: auto; bottom: auto; padding: 12px; min-width: 0; }
+  .club-photo-copy strong { line-height: 1.2; }
+  .compare-toggle { margin: 0 0 14px; }
   .home-clubs .panel-head a,
   .home-clubs .club-filters label:not(:first-child),
+  .home-clubs .finder-more,
   .home-clubs .club-directory > .fine-print,
   .home-clubs .club-photo,
   .home-clubs .club-photo-overlay,

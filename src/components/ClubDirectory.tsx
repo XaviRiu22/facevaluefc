@@ -21,6 +21,9 @@ export function ClubDirectory({ showTable = true, initialQuery = "" }: { showTab
   const [sortKey, setSortKey] = useState<SortKey>("name");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("asc");
 
+  const [showFilters, setShowFilters] = useState(false);
+  const [showCompare, setShowCompare] = useState(false);
+
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     const rows = clubs.filter((club) => {
@@ -44,13 +47,13 @@ export function ClubDirectory({ showTable = true, initialQuery = "" }: { showTab
   }
 
   return (
-    <section className="club-directory">
+    <section className={showFilters ? "club-directory is-expanded" : "club-directory"}>
       <div className="filters club-filters">
         <label>
           <span>{copy.searchClubs}</span>
           <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder={copy.searchClubsPlaceholder} />
         </label>
-        <label>
+        <label className="filter-extra">
           <span>{copy.filterLeague}</span>
           <select value={league} onChange={(event) => setLeague(event.target.value)}>
             <option value="all">{copy.filterAll}</option>
@@ -61,7 +64,7 @@ export function ClubDirectory({ showTable = true, initialQuery = "" }: { showTab
             ))}
           </select>
         </label>
-        <label>
+        <label className="filter-extra">
           <span>{copy.filterDifficulty}</span>
           <select value={difficulty} onChange={(event) => setDifficulty(event.target.value as "all" | OddsLevel)}>
             <option value="all">{copy.filterAll}</option>
@@ -71,7 +74,7 @@ export function ClubDirectory({ showTable = true, initialQuery = "" }: { showTab
             <option value="very_hard">{copy.oddsVeryHard}</option>
           </select>
         </label>
-        <label>
+        <label className="filter-extra">
           <span>{copy.filterId}</span>
           <select value={idCheck} onChange={(event) => setIdCheck(event.target.value as "all" | IdCheckLevel)}>
             <option value="all">{copy.filterAll}</option>
@@ -80,6 +83,14 @@ export function ClubDirectory({ showTable = true, initialQuery = "" }: { showTab
             <option value="strict">{copy.idStrict}</option>
           </select>
         </label>
+        <button
+          type="button"
+          className="finder-more only-mobile"
+          aria-expanded={showFilters}
+          onClick={() => setShowFilters((value) => !value)}
+        >
+          {showFilters ? copy.fewerFilters : copy.moreFilters}
+        </button>
       </div>
       <p className="fine-print">
         {filtered.length} {copy.clubsCount}. {copy.difficultyHint}
@@ -91,13 +102,14 @@ export function ClubDirectory({ showTable = true, initialQuery = "" }: { showTab
           const media = getClubMedia(club.id);
           return (
             <Link key={club.id} href={`/clubs/${club.id}`} className="club-photo-card">
-              <SafeImage src={media?.stadium_photo_url ?? ""} alt={club.stadium} className="club-photo" width={1600} height={900} />
+              <SafeImage src={media?.stadium_photo_url ?? ""} alt={club.stadium} className="club-photo" width={1600} height={900} sizes="(max-width: 859px) 50vw, 400px" />
               <span className="club-photo-overlay" />
               <span className="club-photo-copy">
                 <SafeImage src={media?.crest_url ?? ""} alt="" kind="crest" className="crest-md" width={36} height={36} />
                 <strong>{club.name}</strong>
                 <em>
-                  {cityLabel(club.city, locale)} · {club.stadium}
+                  {cityLabel(club.city, locale)}
+                  <span className="only-desktop"> · {club.stadium}</span>
                 </em>
                 <span className={`odds-pill odds-${typicalOdds(club)}`}>{oddsLabel(locale, typicalOdds(club))}</span>
               </span>
@@ -107,7 +119,16 @@ export function ClubDirectory({ showTable = true, initialQuery = "" }: { showTab
       </div>
 
       {showTable ? (
-      <div className="table-wrap">
+      <>
+      <button
+        type="button"
+        className="ghost-btn show-all-fixtures compare-toggle only-mobile"
+        aria-expanded={showCompare}
+        onClick={() => setShowCompare((value) => !value)}
+      >
+        {showCompare ? copy.hideCompare : copy.showCompare}
+      </button>
+      <div className={showCompare ? "table-wrap" : "table-wrap is-mobile-extra"}>
         <table className="club-table">
           <thead>
             <tr>
@@ -149,6 +170,7 @@ export function ClubDirectory({ showTable = true, initialQuery = "" }: { showTab
           </tbody>
         </table>
       </div>
+      </>
       ) : null}
     </section>
   );

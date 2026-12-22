@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { ClubDirectory } from "@/components/ClubDirectory";
 import { FixtureExplorer } from "@/components/FixtureExplorer";
 import { HomePaths } from "@/components/HomePaths";
+import { PhotoCredit } from "@/components/PhotoCredit";
 import { SafeImage } from "@/components/SafeImage";
 import { TripFinder } from "@/components/TripFinder";
 import { useLanguage } from "@/components/LanguageProvider";
@@ -90,6 +91,8 @@ export function HomePage() {
           </div>
           <ClubDirectory showTable={false} />
         </section>
+
+        <PhotoCredit photo={media.hero_media} />
       </div>
     </main>
   );

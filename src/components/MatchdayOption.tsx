@@ -25,7 +25,7 @@ export function MatchdayOption({
 
   return (
     <a
-      className="matchday-option"
+      className={`matchday-option is-${kind}`}
       href={href}
       target="_blank"
       rel="sponsored noopener noreferrer"

@@ -13,6 +13,7 @@ import { useUpcomingNow } from "@/lib/useUpcomingNow";
 
 const INITIAL_FIXTURE_COUNT = 24;
 const MOBILE_HOME_FIXTURE_COUNT = 6;
+const MOBILE_CLUB_FIXTURE_COUNT = 3;
 
 function monthHeading(iso: string, locale: "en" | "es") {
   return new Intl.DateTimeFormat(locale === "es" ? "es-ES" : "en-GB", {
@@ -63,7 +64,8 @@ export function FixtureExplorer({
   }, [filters, nowMs, setFilters]);
   const [showAll, setShowAll] = useState(initialShowAll);
   const keepFullHtml = placement === "fixture" || placement === "trip";
-  const collapseOnMobile = (placement === "home" || keepFullHtml) && !showAll;
+  const mobileCount = placement === "club" ? MOBILE_CLUB_FIXTURE_COUNT : MOBILE_HOME_FIXTURE_COUNT;
+  const collapseOnMobile = !showAll;
   const listed = keepFullHtml || showAll ? visible : visible.slice(0, INITIAL_FIXTURE_COUNT);
   const [selectedId, setSelectedId] = useState(visible[0]?.id ?? scoped[0]?.id ?? "");
   const selected = visible.find((fixture) => fixture.id === selectedId) ?? visible[0] ?? null;
@@ -96,12 +98,11 @@ export function FixtureExplorer({
   }, [listed]);
 
   const mobileExtraIds = useMemo(
-    () => new Set(collapseOnMobile ? listed.slice(MOBILE_HOME_FIXTURE_COUNT).map((fixture) => fixture.id) : []),
-    [collapseOnMobile, listed],
+    () => new Set(collapseOnMobile ? listed.slice(mobileCount).map((fixture) => fixture.id) : []),
+    [collapseOnMobile, listed, mobileCount],
   );
   const canExpand = !keepFullHtml && visible.length > INITIAL_FIXTURE_COUNT;
-  const canExpandOnMobile =
-    (placement === "home" || keepFullHtml) && visible.length > MOBILE_HOME_FIXTURE_COUNT;
+  const canExpandOnMobile = visible.length > mobileCount;
 
   function selectFixture(fixture: Fixture) {
     setSelectedId(fixture.id);
@@ -112,8 +113,7 @@ export function FixtureExplorer({
     }
     if (
       !showAll &&
-      keepFullHtml &&
-      index >= MOBILE_HOME_FIXTURE_COUNT &&
+      index >= mobileCount &&
       typeof window !== "undefined" &&
       window.matchMedia("(max-width: 859px)").matches
     ) {
@@ -122,7 +122,7 @@ export function FixtureExplorer({
   }
 
   return (
-    <div className={placement === "home" ? "fixture-explorer is-home" : "fixture-explorer"}>
+    <div className={`fixture-explorer is-${placement}`}>
       {showFinder && !clubId ? (
         <TripFinder
           compact
