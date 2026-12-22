@@ -7,7 +7,7 @@ import { FixtureTicketCtas } from "@/components/FixtureTicketCtas";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
 import { cityLabel, getClub } from "@/lib/clubs";
-import { formatFixtureDay, formatFixtureWhen, type Fixture } from "@/lib/media";
+import { formatFixtureDay, formatFixtureTime, formatFixtureWhen, type Fixture } from "@/lib/media";
 import { accessStatus } from "@/lib/verdict";
 
 export function FixtureRow({
@@ -15,11 +15,14 @@ export function FixtureRow({
   selected,
   onSelect,
   placement,
+  extra = false,
 }: {
   fixture: Fixture;
   selected?: boolean;
   onSelect: (fixture: Fixture) => void;
   placement: "home" | "fixture" | "club" | "trip";
+  /** Collapsed on mobile until the visitor asks for the full list. */
+  extra?: boolean;
 }) {
   const { locale, copy } = useLanguage();
   const club = getClub(fixture.home_club_id);
@@ -27,7 +30,7 @@ export function FixtureRow({
   const access = club ? accessStatus(club, fixture.match_tier) : "hospitality";
 
   return (
-    <div className="fixture-item">
+    <div className={extra ? "fixture-item is-mobile-extra" : "fixture-item"}>
       <button
         type="button"
         className={selected ? "fixture-row is-selected" : "fixture-row"}
@@ -52,8 +55,11 @@ export function FixtureRow({
           <em>
             {fixture.stadium} · {cityLabel(fixture.city, locale)}
           </em>
-          <em>
+          <em className="only-desktop">
             {formatFixtureWhen(fixture.date_iso, locale, club?.country)}
+          </em>
+          <em className="only-mobile">
+            {day.weekday} {formatFixtureTime(fixture.date_iso, locale, club?.country)}
           </em>
         </span>
         <AccessPill access={access} locale={locale} />
@@ -61,7 +67,8 @@ export function FixtureRow({
       {club ? <FixtureTicketCtas fixture={fixture} club={club} placement={placement} /> : null}
       {club ? (
         <Link href={`/clubs/${club.id}`} className="fixture-guide-link">
-          {copy.clubGuideLink}: {club.name}
+          {copy.clubGuideLink}
+          <span className="only-desktop">: {club.name}</span>
         </Link>
       ) : null}
       {club && (placement === "home" || placement === "fixture") ? (

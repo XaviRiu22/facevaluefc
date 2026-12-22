@@ -4,7 +4,7 @@ import Link from "next/link";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
 import { cityLabel, getClub } from "@/lib/clubs";
-import { formatFixtureWhen, getClubMedia, nextHomeFixtures } from "@/lib/media";
+import { formatFixtureDay, formatFixtureTime, formatFixtureWhen, getClubMedia, nextHomeFixtures } from "@/lib/media";
 import { useUpcomingNow } from "@/lib/useUpcomingNow";
 
 export function HomePaths() {
@@ -51,6 +51,7 @@ export function HomePaths() {
             const club = getClub(fixture.home_club_id);
             const media = getClubMedia(fixture.home_club_id);
             if (!club) return null;
+            const day = formatFixtureDay(fixture.date_iso, locale, club.country);
             return (
               <Link key={fixture.id} href={`/clubs/${club.id}`} className="next-club-card">
                 <SafeImage src={media?.stadium_photo_url ?? ""} alt={club.stadium} className="club-photo" width={1600} height={900} />
@@ -58,10 +59,16 @@ export function HomePaths() {
                 <span className="next-club-copy">
                   <SafeImage src={media?.crest_url ?? ""} alt="" kind="crest" className="crest-md" width={36} height={36} />
                   <strong>{club.name}</strong>
-                  <em>
+                  <em className="only-mobile">
+                    {copy.vs} {fixture.away_team}
+                  </em>
+                  <em className="only-mobile">
+                    {day.day} {day.month} · {formatFixtureTime(fixture.date_iso, locale, club.country)}
+                  </em>
+                  <em className="only-desktop">
                     {copy.nextHomeLabel}: {fixture.home_team} {copy.vs} {fixture.away_team}
                   </em>
-                  <em>
+                  <em className="only-desktop">
                     {formatFixtureWhen(fixture.date_iso, locale, club.country)} · {cityLabel(fixture.city, locale)}
                   </em>
                 </span>

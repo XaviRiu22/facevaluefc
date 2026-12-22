@@ -1,6 +1,6 @@
 "use client";
 
-import { FormEvent } from "react";
+import { FormEvent, useState } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 import { cityLabel, clubs, countryLabel, leagues } from "@/lib/clubs";
 import { upcomingFixtureList, type FixtureFilters } from "@/lib/media";
@@ -19,6 +19,7 @@ export function TripFinder({
 }) {
   const { locale, copy } = useLanguage();
   const nowMs = useUpcomingNow();
+  const [showMore, setShowMore] = useState(false);
   const liveFixtures = upcomingFixtureList(nowMs);
   const fixtureCities = [...new Set(liveFixtures.map((fixture) => fixture.city))].sort();
   const fixtureCompetitions = [...new Set(liveFixtures.map((fixture) => fixture.competition))].sort();
@@ -38,7 +39,7 @@ export function TripFinder({
   }
 
   return (
-    <form className={compact ? "trip-finder is-compact" : "trip-finder"} onSubmit={handleSubmit}>
+    <form className={`trip-finder${compact ? " is-compact" : ""}${showMore ? " is-expanded" : ""}`} onSubmit={handleSubmit}>
       <label>
         <span>{copy.searchLabel}</span>
         <input
@@ -47,7 +48,7 @@ export function TripFinder({
           placeholder={copy.searchPlaceholder}
         />
       </label>
-      <label>
+      <label className="finder-extra">
         <span>{copy.cityLabel}</span>
         <select value={filters.city} onChange={(event) => update("city", event.target.value)}>
           <option value="all">{copy.filterAll}</option>
@@ -58,7 +59,7 @@ export function TripFinder({
           ))}
         </select>
       </label>
-      <label>
+      <label className="finder-extra">
         <span>{copy.leagueLabel}</span>
         <select value={filters.league} onChange={(event) => update("league", event.target.value)}>
           <option value="all">{copy.filterAll}</option>
@@ -69,7 +70,7 @@ export function TripFinder({
           ))}
         </select>
       </label>
-      <label>
+      <label className="finder-extra">
         <span>{copy.countryLabel}</span>
         <select value={filters.country} onChange={(event) => update("country", event.target.value)}>
           <option value="all">{copy.filterAll}</option>
@@ -88,7 +89,7 @@ export function TripFinder({
         <span>{copy.toLabel}</span>
         <input type="date" value={filters.to} onChange={(event) => update("to", event.target.value)} />
       </label>
-      <label>
+      <label className="finder-extra">
         <span>{copy.competitionLabel}</span>
         <select value={filters.competition} onChange={(event) => update("competition", event.target.value)}>
           <option value="all">{copy.filterAll}</option>
@@ -99,7 +100,7 @@ export function TripFinder({
           ))}
         </select>
       </label>
-      <label>
+      <label className="finder-extra">
         <span>{copy.accessLabel}</span>
         <select value={filters.access} onChange={(event) => update("access", event.target.value)}>
           <option value="all">{copy.filterAll}</option>
@@ -108,13 +109,23 @@ export function TripFinder({
           <option value="hospitality">{copy.accessHospitality}</option>
         </select>
       </label>
-      <label>
+      <label className="finder-extra">
         <span>{copy.bestOddsLabel}</span>
         <select value={filters.bestOdds} onChange={(event) => update("bestOdds", event.target.value)}>
           <option value="all">{copy.bestOddsAll}</option>
           <option value="best">{copy.bestOddsBest}</option>
         </select>
       </label>
+      {compact ? (
+        <button
+          type="button"
+          className="finder-more only-mobile"
+          aria-expanded={showMore}
+          onClick={() => setShowMore((value) => !value)}
+        >
+          {showMore ? copy.fewerFilters : copy.moreFilters}
+        </button>
+      ) : null}
       <button type="submit" className="lime-btn">
         {copy.findMatches}
       </button>

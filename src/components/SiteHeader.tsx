@@ -15,7 +15,10 @@ export function SiteHeader() {
         </Link>
         <nav className="site-nav" aria-label={copy.brand}>
           <Link href="/fixtures">{copy.navFixtures}</Link>
-          <Link href="/clubs">{copy.navClubs}</Link>
+          <Link href="/clubs">
+            <span className="only-desktop">{copy.navClubs}</span>
+            <span className="only-mobile">{copy.navClubsShort}</span>
+          </Link>
           <Link href="/trip-finder">{copy.navTrip}</Link>
           <Link href="/scam-check">{copy.navScam}</Link>
         </nav>

@@ -12,6 +12,7 @@ import { emptyFilters, fixtures as allFixtures, media, type Fixture, type Fixtur
 import { useUpcomingNow } from "@/lib/useUpcomingNow";
 
 const INITIAL_FIXTURE_COUNT = 24;
+const MOBILE_HOME_FIXTURE_COUNT = 6;
 
 function monthHeading(iso: string, locale: "en" | "es") {
   return new Intl.DateTimeFormat(locale === "es" ? "es-ES" : "en-GB", {
@@ -61,6 +62,7 @@ export function FixtureExplorer({
     }
   }, [filters, nowMs, setFilters]);
   const [showAll, setShowAll] = useState(initialShowAll);
+  const collapseOnMobile = placement === "home" && !showAll;
   const listed = showAll ? visible : visible.slice(0, INITIAL_FIXTURE_COUNT);
   const [selectedId, setSelectedId] = useState(visible[0]?.id ?? scoped[0]?.id ?? "");
   const selected = visible.find((fixture) => fixture.id === selectedId) ?? visible[0] ?? null;
@@ -92,6 +94,13 @@ export function FixtureExplorer({
     return [...map.entries()];
   }, [listed]);
 
+  const mobileExtraIds = useMemo(
+    () => new Set(collapseOnMobile ? listed.slice(MOBILE_HOME_FIXTURE_COUNT).map((fixture) => fixture.id) : []),
+    [collapseOnMobile, listed],
+  );
+  const canExpand = visible.length > INITIAL_FIXTURE_COUNT;
+  const canExpandOnMobile = placement === "home" && visible.length > MOBILE_HOME_FIXTURE_COUNT;
+
   function selectFixture(fixture: Fixture) {
     setSelectedId(fixture.id);
     if (!showAll && visible.findIndex((item) => item.id === fixture.id) >= INITIAL_FIXTURE_COUNT) {
@@ -100,7 +109,7 @@ export function FixtureExplorer({
   }
 
   return (
-    <div className="fixture-explorer">
+    <div className={placement === "home" ? "fixture-explorer is-home" : "fixture-explorer"}>
       {showFinder && !clubId ? (
         <TripFinder
           filters={filters}
@@ -124,7 +133,10 @@ export function FixtureExplorer({
           {visible.length === 0 ? <p className="empty-state">{copy.noFixtures}</p> : null}
           <div className="fixture-list">
             {groups.map(([month, rows]) => (
-              <div key={month} className="fixture-month">
+              <div
+                key={month}
+                className={mobileExtraIds.has(rows[0].id) ? "fixture-month is-mobile-extra" : "fixture-month"}
+              >
                 <p className="month-label">{monthHeading(rows[0].date_iso, locale)}</p>
                 {rows.map((fixture) => (
                   <FixtureRow
@@ -133,13 +145,18 @@ export function FixtureExplorer({
                     selected={selected?.id === fixture.id}
                     onSelect={selectFixture}
                     placement={placement}
+                    extra={mobileExtraIds.has(fixture.id)}
                   />
                 ))}
               </div>
             ))}
           </div>
-          {visible.length > INITIAL_FIXTURE_COUNT ? (
-            <button type="button" className="ghost-btn show-all-fixtures" onClick={() => setShowAll((value) => !value)}>
+          {canExpand || canExpandOnMobile ? (
+            <button
+              type="button"
+              className={canExpand ? "ghost-btn show-all-fixtures" : "ghost-btn show-all-fixtures only-mobile"}
+              onClick={() => setShowAll((value) => !value)}
+            >
               {showAll ? copy.showFewerFixtures : copy.showAllFixtures}
             </button>
           ) : null}
