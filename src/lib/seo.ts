@@ -1,10 +1,10 @@
 import { site } from "@/lib/site";
 
 export const ogImage = {
-  url: "https://facevaluefc.com/og-default.png",
+  url: "https://facevaluefc.com/og-image-v2.png",
   width: 1200,
   height: 630,
-  alt: "FaceValueFC — Official European Football Tickets",
+  alt: "FaceValueFC — Built by fans who hate touts. Official European football tickets at face value.",
 } as const;
 
 export function canonicalUrl(path = "/"): string {
