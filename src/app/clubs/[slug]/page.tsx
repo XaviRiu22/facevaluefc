@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ClubGuide } from "@/components/ClubGuide";
 import { JsonLd } from "@/components/JsonLd";
-import { clubs, getClub } from "@/lib/clubs";
+import { clubs, clubsDataset, getClub } from "@/lib/clubs";
 import { clubFaqJsonLd } from "@/lib/clubFaq";
 import { sportsEventJsonLd } from "@/lib/eventSchema";
 import { fixturesForClub } from "@/lib/media";
-import { canonicalUrl, clubMetaDescription, ogImage } from "@/lib/seo";
+import { canonicalUrl, clubMetaDescription, pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -18,28 +18,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const club = getClub(slug);
   if (!club) return { title: "Club not found" };
-  const title = `${club.name} tickets, fixtures, and matchday guide`;
-  const description = clubMetaDescription(club);
-  const url = canonicalUrl(`/clubs/${club.id}/`);
-  return {
-    title,
-    description,
-    alternates: { canonical: url },
-    openGraph: {
-      type: "website",
-      siteName: "FaceValueFC",
-      url,
-      title,
-      description,
-      images: [ogImage],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-      images: [ogImage.url],
-    },
-  };
+  return pageMetadata({
+    path: `/clubs/${club.id}/`,
+    title: `${club.name} Tickets ${clubsDataset.season}: How to Buy at Face Value`,
+    description: clubMetaDescription(club),
+  });
 }
 
 export default async function Page({ params }: Props) {

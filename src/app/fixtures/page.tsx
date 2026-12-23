@@ -1,17 +1,15 @@
-import type { Metadata } from "next";
 import { FixturesPage } from "@/components/FixturesPage";
 import { JsonLd } from "@/components/JsonLd";
 import { getClub } from "@/lib/clubs";
 import { sportsEventJsonLd } from "@/lib/eventSchema";
 import { media, upcomingFixtures } from "@/lib/media";
-import { canonicalUrl } from "@/lib/seo";
+import { canonicalUrl, pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Upcoming fixtures",
-  description:
-    "All verified upcoming home fixtures for Europe’s top clubs, with tourist ticket-access verdicts and official club ticket guides.",
-  alternates: { canonical: canonicalUrl("/fixtures/") },
-};
+export const metadata = pageMetadata({
+  path: "/fixtures/",
+  title: "European Football Fixtures and Official Tickets 2026/27",
+  description: "Upcoming home games at 29 top European clubs, with kick-off times, how hard tickets are to get and the official club ticket guide for each match.",
+});
 
 export default function Page() {
   return (

@@ -26,6 +26,7 @@ import {
 } from "@/lib/clubs";
 import { idLabel, membershipChipLabel, oddsLabel, saleOddsLabel, tierLabel } from "@/lib/i18n";
 import { getClubMedia } from "@/lib/media";
+import { premierLeagueGuideClubIds } from "@/lib/premierLeagueGuide";
 import type { Club, MatchTier } from "@/lib/types";
 
 const tiers: MatchTier[] = ["normal_league", "big_derby", "ucl_knockout"];
@@ -53,7 +54,7 @@ export function ClubGuide({ club }: { club: Club }) {
           <p className="eyebrow">
             {club.league} · {countryLabel(club.country, locale)}
           </p>
-          <h1>{club.name}</h1>
+          <h1>{copy.clubTicketsTitle.replace("{club}", club.name)}</h1>
           <p>
             {club.stadium} · {cityLabel(club.city, locale)}
           </p>
@@ -135,6 +136,13 @@ export function ClubGuide({ club }: { club: Club }) {
             <h2>{copy.boxingDayTravelTitle}</h2>
             <p>{copy.boxingDayTravel}</p>
           </section>
+        ) : null}
+
+        {premierLeagueGuideClubIds.has(club.id) ? (
+          <Link href="/guides/premier-league-tickets-without-membership" className="guide-teaser">
+            <span>{copy.premierLeagueTeaser}</span>
+            <span aria-hidden="true">→</span>
+          </Link>
         ) : null}
 
         <FixtureExplorer clubId={club.id} showStrip placement="club" />

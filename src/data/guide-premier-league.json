@@ -1,0 +1,300 @@
+{
+  "slug": "premier-league-tickets-without-membership",
+  "checked": "2026-12-23",
+  "clubs": [
+    {
+      "name": "Aston Villa",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "group": "general",
+      "cost": {
+        "en": "Membership £50 a year",
+        "es": "Socio: 50 £ al año"
+      },
+      "rule": {
+        "en": "Members buy first. Some games then list a general sale, such as Crystal Palace on 23 November.",
+        "es": "Primero compran los socios. Algunos partidos abren después venta general, como el del Crystal Palace el 23 de noviembre."
+      },
+      "source_url": "https://www.avfc.co.uk/news/2026/november/06/ticketing-crystal-palace-home-ticket-details-26-27/",
+      "club_id": "aston-villa"
+    },
+    {
+      "name": "Brighton & Hove Albion",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "group": "general",
+      "cost": {
+        "en": "Membership £42 a season",
+        "es": "Socio: 42 £ por temporada"
+      },
+      "rule": {
+        "en": "Members buy first. The December games against Everton and Ipswich Town went on general sale a week later.",
+        "es": "Primero compran los socios. Los partidos de diciembre ante Everton e Ipswich Town salieron a venta general una semana después."
+      },
+      "source_url": "https://www.brightonandhovealbion.com/media-article/on-sale-dates-for-everton-and-ipswich-town-games"
+    },
+    {
+      "name": "Fulham",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "group": "general",
+      "cost": {
+        "en": "Membership £50 a season",
+        "es": "Socio: 50 £ por temporada"
+      },
+      "rule": {
+        "en": "Members first, then season-ticket holders, then past buyers or general sale. The FA Cup tie with Brighton on 9 January has been on general sale since 21 December, £25–£35 for adults. Local limits apply to buyers near Brighton.",
+        "es": "Primero socios, luego abonados y después antiguos compradores o venta general. La FA Cup ante el Brighton del 9 de enero está en venta general desde el 21 de diciembre, a 25–35 £ por adulto. Hay límites para quien vive cerca de Brighton."
+      },
+      "source_url": "https://www.fulhamfc.com/news/2026/december/14/brighton-hove-albion-emirates-fa-cup-tickets/"
+    },
+    {
+      "name": "Ipswich Town",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "group": "general",
+      "cost": {
+        "en": "Membership £40.99, or £35.99 from overseas",
+        "es": "Socio: 40,99 £, o 35,99 £ desde el extranjero"
+      },
+      "rule": {
+        "en": "Members buy first. General sale opens only if seats are left, as it did for Brentford on 16 December.",
+        "es": "Primero compran los socios. Solo hay venta general si quedan asientos, como ante el Brentford el 16 de diciembre."
+      },
+      "source_url": "https://www.itfc.co.uk/news/2026/july/10/memberships-launched-for-26-27/"
+    },
+    {
+      "name": "Sunderland",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "group": "general",
+      "cost": null,
+      "rule": {
+        "en": "Seats left after the members' ballot go on general sale. Read the small print: for Coventry City on 24 January, only people who had bought before 14 December can buy.",
+        "es": "Lo que queda tras el sorteo de socios sale a venta general. Lee la letra pequeña: para el Coventry City del 24 de enero solo puede comprar quien ya hubiera comprado antes del 14 de diciembre."
+      },
+      "source_url": "https://www.safc.com/news/2026/december/15/ticket-information--coventry-city/"
+    },
+    {
+      "name": "AFC Bournemouth",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "group": "history",
+      "cost": null,
+      "rule": {
+        "en": "Sold by home points, and the bar drops in steps. The last release still needs at least one point.",
+        "es": "Se vende por puntos de partidos en casa y el mínimo va bajando. La última tanda exige al menos un punto."
+      },
+      "source_url": "https://www.afcb.co.uk/tickets/important-supporter-information/home-tickets"
+    },
+    {
+      "name": "Coventry City",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "group": "history",
+      "cost": null,
+      "rule": {
+        "en": "Members first, then past buyers. A past buyer can later add new supporters to the booking.",
+        "es": "Primero socios y luego antiguos compradores. Más tarde, un antiguo comprador puede añadir a aficionados nuevos."
+      },
+      "source_url": "https://www.ccfc.co.uk/news/2026/november/17/aston-villa--chelsea---brentford--h--fixtures--ticket-details-revealed/"
+    },
+    {
+      "name": "Hull City",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "group": "history",
+      "cost": {
+        "en": "Membership from £30 a month",
+        "es": "Socio: desde 30 £ al mes"
+      },
+      "rule": {
+        "en": "Only members and people who bought a recent Hull City ticket. That was the rule for Arsenal and Brighton.",
+        "es": "Solo socios y quien haya comprado hace poco una entrada del Hull City. Esa fue la norma ante Arsenal y Brighton."
+      },
+      "source_url": "https://www.wearehullcity.co.uk/news/2026/december/14/ticket-details-arsenal-h-26-27/"
+    },
+    {
+      "name": "Arsenal",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "group": "members",
+      "cost": {
+        "en": "£38 a season",
+        "es": "38 £ por temporada"
+      },
+      "rule": {
+        "en": "Members' ballot, usually four to six weeks before each league game.",
+        "es": "Sorteo entre socios, normalmente de cuatro a seis semanas antes de cada partido de liga."
+      },
+      "source_url": "https://help.arsenal.com/support/solutions/articles/101000579615-membership-overview",
+      "club_id": "arsenal",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "Brentford",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "group": "members",
+      "cost": {
+        "en": "£45 a season, £35 until 24 December",
+        "es": "45 £ por temporada, 35 £ hasta el 24 de diciembre"
+      },
+      "rule": {
+        "en": "Members only. Category B games need no loyalty points, so a new member can buy.",
+        "es": "Solo socios. Los partidos de categoría B no piden puntos, así que un socio nuevo puede comprar."
+      },
+      "source_url": "https://www.brentfordfc.com/en/ticketing-guide"
+    },
+    {
+      "name": "Chelsea",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "group": "members",
+      "cost": {
+        "en": "From £45 a season",
+        "es": "Desde 45 £ por temporada"
+      },
+      "rule": {
+        "en": "The club says Premier League tickets are sold only to members.",
+        "es": "El club dice que las entradas de Premier solo se venden a socios."
+      },
+      "source_url": "https://www.chelseafc.com/en/tickets/mens-tickets",
+      "club_id": "chelsea"
+    },
+    {
+      "name": "Crystal Palace",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "group": "members",
+      "cost": {
+        "en": "From £25 a season",
+        "es": "Desde 25 £ por temporada"
+      },
+      "rule": {
+        "en": "Every buyer needs a season ticket or a membership.",
+        "es": "Todo comprador necesita abono o ser socio."
+      },
+      "source_url": "https://www.cpfc.co.uk/tickets/tickets-on-sale-dates/"
+    },
+    {
+      "name": "Everton",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "group": "members",
+      "cost": {
+        "en": "From £35 a season",
+        "es": "Desde 35 £ por temporada"
+      },
+      "rule": {
+        "en": "Ballot for Forever Blue+ members, then any seats left go to Forever Blue members.",
+        "es": "Sorteo para socios Forever Blue+ y, si quedan asientos, venta a los Forever Blue."
+      },
+      "source_url": "https://www.evertonfc.com/tickets/on-sale-dates"
+    },
+    {
+      "name": "Leeds United",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "group": "members",
+      "cost": {
+        "en": "£50 a season",
+        "es": "50 £ por temporada"
+      },
+      "rule": {
+        "en": "Sold in phases to My Leeds members, with a ballot for everyone who missed out earlier.",
+        "es": "Se vende por fases a socios My Leeds, con un sorteo para quien no la consiguió antes."
+      },
+      "source_url": "https://www.leedsunited.com/en/news/2026-27-home-ticket-policy-update",
+      "club_id": "leeds-united"
+    },
+    {
+      "name": "Liverpool",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "group": "members",
+      "cost": {
+        "en": "From £10 a season",
+        "es": "Desde 10 £ por temporada"
+      },
+      "rule": {
+        "en": "Most seats go to All Red members in July and November sales. Later sales open one to two weeks before each game, plus ballots for local fans.",
+        "es": "La mayoría se vende a socios All Red en julio y noviembre. Hay otras ventas una o dos semanas antes de cada partido, y sorteos para aficionados locales."
+      },
+      "source_url": "https://www.liverpoolfc.com/tickets/mens-ticket-info/home-tickets",
+      "club_id": "liverpool"
+    },
+    {
+      "name": "Newcastle United",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "group": "members",
+      "cost": null,
+      "rule": {
+        "en": "Mags members' ballot, then a members' sale a few days later.",
+        "es": "Sorteo para socios Mags y, unos días después, venta a socios."
+      },
+      "source_url": "https://www.newcastleunited.com/en/tickets/ticket-information/on-sale-dates",
+      "club_id": "newcastle-united"
+    },
+    {
+      "name": "Nottingham Forest",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+      "group": "members",
+      "cost": {
+        "en": "£45 a season, UK or overseas",
+        "es": "45 £ por temporada, desde Reino Unido o el extranjero"
+      },
+      "rule": {
+        "en": "League games go on sale to members about four weeks before. Overseas members get a small extra allocation.",
+        "es": "La liga sale a la venta para socios unas cuatro semanas antes. Los socios del extranjero tienen un pequeño cupo extra."
+      },
+      "source_url": "https://www.nottinghamforest.co.uk/tickets/2026-27-ticketing"
+    },
+    {
+      "name": "Tottenham Hotspur",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "group": "members",
+      "cost": {
+        "en": "£45 a year",
+        "es": "45 £ al año"
+      },
+      "rule": {
+        "en": "Members' sale, then the club's Ticket Exchange for members.",
+        "es": "Venta a socios y después el Ticket Exchange del club, también para socios."
+      },
+      "source_url": "https://www.tottenhamhotspur.com/tickets/mens-home-tickets/",
+      "club_id": "tottenham-hotspur"
+    }
+  ],
+  "faq": [
+    {
+      "question": {
+        "en": "Can you buy Premier League tickets without a membership?",
+        "es": "¿Se pueden comprar entradas de la Premier League sin ser socio?"
+      },
+      "answer": {
+        "en": "Sometimes. In 2026/27 Aston Villa, Brighton, Fulham, Ipswich Town and Sunderland have put some home games on general sale. Ten other clubs we checked sell league tickets to members only.",
+        "es": "A veces. En 2026/27, Aston Villa, Brighton, Fulham, Ipswich Town y Sunderland han sacado algunos partidos en casa a venta general. Otros diez clubes que hemos revisado solo venden la liga a socios."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the cheapest Premier League membership?",
+        "es": "¿Cuál es la membresía más barata de la Premier?"
+      },
+      "answer": {
+        "en": "Of the prices we read, Liverpool's All Red Light starts at £10 a season, but new members mostly depend on ballots. Crystal Palace is next at £25 and lets members buy tickets directly, subject to availability.",
+        "es": "De los precios que hemos leído, la All Red Light del Liverpool empieza en 10 £ por temporada, pero un socio nuevo depende sobre todo de sorteos. Después va el Crystal Palace, con 25 £, que permite comprar directamente si quedan entradas."
+      }
+    },
+    {
+      "question": {
+        "en": "Does a membership guarantee a ticket?",
+        "es": "¿Ser socio garantiza una entrada?"
+      },
+      "answer": {
+        "en": "No. A membership lets you enter a sale or a ballot. Each person in your group normally needs their own, so add that cost before you book travel.",
+        "es": "No. Ser socio te deja entrar en una venta o un sorteo. Normalmente cada persona del grupo necesita la suya, así que suma ese coste antes de reservar el viaje."
+      }
+    },
+    {
+      "question": {
+        "en": "Does general sale mean anyone can buy?",
+        "es": "¿Venta general significa que puede comprar cualquiera?"
+      },
+      "answer": {
+        "en": "Not always. Sunderland's general sale for Coventry City on 24 January is limited to people who had already bought a ticket. Fulham and other clubs can also restrict buyers by area. Check the match page before you book.",
+        "es": "No siempre. La venta general del Sunderland - Coventry City del 24 de enero se limita a quien ya hubiera comprado una entrada. El Fulham y otros clubes también pueden limitar por zona. Mira la página del partido antes de reservar."
+      }
+    }
+  ],
+  "not_checked": [
+    "Manchester City",
+    "Manchester United"
+  ]
+}

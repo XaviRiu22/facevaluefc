@@ -352,8 +352,8 @@
       "name": "Brentford",
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
       "cost": {
-        "en": "£35 a season",
-        "es": "35 £ por temporada"
+        "en": "£45 a season, £35 until 24 December",
+        "es": "45 £ por temporada, 35 £ hasta el 24 de diciembre"
       },
       "rule": {
         "en": "League games go to members. FA Cup v Hull City is on general sale.",

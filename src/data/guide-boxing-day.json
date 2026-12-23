@@ -76,7 +76,9 @@
         "es": "Solo socios: sorteo el 30 de noviembre y, si quedaban entradas, venta desde el 4 de diciembre."
       },
       "buy_url": "https://www.evertonfc.com/tickets/on-sale-dates",
-      "source_url": "https://www.evertonfc.com/tickets/on-sale-dates"
+      "source_url": "https://www.evertonfc.com/tickets/on-sale-dates",
+      "membership_price": "£35",
+      "membership_url": "https://www.evertonfc.com/foreverblue/membership/faqs"
     },
     {
       "date_iso": "2026-12-26T15:00:00Z",
@@ -284,7 +286,9 @@
         "es": "Solo socios: sorteo el 7 de diciembre y, si quedaban entradas, venta desde el 11 de diciembre."
       },
       "buy_url": "https://www.evertonfc.com/tickets/on-sale-dates",
-      "source_url": "https://www.evertonfc.com/tickets/on-sale-dates"
+      "source_url": "https://www.evertonfc.com/tickets/on-sale-dates",
+      "membership_price": "£35",
+      "membership_url": "https://www.evertonfc.com/foreverblue/membership/faqs"
     },
     {
       "date_iso": "2026-12-30T19:30:00Z",
@@ -397,6 +401,26 @@
       },
       "buy_url": "https://www.avfc.co.uk/news/2026/december/03/ticketing-liverpool-home-ticket-details-26-27/",
       "source_url": "https://www.avfc.co.uk/news/2026/december/03/ticketing-liverpool-home-ticket-details-26-27/"
+    },
+    {
+      "date_iso": "2026-12-30T20:15:00Z",
+      "home": "Ipswich Town",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "away": "Chelsea",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "venue": "Portman Road",
+      "city": "Ipswich",
+      "competition": "Premier League",
+      "status": "restricted",
+      "price": null,
+      "note": {
+        "en": "Members' ballot and sale, one ticket each. The club may lower the bar if seats are left.",
+        "es": "Sorteo y venta para socios, una entrada por persona. El club puede ampliar la venta si quedan asientos."
+      },
+      "buy_url": "https://www.itfc.co.uk/news/2026/november/18/ticket-details---chelsea--h-/",
+      "source_url": "https://www.itfc.co.uk/news/2026/november/18/ticket-details---chelsea--h-/",
+      "membership_price": "£40.99",
+      "membership_url": "https://www.itfc.co.uk/news/2026/july/10/memberships-launched-for-26-27/"
     }
   ],
   "travel": [
@@ -469,6 +493,16 @@
     },
     {
       "question": {
+        "en": "What time are the Boxing Day 2026 Premier League games?",
+        "es": "¿A qué hora son los partidos de Premier del Boxing Day de 2026?"
+      },
+      "answer": {
+        "en": "On Saturday 26 December: Aston Villa v Leeds United at 12:30 GMT, then Everton v Sunderland, Fulham v Brighton, Ipswich v Brentford and Tottenham v Bournemouth at 15:00, Hull City v Liverpool at 17:30 and Newcastle v Manchester City at 20:00. New York is five hours behind.",
+        "es": "El sábado 26 de diciembre: Aston Villa - Leeds United a las 12:30 GMT; Everton - Sunderland, Fulham - Brighton, Ipswich - Brentford y Tottenham - Bournemouth a las 15:00; Hull City - Liverpool a las 17:30 y Newcastle - Manchester City a las 20:00. En Nueva York son cinco horas menos."
+      }
+    },
+    {
+      "question": {
         "en": "Which Boxing Day matches are sold out?",
         "es": "¿Qué partidos del Boxing Day están agotados?"
       },
@@ -500,8 +534,7 @@
   ],
   "not_checked": [
     "Manchester United",
-    "Rangers",
-    "Ipswich Town v Chelsea"
+    "Rangers"
   ],
   "resale": {
     "text": {

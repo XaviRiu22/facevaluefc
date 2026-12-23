@@ -65,6 +65,16 @@ const boxingMatches = boxing.matches
   .join("\n");
 const boxingFaq = boxing.faq.map((item) => `**${item.question.en}** ${item.answer.en}`).join("\n\n");
 
+const premier = JSON.parse(readFileSync(join(root, "src/data/guide-premier-league.json"), "utf8"));
+const premierGroups = { general: "Some games reach general sale", history: "Members or past buyers", members: "Members only" };
+const premierClubs = premier.clubs
+  .map(
+    (club) =>
+      `- ${club.name}: ${premierGroups[club.group]}. ${club.cost ? `${club.cost.en}. ` : ""}${club.rule.en} Source: ${club.source_url}`,
+  )
+  .join("\n");
+const premierFaq = premier.faq.map((item) => `**${item.question.en}** ${item.answer.en}`).join("\n\n");
+
 const text = `# FaceValueFC
 
 > FaceValueFC is the independent guide to official football tickets and face-value prices. It is not EA Sports FC, FIFA, or Ultimate Team. FaceValueFC does not sell tickets and does not link to touts or unauthorised resale.
@@ -82,7 +92,16 @@ FaceValueFC (also written FaceValue FC) publishes face-value price ranges (marke
 - [Fixtures](https://facevaluefc.com/fixtures/): Verified upcoming home fixtures with tourist ticket-access verdicts.
 - [Clubs](https://facevaluefc.com/clubs/): Directory of all 29 clubs, stadiums, and tourist difficulty.
 - [Trip Finder](https://facevaluefc.com/trip-finder/): Filter remaining verified fixtures by date range, league, country, and best general-sale odds.
+- [About](https://facevaluefc.com/about/): Who we are, how prices are checked and how the site makes money.
 - [Scam Check](https://facevaluefc.com/scam-check/): Interactive checker for official portals, authorized partners, and unauthorized resale.
+
+## Guide: Premier League tickets without a membership, 2026/27
+
+https://facevaluefc.com/guides/${premier.slug}/ (checked on official club sites on ${premier.checked}; not checked: ${premier.not_checked.join(", ")})
+
+${premierFaq}
+
+${premierClubs}
 
 ## Guide: Boxing Day football tickets, 26 to 30 December 2026
 

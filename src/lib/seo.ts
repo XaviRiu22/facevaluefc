@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { site } from "@/lib/site";
 
 export const ogImage = {
@@ -11,6 +12,28 @@ export function canonicalUrl(path = "/"): string {
   if (!path || path === "/") return `${site.url}/`;
   const withSlash = path.startsWith("/") ? path : `/${path}`;
   return `${site.url}${withSlash.endsWith("/") ? withSlash : `${withSlash}/`}`;
+}
+
+/** Full page metadata. The title is used as is, without the site-name suffix, so it fits in search results. */
+export function pageMetadata({
+  path,
+  title,
+  description,
+  type = "website",
+}: {
+  path: string;
+  title: string;
+  description: string;
+  type?: "website" | "article";
+}): Metadata {
+  const url = canonicalUrl(path);
+  return {
+    title: { absolute: title },
+    description,
+    alternates: { canonical: url },
+    openGraph: { type, siteName: site.name, url, title, description, images: [ogImage] },
+    twitter: { card: "summary_large_image", title, description, images: [ogImage.url] },
+  };
 }
 
 export function clampMetaDescription(text: string, max = 155): string {
@@ -45,6 +68,6 @@ export function clubMetaDescription(club: {
   city: string;
 }): string {
   return clampMetaDescription(
-    `Official ${club.name} face-value tickets in ${club.city}: sale window, membership, ID checks, and upcoming home fixtures.`,
+    `How to buy official ${club.name} tickets at ${club.stadium}: prices, sale dates, membership rules, ID checks and upcoming home games.`,
   );
 }
