@@ -1,14 +1,13 @@
-import type { Metadata } from "next";
 import { ScamCheckPage } from "@/components/ScamCheckPage";
 import { JsonLd } from "@/components/JsonLd";
-import { forumIntents } from "@/lib/media";
-import { canonicalUrl } from "@/lib/seo";
+import { scamFaq } from "@/lib/scamFaq";
+import { canonicalUrl, pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Scam Check",
-  description: "Paste a ticket website or seller scenario and get an instant official, partner, or high-risk verdict.",
-  alternates: { canonical: canonicalUrl("/scam-check/") },
-};
+export const metadata = pageMetadata({
+  path: "/scam-check/",
+  title: "Is This Football Ticket Site Legit? Free Scam Check",
+  description: "Paste a ticket website or describe the seller. See at once if it is an official club site, an authorised partner or a high-risk reseller.",
+});
 
 export default function Page() {
   return (
@@ -26,10 +25,10 @@ export default function Page() {
           {
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            mainEntity: forumIntents.map((intent) => ({
+            mainEntity: scamFaq.map((item) => ({
               "@type": "Question",
-              name: intent.query_pattern_en,
-              acceptedAnswer: { "@type": "Answer", text: intent.real_user_pain },
+              name: item.question.en,
+              acceptedAnswer: { "@type": "Answer", text: item.answer.en },
             })),
           },
         ]}

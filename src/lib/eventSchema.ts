@@ -26,7 +26,8 @@ function officialOffers(club: Club, fixture: Fixture): Record<string, unknown> |
     priceCurrency: priceCurrency(club),
     lowPrice: range.lowPrice,
     highPrice: range.highPrice,
-    availability: fixture.sold_out ? "https://schema.org/SoldOut" : "https://schema.org/InStock",
+    // Live stock is unknown, so only a confirmed sell-out is stated.
+    ...(fixture.sold_out ? { availability: "https://schema.org/SoldOut" } : {}),
   };
 }
 

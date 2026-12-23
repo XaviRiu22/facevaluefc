@@ -5,6 +5,7 @@ import { useLanguage } from "@/components/LanguageProvider";
 import { p1TravelHubLink } from "@/config/affiliates";
 import { forumPain } from "@/lib/i18n";
 import { forumIntents } from "@/lib/media";
+import { scamFaq } from "@/lib/scamFaq";
 
 export function ScamCheckPage() {
   const { locale, copy } = useLanguage();
@@ -75,6 +76,23 @@ export function ScamCheckPage() {
             <h3>{copy.toutBox}</h3>
             <p>{copy.toutBoxBody}</p>
           </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>{copy.scamFaqTitle}</h2>
+        <div className="compare-grid">
+          {scamFaq.map((item) => (
+            <article key={item.question.en}>
+              <h3>{item.question[locale]}</h3>
+              <p>
+                {item.answer[locale]}{" "}
+                <a href={item.source_url} target="_blank" rel="noopener noreferrer">
+                  {copy.sourceLabel}
+                </a>
+              </p>
+            </article>
+          ))}
         </div>
       </section>
     </main>

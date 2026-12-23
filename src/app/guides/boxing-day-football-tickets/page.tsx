@@ -1,20 +1,19 @@
-import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
 import { BoxingDayGuidePage } from "@/components/BoxingDayGuidePage";
 import { boxingDayGuide, boxingDayGuidePath, boxingDayGuideTitle } from "@/lib/boxingDayGuide";
-import { canonicalUrl, ogImage } from "@/lib/seo";
+import { canonicalUrl, pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 const url = canonicalUrl(boxingDayGuidePath);
 const description =
   "Which matches from 26 to 30 December 2026 are on general sale, members only or sold out, with official prices, club links and Boxing Day trains.";
 
-export const metadata: Metadata = {
-  title: boxingDayGuideTitle,
+export const metadata = pageMetadata({
+  path: boxingDayGuidePath,
+  title: "Boxing Day Football Tickets 2026: What Is on Sale",
   description,
-  alternates: { canonical: url },
-  openGraph: { type: "article", url, title: boxingDayGuideTitle, description, images: [ogImage] },
-};
+  type: "article",
+});
 
 export default function Page() {
   return (
@@ -39,7 +38,7 @@ export default function Page() {
             image: `${site.url}/stadiums/west-ham-1280.webp`,
             datePublished: boxingDayGuide.checked,
             dateModified: boxingDayGuide.checked,
-            author: { "@type": "Organization", name: site.name, url: canonicalUrl("/") },
+            author: { "@type": "Organization", name: site.name, url: canonicalUrl("/about/") },
             publisher: { "@type": "Organization", name: site.name, url: canonicalUrl("/") },
             citation: [
               ...new Set([...boxingDayGuide.matches, ...boxingDayGuide.travel].map((item) => item.source_url)),

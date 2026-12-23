@@ -1,14 +1,13 @@
-import type { Metadata } from "next";
 import { TripFinderPage } from "@/components/TripFinderPage";
 import { JsonLd } from "@/components/JsonLd";
 import { upcomingFixtures } from "@/lib/media";
-import { canonicalUrl } from "@/lib/seo";
+import { canonicalUrl, pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Trip Finder",
-  description: `Filter ${upcomingFixtures.length} real fixtures by date range, league, country, and best general-sale odds, then check the legal ticket route.`,
-  alternates: { canonical: canonicalUrl("/trip-finder/") },
-};
+export const metadata = pageMetadata({
+  path: "/trip-finder/",
+  title: "Football Trip Finder: Matches by City and Travel Dates",
+  description: `Search ${upcomingFixtures.length} real European football fixtures by travel dates, city, league and chance of general sale, then see the official ticket route.`,
+});
 
 export default function Page() {
   return (

@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { clubs, clubsDataset } from "@/lib/clubs";
 import { boxingDayGuide, boxingDayGuidePath } from "@/lib/boxingDayGuide";
 import { londonGuide, londonGuidePath } from "@/lib/londonGuide";
+import { premierLeagueGuide, premierLeagueGuidePath } from "@/lib/premierLeagueGuide";
 import { canonicalUrl } from "@/lib/seo";
 
 export const dynamic = "force-static";
@@ -26,6 +27,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 0.9,
     },
+    {
+      url: canonicalUrl(premierLeagueGuidePath),
+      lastModified: new Date(`${premierLeagueGuide.checked}T00:00:00Z`),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    { url: canonicalUrl("/about/"), lastModified: new Date(`${premierLeagueGuide.checked}T00:00:00Z`), changeFrequency: "yearly", priority: 0.4 },
     ...clubs.map((club) => ({
       url: canonicalUrl(`/clubs/${club.id}/`),
       lastModified: new Date(`${club.last_verified}T00:00:00Z`),

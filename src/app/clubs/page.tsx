@@ -1,15 +1,13 @@
-import type { Metadata } from "next";
-import { Suspense } from "react";
 import { ClubsPage } from "@/components/ClubsPage";
 import { JsonLd } from "@/components/JsonLd";
 import { clubs } from "@/lib/clubs";
-import { canonicalUrl } from "@/lib/seo";
+import { canonicalUrl, pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Clubs and stadiums",
-  description: "Stadium photos, crests, and tourist ticket difficulty for 29 top European clubs.",
-  alternates: { canonical: canonicalUrl("/clubs/") },
-};
+export const metadata = pageMetadata({
+  path: "/clubs/",
+  title: "Football Club Ticket Guides: 29 European Clubs",
+  description: "How to buy official tickets at 29 European clubs, from Real Madrid to Arsenal: prices, sale dates, membership rules and how hard it is for visitors.",
+});
 
 export default function Page() {
   return (
@@ -38,9 +36,7 @@ export default function Page() {
           },
         ]}
       />
-      <Suspense>
-        <ClubsPage />
-      </Suspense>
+      <ClubsPage />
     </>
   );
 }
