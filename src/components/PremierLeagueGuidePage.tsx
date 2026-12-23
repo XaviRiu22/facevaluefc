@@ -2,9 +2,11 @@
 
 import Link from "@/components/LocaleLink";
 import { PhotoCredit } from "@/components/PhotoCredit";
+import { Fragment } from "react";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
-import { formatVerifiedDate } from "@/lib/clubs";
+import { p1TravelClubLink } from "@/config/affiliates";
+import { formatVerifiedDate, getClub } from "@/lib/clubs";
 import { getClubMedia } from "@/lib/media";
 import { premierLeagueGuide, type PremierLeagueAccess } from "@/lib/premierLeagueGuide";
 import type { Locale } from "@/lib/types";
@@ -14,7 +16,7 @@ const text = {
     kicker: "Season 2026/27",
     title: "Premier League tickets without a membership",
     answer:
-      "Yes, at some clubs. Aston Villa, Brighton, Fulham, Ipswich Town and Sunderland have put some home games on general sale this season. Ten of the 18 clubs we checked sell league tickets to members only, and three also accept past buyers.",
+      "Yes, at some clubs. Nottingham Forest, Fulham, Brighton, Sunderland, Aston Villa, Ipswich Town and Everton have put at least one home game on general sale this season. On 23 December, Forest had two January games open to everyone.",
     checked: "Checked on official club sites on",
     checkedShort: "Checked",
     general: "Sometimes open to everyone",
@@ -22,11 +24,14 @@ const text = {
     history: "Members or past buyers",
     historyLead: "Hard for a first visit: you need a membership, or an earlier ticket from the club.",
     members: "Members only",
-    membersLead: "Joining lets you try for a ticket. It does not guarantee one.",
+    membersLead: "We found no general sale for league games here. Joining lets you try for a ticket, but does not guarantee one.",
     noCost: "Membership price not confirmed",
     source: "Source",
     guide: "Ticket guide",
-    missing: "We could not open the ticket pages of",
+    hospitality: "Official hospitality",
+    disclosure:
+      "Hospitality links go to P1 Travel, an authorised seller. We may earn a commission if you book, at no extra cost to you.",
+    missing: "We could not open these ticket pages. Check them yourself:",
     faq: "Quick questions",
     method: "How we checked this",
     methodText:
@@ -39,7 +44,7 @@ const text = {
     kicker: "Temporada 2026/27",
     title: "Entradas de la Premier League sin ser socio",
     answer:
-      "Sí, en algunos clubes. Aston Villa, Brighton, Fulham, Ipswich Town y Sunderland han sacado algunos partidos en casa a venta general esta temporada. Diez de los 18 clubes revisados solo venden la liga a socios, y tres aceptan también a antiguos compradores.",
+      "Sí, en algunos clubes. Nottingham Forest, Fulham, Brighton, Sunderland, Aston Villa, Ipswich Town y Everton han sacado al menos un partido en casa a venta general esta temporada. El 23 de diciembre, el Forest tenía dos partidos de enero abiertos a todos.",
     checked: "Comprobado en las webs oficiales de los clubes el",
     checkedShort: "Comprobado el",
     general: "A veces, abierto a todos",
@@ -47,11 +52,14 @@ const text = {
     history: "Socios o antiguos compradores",
     historyLead: "Difícil en una primera visita: hay que ser socio o haber comprado antes en el club.",
     members: "Solo socios",
-    membersLead: "Hacerte socio te deja intentarlo. No garantiza una entrada.",
+    membersLead: "No hemos encontrado venta general de liga en estos clubes. Hacerte socio te deja intentarlo, pero no garantiza una entrada.",
     noCost: "Precio de socio sin confirmar",
     source: "Fuente",
     guide: "Guía de entradas",
-    missing: "No hemos podido abrir las páginas de entradas de",
+    hospitality: "Hospitalidad oficial",
+    disclosure:
+      "Los enlaces de hospitalidad llevan a P1 Travel, vendedor autorizado. Podemos cobrar una comisión si reservas, sin coste extra para ti.",
+    missing: "No hemos podido abrir estas páginas de entradas. Míralas tú:",
     faq: "Preguntas rápidas",
     method: "Cómo lo hemos comprobado",
     methodText:
@@ -92,38 +100,60 @@ export function PremierLeagueGuidePage() {
             <ul className="london-members">
               {premierLeagueGuide.clubs
                 .filter((club) => club.group === group)
-                .map((club) => (
-                  <li key={club.name}>
-                    <SafeImage src={club.crest} alt="" kind="crest" className="crest-lg" width={48} height={48} />
-                    <div>
-                      <h3>{club.name}</h3>
-                      <p className="london-cost">{club.cost ? club.cost[locale] : c.noCost}</p>
-                      <p>{club.rule[locale]}</p>
-                      <p className="london-links">
-                        <a href={club.source_url} target="_blank" rel="noopener noreferrer">
-                          {c.source}
-                          <span className="sr-only">: {club.name}</span>
-                        </a>
-                        {club.club_id ? (
-                          <Link href={`/clubs/${club.club_id}`}>
-                            {c.guide}
+                .map((club) => {
+                  const guide = club.club_id ? getClub(club.club_id) : undefined;
+                  const hospitality = guide
+                    ? p1TravelClubLink(guide, locale, `guide_premier_league_${guide.id}`)
+                    : null;
+                  return (
+                    <li key={club.name}>
+                      <SafeImage src={club.crest} alt="" kind="crest" className="crest-lg" width={48} height={48} />
+                      <div>
+                        <h3>{club.name}</h3>
+                        <p className="london-cost">{club.cost ? club.cost[locale] : c.noCost}</p>
+                        <p>{club.rule[locale]}</p>
+                        <p className="london-links">
+                          <a href={club.source_url} target="_blank" rel="noopener noreferrer">
+                            {c.source}
                             <span className="sr-only">: {club.name}</span>
-                          </Link>
-                        ) : null}
-                      </p>
-                      {club.checked ? (
-                        <p>
-                          {c.checkedShort} {formatVerifiedDate(club.checked, locale)}
+                          </a>
+                          {club.club_id ? (
+                            <Link href={`/clubs/${club.club_id}`}>
+                              {c.guide}
+                              <span className="sr-only">: {club.name}</span>
+                            </Link>
+                          ) : null}
+                          {hospitality ? (
+                            <a href={hospitality} target="_blank" rel="sponsored noopener noreferrer">
+                              {c.hospitality}
+                              <span className="sr-only">: {club.name}</span>
+                            </a>
+                          ) : null}
                         </p>
-                      ) : null}
-                    </div>
-                  </li>
-                ))}
+                        {club.checked ? (
+                          <p>
+                            {c.checkedShort} {formatVerifiedDate(club.checked, locale)}
+                          </p>
+                        ) : null}
+                      </div>
+                    </li>
+                  );
+                })}
             </ul>
           </section>
         ))}
+        <p className="fine-print affiliate-line">{c.disclosure}</p>
         <p className="fine-print">
-          {c.missing} {premierLeagueGuide.not_checked.join(", ")}.
+          {c.missing}{" "}
+          {premierLeagueGuide.not_checked.map((club, index) => (
+            <Fragment key={club.name}>
+              {index > 0 ? ", " : null}
+              <a href={club.url} target="_blank" rel="noopener noreferrer">
+                {club.name}
+              </a>
+            </Fragment>
+          ))}
+          .
         </p>
 
         <section aria-labelledby="pl-faq">

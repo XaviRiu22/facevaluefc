@@ -3,33 +3,18 @@
   "checked": "2026-12-23",
   "clubs": [
     {
-      "name": "Aston Villa",
-      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "name": "Nottingham Forest",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
       "group": "general",
       "cost": {
-        "en": "Membership £50 a year",
-        "es": "Socio: 50 £ al año"
+        "en": "Membership £45 a season",
+        "es": "Socio: 45 £ por temporada"
       },
       "rule": {
-        "en": "Members buy first. Some games then list a general sale, such as Crystal Palace on 23 November.",
-        "es": "Primero compran los socios. Algunos partidos abren después venta general, como el del Crystal Palace el 23 de noviembre."
+        "en": "Members buy first, but several games have opened to everyone. Fulham on 2 January and Hull City on 5 January went on general sale on 22 December, with adult prices from £50.",
+        "es": "Primero compran los socios, pero varios partidos se han abierto a todos. Fulham (2 de enero) y Hull City (5 de enero) salieron a venta general el 22 de diciembre, desde 50 £ por adulto."
       },
-      "source_url": "https://www.avfc.co.uk/news/2026/november/06/ticketing-crystal-palace-home-ticket-details-26-27/",
-      "club_id": "aston-villa"
-    },
-    {
-      "name": "Brighton & Hove Albion",
-      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-      "group": "general",
-      "cost": {
-        "en": "Membership £42 a season",
-        "es": "Socio: 42 £ por temporada"
-      },
-      "rule": {
-        "en": "Members buy first. The December games against Everton and Ipswich Town went on general sale a week later.",
-        "es": "Primero compran los socios. Los partidos de diciembre ante Everton e Ipswich Town salieron a venta general una semana después."
-      },
-      "source_url": "https://www.brightonandhovealbion.com/media-article/on-sale-dates-for-everton-and-ipswich-town-games"
+      "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/22/fulham-h-and-hull-city-h-tickets-on-general-sale/"
     },
     {
       "name": "Fulham",
@@ -46,6 +31,46 @@
       "source_url": "https://www.fulhamfc.com/news/2026/december/14/brighton-hove-albion-emirates-fa-cup-tickets/"
     },
     {
+      "name": "Brighton & Hove Albion",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "group": "general",
+      "cost": {
+        "en": "Membership £42 a season",
+        "es": "Socio: 42 £ por temporada"
+      },
+      "rule": {
+        "en": "Members buy first. The December games against Everton and Ipswich Town went on general sale a week later.",
+        "es": "Primero compran los socios. Los partidos de diciembre ante Everton e Ipswich Town salieron a venta general una semana después."
+      },
+      "source_url": "https://www.brightonandhovealbion.com/media-article/on-sale-dates-for-everton-and-ipswich-town-games"
+    },
+    {
+      "name": "Sunderland",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "group": "general",
+      "cost": null,
+      "rule": {
+        "en": "Seats left after the members' ballot go on general sale. Read the small print: for Coventry City on 24 January, only people who had bought before 14 December can buy.",
+        "es": "Lo que queda tras el sorteo de socios sale a venta general. Lee la letra pequeña: para el Coventry City del 24 de enero solo puede comprar quien ya hubiera comprado antes del 14 de diciembre."
+      },
+      "source_url": "https://www.safc.com/news/2026/december/15/ticket-information--coventry-city/"
+    },
+    {
+      "name": "Aston Villa",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "group": "general",
+      "cost": {
+        "en": "Membership £50 a year",
+        "es": "Socio: 50 £ al año"
+      },
+      "rule": {
+        "en": "Members buy first. Some games then list a general sale, such as Crystal Palace on 23 November.",
+        "es": "Primero compran los socios. Algunos partidos abren después venta general, como el del Crystal Palace el 23 de noviembre."
+      },
+      "source_url": "https://www.avfc.co.uk/news/2026/november/06/ticketing-crystal-palace-home-ticket-details-26-27/",
+      "club_id": "aston-villa"
+    },
+    {
       "name": "Ipswich Town",
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
       "group": "general",
@@ -60,15 +85,18 @@
       "source_url": "https://www.itfc.co.uk/news/2026/july/10/memberships-launched-for-26-27/"
     },
     {
-      "name": "Sunderland",
-      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "name": "Everton",
+      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
       "group": "general",
-      "cost": null,
-      "rule": {
-        "en": "Seats left after the members' ballot go on general sale. Read the small print: for Coventry City on 24 January, only people who had bought before 14 December can buy.",
-        "es": "Lo que queda tras el sorteo de socios sale a venta general. Lee la letra pequeña: para el Coventry City del 24 de enero solo puede comprar quien ya hubiera comprado antes del 14 de diciembre."
+      "cost": {
+        "en": "Membership from £35 a season",
+        "es": "Socio: desde 35 £ por temporada"
       },
-      "source_url": "https://www.safc.com/news/2026/december/15/ticket-information--coventry-city/"
+      "rule": {
+        "en": "Rare. Tickets normally go to members, but extra seats for Fulham on 6 December went on general sale at £62 for adults.",
+        "es": "Poco habitual. Normalmente se vende a socios, pero para el Fulham del 6 de diciembre salieron asientos extra a venta general, a 62 £ por adulto."
+      },
+      "source_url": "https://www.evertonfc.com/news/2026/december/03/Additional-Tickets-Available-For-Everton-v-Fulham/"
     },
     {
       "name": "AFC Bournemouth",
@@ -166,20 +194,6 @@
       "source_url": "https://www.cpfc.co.uk/tickets/tickets-on-sale-dates/"
     },
     {
-      "name": "Everton",
-      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-      "group": "members",
-      "cost": {
-        "en": "From £35 a season",
-        "es": "Desde 35 £ por temporada"
-      },
-      "rule": {
-        "en": "Ballot for Forever Blue+ members, then any seats left go to Forever Blue members.",
-        "es": "Sorteo para socios Forever Blue+ y, si quedan asientos, venta a los Forever Blue."
-      },
-      "source_url": "https://www.evertonfc.com/tickets/on-sale-dates"
-    },
-    {
       "name": "Leeds United",
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
       "group": "members",
@@ -222,20 +236,6 @@
       "club_id": "newcastle-united"
     },
     {
-      "name": "Nottingham Forest",
-      "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-      "group": "members",
-      "cost": {
-        "en": "£45 a season, UK or overseas",
-        "es": "45 £ por temporada, desde Reino Unido o el extranjero"
-      },
-      "rule": {
-        "en": "League games go on sale to members about four weeks before. Overseas members get a small extra allocation.",
-        "es": "La liga sale a la venta para socios unas cuatro semanas antes. Los socios del extranjero tienen un pequeño cupo extra."
-      },
-      "source_url": "https://www.nottinghamforest.co.uk/tickets/2026-27-ticketing"
-    },
-    {
       "name": "Tottenham Hotspur",
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
       "group": "members",
@@ -258,8 +258,28 @@
         "es": "¿Se pueden comprar entradas de la Premier League sin ser socio?"
       },
       "answer": {
-        "en": "Sometimes. In 2026/27 Aston Villa, Brighton, Fulham, Ipswich Town and Sunderland have put some home games on general sale. Ten other clubs we checked sell league tickets to members only.",
-        "es": "A veces. En 2026/27, Aston Villa, Brighton, Fulham, Ipswich Town y Sunderland han sacado algunos partidos en casa a venta general. Otros diez clubes que hemos revisado solo venden la liga a socios."
+        "en": "Sometimes. In 2026/27 Nottingham Forest, Fulham, Brighton, Sunderland, Aston Villa, Ipswich Town and Everton have all put at least one home game on general sale. At eight other clubs we checked, we only found league sales for members.",
+        "es": "A veces. En 2026/27, Nottingham Forest, Fulham, Brighton, Sunderland, Aston Villa, Ipswich Town y Everton han sacado al menos un partido en casa a venta general. En otros ocho clubes revisados solo hemos encontrado ventas de liga para socios."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the easiest Premier League club for a visitor without a membership?",
+        "es": "¿Qué club de la Premier es más fácil para un visitante que no es socio?"
+      },
+      "answer": {
+        "en": "On 23 December, Nottingham Forest was the clearest option we found: Fulham on 2 January and Hull City on 5 January were on general sale. Availability changes, so check the club site before you book travel.",
+        "es": "El 23 de diciembre, el Nottingham Forest era la opción más clara que encontramos: Fulham (2 de enero) y Hull City (5 de enero) estaban en venta general. La disponibilidad cambia, así que mira la web del club antes de reservar el viaje."
+      }
+    },
+    {
+      "question": {
+        "en": "Can I get Arsenal tickets without being a member?",
+        "es": "¿Puedo conseguir entradas del Arsenal sin ser socio?"
+      },
+      "answer": {
+        "en": "Not a standard league ticket: those go to members by ballot. Official hospitality needs no membership, but costs more.",
+        "es": "Una entrada normal de liga, no: se sortean entre socios. La hospitalidad oficial no exige ser socio, pero cuesta más."
       }
     },
     {
@@ -294,7 +314,13 @@
     }
   ],
   "not_checked": [
-    "Manchester City",
-    "Manchester United"
+    {
+      "name": "Manchester City",
+      "url": "https://www.mancity.com/tickets/mens"
+    },
+    {
+      "name": "Manchester United",
+      "url": "https://www.manutd.com/en/tickets"
+    }
   ]
 }

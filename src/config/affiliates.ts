@@ -33,8 +33,8 @@ export const affiliateConfig = {
   },
   booking: {
     origin: "https://www.booking.com",
-    /** Placeholder — replace with the live Booking.com aid. */
-    aid: "FACEVALUEFC",
+    /** No Booking.com partner ID yet. Travelpayouts Drive can convert plain links once Booking.com is connected there. */
+    aid: undefined as string | undefined,
     tracking: {
       label: "facevaluefc-hotels",
     },
@@ -118,6 +118,11 @@ export function p1TravelClubDestination(club: Club, locale: Locale): string | nu
   if (!club.p1_travel_partner) return null;
   if (locale === "es" && club.p1_travel_url_es) return club.p1_travel_url_es;
   return club.p1_travel_url ?? null;
+}
+
+/** True when P1 Travel has a page for this exact match, not just for the club. */
+export function hasP1TravelEvent(fixture: Fixture): boolean {
+  return fixture.id in p1Events;
 }
 
 export function p1TravelFixtureDestination(fixture: Fixture, club: Club, locale: Locale): string | null {
