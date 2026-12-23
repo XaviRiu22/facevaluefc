@@ -83,6 +83,7 @@ FaceValueFC (also written FaceValue FC) publishes face-value price ranges (marke
 
 - Site: https://facevaluefc.com/
 - Contact: hello@facevaluefc.com
+- Spanish version: https://facevaluefc.com/es/ (same paths under /es/)
 - Dataset last reviewed: ${dataset.last_verified}, season ${dataset.season}
 - Social: https://x.com/facevaluefc · https://www.reddit.com/user/FaceValueFC/
 

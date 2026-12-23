@@ -37,4 +37,7 @@ export type LondonGuide = {
 
 export const londonGuide = guideData as LondonGuide;
 export const londonGuidePath = `/guides/${londonGuide.slug}`;
-export const londonGuideTitle = "Football in London in January 2027 without a membership";
+export const londonGuideTitle: Localized = {
+  en: "Football in London in January 2027 without a membership",
+  es: "Fútbol en Londres en enero de 2027 sin ser socio",
+};

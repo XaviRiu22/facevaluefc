@@ -158,7 +158,7 @@ img { max-width: 100%; display: block; }
 .site-nav a:hover,
 .site-nav a:focus-visible { color: var(--white); }
 .site-nav a:focus-visible,
-.lang-toggle button:focus-visible,
+.lang-toggle a:focus-visible,
 .lime-btn:focus-visible,
 .ghost-btn:focus-visible,
 .match-chip:focus-visible,
@@ -179,8 +179,8 @@ img { max-width: 100%; display: block; }
   outline-color: var(--ink);
 }
 .lang-toggle { display: flex; align-items: center; gap: 6px; font-weight: 600; color: #e2e8f0; }
-.lang-toggle button { border: 0; background: transparent; cursor: pointer; color: #cbd5e1; padding: 4px; }
-.lang-toggle button.is-active { color: var(--white); }
+.lang-toggle a { color: #cbd5e1; padding: 4px; text-decoration: none; }
+.lang-toggle a.is-active { color: var(--white); }
 
 .hero {
   position: relative;

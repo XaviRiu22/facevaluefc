@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import { AlertSignupForm } from "@/components/AlertSignupForm";
 import { ClubFaq } from "@/components/ClubFaq";
 import { FixtureExplorer } from "@/components/FixtureExplorer";

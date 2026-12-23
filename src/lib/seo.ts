@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import { localizedPath } from "@/lib/localePath";
 import { site } from "@/lib/site";
+import type { Locale } from "@/lib/types";
 
 export const ogImage = {
   url: "https://facevaluefc.com/og-image-v2.png",
@@ -14,24 +16,43 @@ export function canonicalUrl(path = "/"): string {
   return `${site.url}${withSlash.endsWith("/") ? withSlash : `${withSlash}/`}`;
 }
 
+export function localizedUrl(path: string, locale: Locale): string {
+  return canonicalUrl(localizedPath(path, locale));
+}
+
+/** Every language version of a page, for hreflang tags and the sitemap. */
+export function languageUrls(path: string): Record<string, string> {
+  return { en: localizedUrl(path, "en"), es: localizedUrl(path, "es"), "x-default": localizedUrl(path, "en") };
+}
+
 /** Full page metadata. The title is used as is, without the site-name suffix, so it fits in search results. */
 export function pageMetadata({
   path,
   title,
   description,
   type = "website",
+  locale = "en",
 }: {
   path: string;
   title: string;
   description: string;
   type?: "website" | "article";
+  locale?: Locale;
 }): Metadata {
-  const url = canonicalUrl(path);
+  const url = localizedUrl(path, locale);
   return {
     title: { absolute: title },
     description,
-    alternates: { canonical: url },
-    openGraph: { type, siteName: site.name, url, title, description, images: [ogImage] },
+    alternates: { canonical: url, languages: languageUrls(path) },
+    openGraph: {
+      type,
+      siteName: site.name,
+      locale: locale === "es" ? "es_ES" : "en_GB",
+      url,
+      title,
+      description,
+      images: [ogImage],
+    },
     twitter: { card: "summary_large_image", title, description, images: [ogImage.url] },
   };
 }
@@ -66,8 +87,9 @@ export function clubMetaDescription(club: {
   name: string;
   stadium: string;
   city: string;
-}): string {
+}, locale: Locale = "en"): string {
   return clampMetaDescription(
+    locale === "es" ? `Cómo comprar entradas oficiales de ${club.name} en ${club.stadium}: precios, fechas de venta, normas para socios, control de identidad y próximos partidos.` :
     `How to buy official ${club.name} tickets at ${club.stadium}: prices, sale dates, membership rules, ID checks and upcoming home games.`,
   );
 }
