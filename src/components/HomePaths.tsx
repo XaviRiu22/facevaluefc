@@ -72,6 +72,9 @@ export function HomePaths() {
                     {formatFixtureWhen(fixture, locale, club.country)} · {cityLabel(fixture.city, locale)}
                   </em>
                   {fixture.sold_out ? <span className="access-pill access-sold_out">{copy.soldOut}</span> : null}
+                  {fixture.members_only && !fixture.sold_out ? (
+                    <span className="access-pill access-member_window">{copy.membersExchangeOnly}</span>
+                  ) : null}
                 </span>
               </Link>
             );

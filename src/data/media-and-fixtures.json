@@ -455,7 +455,8 @@
       "city": "London",
       "stadium": "Tottenham Hotspur Stadium",
       "match_tier": "normal_league",
-      "face_value": "£38–£81"
+      "face_value": "£38–£81",
+      "members_only": true
     },
     {
       "id": "espn-401878302",

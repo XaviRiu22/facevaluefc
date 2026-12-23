@@ -274,7 +274,7 @@ img { max-width: 100%; display: block; }
 .next-club-grid { display: grid; gap: 12px; }
 .next-club-card {
   position: relative;
-  min-height: 168px;
+  min-height: 200px;
   border-radius: 18px;
   overflow: hidden;
   text-decoration: none;
@@ -1233,11 +1233,21 @@ img { max-width: 100%; display: block; }
 .london-guide .ghost-btn { display: inline-flex; }
 .london-match .ghost-btn { justify-content: center; }
 .london-guide .access-sold_out { background: #334155; }
+.boxing-guide .london-hero h1 { max-width: 24ch; font-size: clamp(1.7rem, 4.4vw, 3.1rem); }
+.boxing-guide .london-hero h1 span { color: var(--lime); }
+.boxing-guide .london-times { margin-top: 4px; color: #cbd5e1; }
+.boxing-plan-b { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px 28px; align-items: center; padding: 22px 24px; border-radius: 16px; background: #16223a; }
+.boxing-plan-b p { margin: 6px 0 0; color: #cbd5e1; }
+.boxing-plan-b .boxing-plan-b-price { margin: 0; color: var(--lime); font-size: clamp(3rem, 9vw, 5rem); font-weight: 900; font-stretch: 125%; line-height: 1; }
+.boxing-plan-b .boxing-plan-b-label { margin: 0 0 4px; color: #fff; font-weight: 700; }
+.boxing-resale-text { max-width: 68ch; margin: 8px 0; color: #cbd5e1; }
 
 @media (max-width: 859px) {
   .london-hero-copy { padding: 32px 0 24px; }
   .london-match { grid-template-columns: 52px minmax(0, 1fr); align-items: start; gap: 10px 14px; }
   .london-sale { grid-column: 2; }
+  .boxing-plan-b { grid-template-columns: minmax(0, 1fr); padding: 20px; }
+  .boxing-plan-b .lime-btn { justify-self: start; min-height: 44px; display: inline-flex; align-items: center; }
   .london-match .lime-btn, .london-match .ghost-btn { grid-column: 2; align-items: center; min-height: 44px; }
 }
 

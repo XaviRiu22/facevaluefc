@@ -15,6 +15,9 @@ export type BoxingDayMatch = {
   /** What the club said on the checked date. "restricted": members or past buyers only. */
   status: BoxingDayStatus;
   price: string | null;
+  /** Adult membership price, only when read on the club site. */
+  membership_price?: string;
+  membership_url?: string;
   club_id?: string;
   note: Localized;
   buy_url: string;
@@ -27,10 +30,11 @@ export type BoxingDayGuide = {
   matches: BoxingDayMatch[];
   travel: Array<{ place: Localized; text: Localized; source_url: string }>;
   faq: Array<{ question: Localized; answer: Localized }>;
+  resale: { text: Localized; sources: Array<{ label: Localized; url: string }> };
   not_checked: string[];
 };
 
 export const boxingDayGuide = guideData as BoxingDayGuide;
 export const boxingDayGuidePath = `/guides/${boxingDayGuide.slug}`;
-export const boxingDayGuideTitle = "Boxing Day football tickets 2026: what is still on sale";
+export const boxingDayGuideTitle = "Boxing Day & Festive UK Football Tickets (26–30 Dec 2026): Official Face Value Guide";
 export const boxingDayGuideEndsMs = Math.max(...boxingDayGuide.matches.map((match) => Date.parse(match.date_iso)));
