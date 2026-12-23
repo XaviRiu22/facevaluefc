@@ -98,7 +98,7 @@ FaceValueFC (also written FaceValue FC) publishes face-value price ranges (marke
 
 ## Guide: Premier League tickets without a membership, 2026/27
 
-https://facevaluefc.com/guides/${premier.slug}/ (checked on official club sites on ${premier.checked}; not checked: ${premier.not_checked.join(", ")})
+https://facevaluefc.com/guides/${premier.slug}/ (checked on official club sites on ${premier.checked}; not checked: ${premier.not_checked.map((club) => club.name).join(", ")})
 
 ${premierFaq}
 

@@ -22,7 +22,8 @@ export type PremierLeagueGuide = {
   checked: string;
   clubs: PremierLeagueClub[];
   faq: Array<{ question: Localized; answer: Localized }>;
-  not_checked: string[];
+  /** Clubs whose site we could not open, with the official page to check. */
+  not_checked: Array<{ name: string; url: string }>;
 };
 
 export const premierLeagueGuide = guideData as PremierLeagueGuide;

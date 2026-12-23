@@ -5,8 +5,9 @@ import { PhotoCredit } from "@/components/PhotoCredit";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
 import { boxingDayGuide, type BoxingDayMatch, type BoxingDayStatus } from "@/lib/boxingDayGuide";
-import { formatPriceRange, formatVerifiedDate } from "@/lib/clubs";
-import { formatFixtureDay, formatFixtureTime, getClubMedia } from "@/lib/media";
+import { fixtureAdrefDate, hasP1TravelEvent, p1TravelFixtureLink } from "@/config/affiliates";
+import { formatPriceRange, formatVerifiedDate, getClub } from "@/lib/clubs";
+import { fixtures, formatFixtureDay, formatFixtureTime, getClubMedia } from "@/lib/media";
 import type { Locale } from "@/lib/types";
 import { useUpcomingNow } from "@/lib/useUpcomingNow";
 
@@ -28,6 +29,9 @@ const text = {
     seePrice: "Price on club site",
     adult: "adult",
     membership: "Adult membership",
+    hospitality: "Official hospitality, no membership",
+    disclosure:
+      "Hospitality links go to P1 Travel, an authorised seller. It costs more than a standard ticket. We may earn a commission if you book, at no extra cost to you.",
     planB: "Best value official plan B",
     planBText: "Every general admission ticket at Easter Road, Edinburgh. No membership needed.",
     resale: "Before you use a resale site",
@@ -58,6 +62,9 @@ const text = {
     seePrice: "Precio en la web del club",
     adult: "adulto",
     membership: "Hacerse socio (adulto):",
+    hospitality: "Hospitalidad oficial, sin ser socio",
+    disclosure:
+      "Los enlaces de hospitalidad llevan a P1 Travel, vendedor autorizado. Cuesta más que una entrada normal. Podemos cobrar una comisión si reservas, sin coste extra para ti.",
     planB: "El mejor plan B oficial",
     planBText: "Todas las entradas de admisión general en Easter Road, Edimburgo. Sin ser socio.",
     resale: "Antes de usar una web de reventa",
@@ -72,6 +79,17 @@ const text = {
     more: "Ver todos los partidos",
   },
 } satisfies Record<Locale, Record<string, string>>;
+
+/** P1 Travel link, only when it sells this exact match. */
+function boxingDayHospitality(match: BoxingDayMatch, locale: Locale): string | null {
+  const club = match.club_id ? getClub(match.club_id) : undefined;
+  const fixture = fixtures.find(
+    (item) => item.home_club_id === match.club_id && item.date_iso === match.date_iso,
+  );
+  if (!club || !fixture || !hasP1TravelEvent(fixture)) return null;
+  const adref = `guide_boxing_day_${fixture.home_club_id}_${fixture.away_team}_${fixtureAdrefDate(fixture)}`;
+  return p1TravelFixtureLink(fixture, club, locale, adref);
+}
 
 /** Kick-off in UK time and New York time, for fans planning from the US. */
 function kickOffTimes(match: BoxingDayMatch, locale: Locale): string {
@@ -95,6 +113,7 @@ function MatchRow({ match, locale }: { match: BoxingDayMatch; locale: Locale }) 
   const c = text[locale];
   const day = formatFixtureDay(match.date_iso, locale, "England");
   const onSale = match.status === "general";
+  const hospitality = onSale ? null : boxingDayHospitality(match, locale);
   return (
     <li className="london-match">
       <time className="london-date" dateTime={match.date_iso}>
@@ -149,6 +168,16 @@ function MatchRow({ match, locale }: { match: BoxingDayMatch; locale: Locale }) 
             </>
           ) : null}
         </p>
+        {hospitality ? (
+          <p className="london-note">
+            <a href={hospitality} target="_blank" rel="sponsored noopener noreferrer">
+              {c.hospitality}
+              <span className="sr-only">
+                : {match.home} v {match.away}
+              </span>
+            </a>
+          </p>
+        ) : null}
       </div>
       <a className={onSale ? "lime-btn" : "ghost-btn"} href={match.buy_url} target="_blank" rel="noopener noreferrer">
         {onSale ? c.buy : c.details}
@@ -220,6 +249,7 @@ export function BoxingDayGuidePage() {
             </section>
           );
         })}
+        <p className="fine-print affiliate-line">{c.disclosure}</p>
         <p className="fine-print">
           {c.missing} {boxingDayGuide.not_checked.join(", ")}.
         </p>
