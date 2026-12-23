@@ -60,7 +60,7 @@ const boxingMatches = boxing.matches
     (match) =>
       `- ${match.date_iso.slice(0, 10)}: ${match.home} v ${match.away} (${match.competition}, ${match.venue}). ${boxingStatus[match.status]}${
         match.price ? `, adult ${match.price}` : ""
-      }. ${match.note.en} Source: ${match.source_url}`,
+      }. ${match.membership_price ? `Adult membership ${match.membership_price}. ` : ""}${match.note.en} Source: ${match.source_url}`,
   )
   .join("\n");
 const boxingFaq = boxing.faq.map((item) => `**${item.question.en}** ${item.answer.en}`).join("\n\n");
@@ -91,6 +91,8 @@ https://facevaluefc.com/guides/${boxing.slug}/ (checked on official sites on ${b
 ${boxingFaq}
 
 ${boxingMatches}
+
+Unofficial resale: ${boxing.resale.text.en} Sources: ${boxing.resale.sources.map((source) => source.url).join(" , ")}
 
 ## Guide: football in London in January 2027 without a membership
 

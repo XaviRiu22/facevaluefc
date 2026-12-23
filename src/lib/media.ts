@@ -33,6 +33,8 @@ export type Fixture = {
   stadium: string;
   match_tier: "normal_league" | "big_derby" | "ucl_knockout";
   sold_out?: boolean;
+  /** The club site shows sales to members only (including its official exchange). */
+  members_only?: boolean;
   /** The league has not fixed the day and time yet; date_iso is a placeholder. */
   time_tbc?: boolean;
   /** Date used in partner tracking references when the match has since moved. */

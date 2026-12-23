@@ -19,7 +19,9 @@
         "es": "A la venta para socios desde el 30 de noviembre."
       },
       "buy_url": "https://www.avfc.co.uk/news/2026/november/27/ticketing-leeds-home-ticket-details-26-27/",
-      "source_url": "https://www.avfc.co.uk/news/2026/november/27/ticketing-leeds-home-ticket-details-26-27/"
+      "source_url": "https://www.avfc.co.uk/news/2026/november/27/ticketing-leeds-home-ticket-details-26-27/",
+      "membership_price": "£50",
+      "membership_url": "https://www.avfc.co.uk/fans/membership"
     },
     {
       "date_iso": "2026-12-26T15:00:00Z",
@@ -93,7 +95,9 @@
         "es": "Solo socios. También pueden comprar hasta cuatro asientos en el Ticket Exchange del club."
       },
       "buy_url": "https://www.tottenhamhotspur.com/tickets/mens-home-tickets/",
-      "source_url": "https://www.tottenhamhotspur.com/tickets/mens-home-tickets/"
+      "source_url": "https://www.tottenhamhotspur.com/tickets/mens-home-tickets/",
+      "membership_price": "£45",
+      "membership_url": "https://www.tottenhamhotspur.com/news/1179091/ticketing-bournemouth-and-brighton-premier-league-matches-go-on-sale-tottenham-hotspur-stadium"
     },
     {
       "date_iso": "2026-12-26T15:00:00Z",
@@ -221,7 +225,9 @@
         "es": "Reventa oficial abierta a todos los socios desde el 18 de diciembre."
       },
       "buy_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/",
-      "source_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/"
+      "source_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/",
+      "membership_price": "£25",
+      "membership_url": "https://www.cpfc.co.uk/news/membership/2026-27-memberships-are-now-on-sale/"
     },
     {
       "date_iso": "2026-12-29T19:30:00Z",
@@ -240,7 +246,9 @@
         "es": "Solo socios. También pueden comprar hasta cuatro asientos en el Ticket Exchange del club."
       },
       "buy_url": "https://www.tottenhamhotspur.com/tickets/mens-home-tickets/",
-      "source_url": "https://www.tottenhamhotspur.com/tickets/mens-home-tickets/"
+      "source_url": "https://www.tottenhamhotspur.com/tickets/mens-home-tickets/",
+      "membership_price": "£45",
+      "membership_url": "https://www.tottenhamhotspur.com/news/1179091/ticketing-bournemouth-and-brighton-premier-league-matches-go-on-sale-tottenham-hotspur-stadium"
     },
     {
       "date_iso": "2026-12-29T19:30:00Z",
@@ -313,7 +321,9 @@
         "es": "Solo socios. Reventa oficial abierta a todos los socios desde el 22 de diciembre."
       },
       "buy_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/",
-      "source_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/"
+      "source_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/",
+      "membership_price": "£25",
+      "membership_url": "https://www.cpfc.co.uk/news/membership/2026-27-memberships-are-now-on-sale/"
     },
     {
       "date_iso": "2026-12-30T19:30:00Z",
@@ -492,5 +502,27 @@
     "Manchester United",
     "Rangers",
     "Ipswich Town v Chelsea"
-  ]
+  ],
+  "resale": {
+    "text": {
+      "en": "The Premier League warns that a ticket from an unofficial seller may be fake, duplicated or cancelled, and that you could be refused entry. In England and Wales it is an offence to sell a ticket for these matches without the organiser's permission. Use the club site or its official exchange.",
+      "es": "La Premier League avisa de que una entrada de un vendedor no oficial puede ser falsa, estar duplicada o cancelada, y de que pueden negarte el acceso. En Inglaterra y Gales es delito vender entradas de estos partidos sin permiso del organizador. Usa la web del club o su reventa oficial."
+    },
+    "sources": [
+      {
+        "label": {
+          "en": "Premier League",
+          "es": "Premier League"
+        },
+        "url": "https://www.premierleague.com/en/news/4790445/stb"
+      },
+      {
+        "label": {
+          "en": "UK law",
+          "es": "Ley británica"
+        },
+        "url": "https://www.legislation.gov.uk/ukpga/1994/33/section/166"
+      }
+    ]
+  }
 }
