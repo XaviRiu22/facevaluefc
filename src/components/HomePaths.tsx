@@ -71,6 +71,7 @@ export function HomePaths() {
                   <em className="only-desktop">
                     {formatFixtureWhen(fixture, locale, club.country)} · {cityLabel(fixture.city, locale)}
                   </em>
+                  {fixture.sold_out ? <span className="access-pill access-sold_out">{copy.soldOut}</span> : null}
                 </span>
               </Link>
             );
