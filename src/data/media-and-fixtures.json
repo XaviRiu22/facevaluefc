@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T12:44:52Z",
+  "generated_at": "2026-12-23T07:04:04Z",
   "season": "2026/27",
   "date_window": {
     "from": "2026-12-22",
@@ -1817,17 +1817,18 @@
       "match_tier": "normal_league"
     },
     {
-      "id": "espn-401878712",
-      "home_club_id": "arsenal",
-      "home_team": "Arsenal",
-      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-      "away_team": "Liverpool",
-      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "id": "espn-401878710",
+      "home_club_id": "leeds-united",
+      "home_team": "Leeds United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "away_team": "AFC Bournemouth",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
       "competition": "Premier League",
-      "date_iso": "2027-02-06T15:00:00Z",
-      "city": "London",
-      "stadium": "Emirates Stadium",
-      "match_tier": "big_derby"
+      "date_iso": "2027-02-05T20:00:00Z",
+      "city": "Leeds",
+      "stadium": "Elland Road",
+      "match_tier": "normal_league",
+      "adref_date": "2027-02-06"
     },
     {
       "id": "espn-401879148",
@@ -1837,23 +1838,11 @@
       "away_team": "Chelsea",
       "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
       "competition": "Premier League",
-      "date_iso": "2027-02-06T15:00:00Z",
+      "date_iso": "2027-02-06T17:30:00Z",
       "city": "Manchester",
       "stadium": "Old Trafford",
-      "match_tier": "big_derby"
-    },
-    {
-      "id": "espn-401878710",
-      "home_club_id": "leeds-united",
-      "home_team": "Leeds United",
-      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-      "away_team": "AFC Bournemouth",
-      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-      "competition": "Premier League",
-      "date_iso": "2027-02-06T15:00:00Z",
-      "city": "Leeds",
-      "stadium": "Elland Road",
-      "match_tier": "normal_league"
+      "match_tier": "big_derby",
+      "adref_date": "2027-02-06"
     },
     {
       "id": "espn-401884646",
@@ -1867,6 +1856,20 @@
       "city": "Munich",
       "stadium": "Allianz Arena",
       "match_tier": "normal_league"
+    },
+    {
+      "id": "espn-401878712",
+      "home_club_id": "arsenal",
+      "home_team": "Arsenal",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "away_team": "Liverpool",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "competition": "Premier League",
+      "date_iso": "2027-02-07T16:30:00Z",
+      "city": "London",
+      "stadium": "Emirates Stadium",
+      "match_tier": "big_derby",
+      "adref_date": "2027-02-06"
     },
     {
       "id": "espn-401876323",
@@ -1973,10 +1976,11 @@
       "away_team": "AFC Bournemouth",
       "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
       "competition": "Premier League",
-      "date_iso": "2027-02-10T20:00:00Z",
+      "date_iso": "2027-02-09T19:30:00Z",
       "city": "Birmingham",
       "stadium": "Villa Park",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "adref_date": "2027-02-10"
     },
     {
       "id": "espn-401879142",
@@ -1986,10 +1990,11 @@
       "away_team": "Brighton & Hove Albion",
       "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
       "competition": "Premier League",
-      "date_iso": "2027-02-10T20:00:00Z",
+      "date_iso": "2027-02-09T20:15:00Z",
       "city": "Manchester",
       "stadium": "Old Trafford",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "adref_date": "2027-02-10"
     },
     {
       "id": "espn-401879141",
@@ -1999,10 +2004,11 @@
       "away_team": "Chelsea",
       "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
       "competition": "Premier League",
-      "date_iso": "2027-02-10T20:00:00Z",
+      "date_iso": "2027-02-10T19:30:00Z",
       "city": "Newcastle upon Tyne",
       "stadium": "St James' Park",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "adref_date": "2027-02-10"
     },
     {
       "id": "espn-401879140",
@@ -2012,10 +2018,11 @@
       "away_team": "Manchester City",
       "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
       "competition": "Premier League",
-      "date_iso": "2027-02-10T20:00:00Z",
+      "date_iso": "2027-02-10T20:15:00Z",
       "city": "London",
       "stadium": "Tottenham Hotspur Stadium",
-      "match_tier": "big_derby"
+      "match_tier": "big_derby",
+      "adref_date": "2027-02-10"
     },
     {
       "id": "espn-401884637",
@@ -2155,6 +2162,20 @@
       "match_tier": "normal_league"
     },
     {
+      "id": "espn-401878705",
+      "home_club_id": "arsenal",
+      "home_team": "Arsenal",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "away_team": "Fulham",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "competition": "Premier League",
+      "date_iso": "2027-02-20T12:30:00Z",
+      "city": "London",
+      "stadium": "Emirates Stadium",
+      "match_tier": "normal_league",
+      "adref_date": "2027-02-20"
+    },
+    {
       "id": "espn-401884628",
       "home_club_id": "bayern-munich",
       "home_team": "Bayern Munich",
@@ -2168,19 +2189,6 @@
       "match_tier": "normal_league"
     },
     {
-      "id": "espn-401878705",
-      "home_club_id": "arsenal",
-      "home_team": "Arsenal",
-      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-      "away_team": "Fulham",
-      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-      "competition": "Premier League",
-      "date_iso": "2027-02-20T15:00:00Z",
-      "city": "London",
-      "stadium": "Emirates Stadium",
-      "match_tier": "normal_league"
-    },
-    {
       "id": "espn-401878704",
       "home_club_id": "chelsea",
       "home_team": "Chelsea",
@@ -2191,32 +2199,6 @@
       "date_iso": "2027-02-20T15:00:00Z",
       "city": "London",
       "stadium": "Stamford Bridge",
-      "match_tier": "normal_league"
-    },
-    {
-      "id": "espn-401878703",
-      "home_club_id": "liverpool",
-      "home_team": "Liverpool",
-      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "away_team": "Hull City",
-      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-      "competition": "Premier League",
-      "date_iso": "2027-02-20T15:00:00Z",
-      "city": "Liverpool",
-      "stadium": "Anfield",
-      "match_tier": "normal_league"
-    },
-    {
-      "id": "espn-401879135",
-      "home_club_id": "manchester-city",
-      "home_team": "Manchester City",
-      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-      "away_team": "Newcastle United",
-      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-      "competition": "Premier League",
-      "date_iso": "2027-02-20T15:00:00Z",
-      "city": "Manchester",
-      "stadium": "Etihad Stadium",
       "match_tier": "normal_league"
     },
     {
@@ -2244,6 +2226,20 @@
       "city": "Glasgow",
       "stadium": "Ibrox Stadium",
       "match_tier": "normal_league"
+    },
+    {
+      "id": "espn-401879135",
+      "home_club_id": "manchester-city",
+      "home_team": "Manchester City",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "away_team": "Newcastle United",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "competition": "Premier League",
+      "date_iso": "2027-02-20T17:30:00Z",
+      "city": "Manchester",
+      "stadium": "Etihad Stadium",
+      "match_tier": "normal_league",
+      "adref_date": "2027-02-20"
     },
     {
       "id": "espn-401876307",
@@ -2283,6 +2279,20 @@
       "date_iso": "2027-02-21T13:30:00Z",
       "city": "Amsterdam",
       "stadium": "Johan Cruijff ArenA",
+      "match_tier": "normal_league",
+      "adref_date": "2027-02-20"
+    },
+    {
+      "id": "espn-401878703",
+      "home_club_id": "liverpool",
+      "home_team": "Liverpool",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "away_team": "Hull City",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "competition": "Premier League",
+      "date_iso": "2027-02-21T14:00:00Z",
+      "city": "Liverpool",
+      "stadium": "Anfield",
       "match_tier": "normal_league",
       "adref_date": "2027-02-20"
     },
@@ -2371,32 +2381,6 @@
       "time_tbc": true
     },
     {
-      "id": "espn-401879133",
-      "home_club_id": "aston-villa",
-      "home_team": "Aston Villa",
-      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "away_team": "Chelsea",
-      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "competition": "Premier League",
-      "date_iso": "2027-02-27T15:00:00Z",
-      "city": "Birmingham",
-      "stadium": "Villa Park",
-      "match_tier": "big_derby"
-    },
-    {
-      "id": "espn-401878697",
-      "home_club_id": "manchester-united",
-      "home_team": "Manchester United",
-      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "away_team": "Arsenal",
-      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-      "competition": "Premier League",
-      "date_iso": "2027-02-27T15:00:00Z",
-      "city": "Manchester",
-      "stadium": "Old Trafford",
-      "match_tier": "big_derby"
-    },
-    {
       "id": "espn-401879130",
       "home_club_id": "newcastle-united",
       "home_team": "Newcastle United",
@@ -2410,19 +2394,6 @@
       "match_tier": "normal_league"
     },
     {
-      "id": "espn-401879129",
-      "home_club_id": "tottenham-hotspur",
-      "home_team": "Tottenham Hotspur",
-      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-      "away_team": "Liverpool",
-      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "competition": "Premier League",
-      "date_iso": "2027-02-27T15:00:00Z",
-      "city": "London",
-      "stadium": "Tottenham Hotspur Stadium",
-      "match_tier": "big_derby"
-    },
-    {
       "id": "espn-401878247",
       "home_club_id": "celtic",
       "home_team": "Celtic",
@@ -2434,6 +2405,20 @@
       "city": "Glasgow",
       "stadium": "Celtic Park",
       "match_tier": "big_derby"
+    },
+    {
+      "id": "espn-401879129",
+      "home_club_id": "tottenham-hotspur",
+      "home_team": "Tottenham Hotspur",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "away_team": "Liverpool",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "competition": "Premier League",
+      "date_iso": "2027-02-27T17:30:00Z",
+      "city": "London",
+      "stadium": "Tottenham Hotspur Stadium",
+      "match_tier": "big_derby",
+      "adref_date": "2027-02-27"
     },
     {
       "id": "espn-401884619",
@@ -2460,6 +2445,34 @@
       "date_iso": "2027-02-28T13:30:00Z",
       "city": "Amsterdam",
       "stadium": "Johan Cruijff ArenA",
+      "match_tier": "big_derby",
+      "adref_date": "2027-02-27"
+    },
+    {
+      "id": "espn-401879133",
+      "home_club_id": "aston-villa",
+      "home_team": "Aston Villa",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "away_team": "Chelsea",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "competition": "Premier League",
+      "date_iso": "2027-02-28T14:00:00Z",
+      "city": "Birmingham",
+      "stadium": "Villa Park",
+      "match_tier": "big_derby",
+      "adref_date": "2027-02-27"
+    },
+    {
+      "id": "espn-401878697",
+      "home_club_id": "manchester-united",
+      "home_team": "Manchester United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "away_team": "Arsenal",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "competition": "Premier League",
+      "date_iso": "2027-02-28T16:30:00Z",
+      "city": "Manchester",
+      "stadium": "Old Trafford",
       "match_tier": "big_derby",
       "adref_date": "2027-02-27"
     },
