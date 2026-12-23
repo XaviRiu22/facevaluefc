@@ -3,13 +3,13 @@ import { clubs, clubsDataset } from "@/lib/clubs";
 import { boxingDayGuide, boxingDayGuidePath } from "@/lib/boxingDayGuide";
 import { londonGuide, londonGuidePath } from "@/lib/londonGuide";
 import { premierLeagueGuide, premierLeagueGuidePath } from "@/lib/premierLeagueGuide";
-import { canonicalUrl } from "@/lib/seo";
+import { canonicalUrl, languageUrls, localizedUrl } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date(`${clubsDataset.last_verified}T00:00:00Z`);
-  return [
+  const pages: MetadataRoute.Sitemap = [
     { url: canonicalUrl("/"), lastModified, changeFrequency: "weekly", priority: 1 },
     { url: canonicalUrl("/fixtures/"), lastModified, changeFrequency: "daily", priority: 0.9 },
     { url: canonicalUrl("/clubs/"), lastModified, changeFrequency: "weekly", priority: 0.9 },
@@ -41,4 +41,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     })),
   ];
+  return pages.flatMap((page) => {
+    const path = new URL(page.url).pathname;
+    const alternates = { languages: languageUrls(path) };
+    return [
+      { ...page, alternates },
+      { ...page, url: localizedUrl(path, "es"), alternates },
+    ];
+  });
 }

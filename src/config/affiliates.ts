@@ -96,6 +96,11 @@ export function fixtureAdref(
   return suffix ? `${base}_${slugToAdrefPart(suffix)}` : base;
 }
 
+/** Spanish pages get their own adref, so each placement stays unique. English adrefs never change. */
+function localeAdref(adref: string, locale: Locale): string {
+  return locale === "es" ? `${adref}_es` : adref;
+}
+
 /**
  * Build a Partnerize click URL for P1 Travel.
  * Every live placement must pass a unique adref.
@@ -127,7 +132,7 @@ export function p1TravelHubDestination(locale: Locale): string {
 
 export function p1TravelClubLink(club: Club, locale: Locale, adref: string): string | null {
   const destination = p1TravelClubDestination(club, locale);
-  return destination ? buildP1TravelLink(destination, adref) : null;
+  return destination ? buildP1TravelLink(destination, localeAdref(adref, locale)) : null;
 }
 
 export function p1TravelFixtureLink(
@@ -137,11 +142,11 @@ export function p1TravelFixtureLink(
   adref: string,
 ): string | null {
   const destination = p1TravelFixtureDestination(fixture, club, locale);
-  return destination ? buildP1TravelLink(destination, adref) : null;
+  return destination ? buildP1TravelLink(destination, localeAdref(adref, locale)) : null;
 }
 
 export function p1TravelHubLink(locale: Locale, adref: string): string {
-  return buildP1TravelLink(p1TravelHubDestination(locale), adref);
+  return buildP1TravelLink(p1TravelHubDestination(locale), localeAdref(adref, locale));
 }
 
 /** @deprecated Use p1TravelClubLink with a unique adref. */

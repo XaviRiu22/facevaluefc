@@ -1,52 +1,27 @@
 "use client";
 
-import {
-  createContext,
-  useCallback,
-  useContext,
-  useEffect,
-  useMemo,
-  useState,
-  type ReactNode,
-} from "react";
+import { usePathname } from "next/navigation";
+import { createContext, useContext, useEffect, useMemo, type ReactNode } from "react";
 import { t, type Copy } from "@/lib/i18n";
+import { localeFromPath } from "@/lib/localePath";
 import type { Locale } from "@/lib/types";
-
-const STORAGE_KEY = "facevaluefc-lang";
 
 type LanguageContextValue = {
   locale: Locale;
-  setLocale: (locale: Locale) => void;
   copy: Copy;
 };
 
 const LanguageContext = createContext<LanguageContextValue | null>(null);
 
+/** The address decides the language: /es/... is Spanish, everything else is English. */
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>("en");
+  const locale = localeFromPath(usePathname());
 
   useEffect(() => {
-    const stored = window.localStorage.getItem(STORAGE_KEY);
-    if (stored === "es" || stored === "en") {
-      setLocaleState(stored);
-      document.documentElement.lang = stored;
-    }
-  }, []);
+    document.documentElement.lang = locale;
+  }, [locale]);
 
-  const setLocale = useCallback((next: Locale) => {
-    setLocaleState(next);
-    window.localStorage.setItem(STORAGE_KEY, next);
-    document.documentElement.lang = next;
-  }, []);
-
-  const value = useMemo(
-    () => ({
-      locale,
-      setLocale,
-      copy: t(locale),
-    }),
-    [locale, setLocale],
-  );
+  const value = useMemo(() => ({ locale, copy: t(locale) }), [locale]);
 
   return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;
 }

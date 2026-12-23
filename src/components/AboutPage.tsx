@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import { useLanguage } from "@/components/LanguageProvider";
 import { clubs } from "@/lib/clubs";
 import type { Locale } from "@/lib/types";

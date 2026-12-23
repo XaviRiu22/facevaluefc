@@ -99,11 +99,11 @@ export function clubFaqItems(club: Club, locale: Locale = "en"): ClubFaqItem[] {
   ];
 }
 
-export function clubFaqJsonLd(club: Club) {
+export function clubFaqJsonLd(club: Club, locale: Locale = "en") {
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: clubFaqItems(club, "en").map((item) => ({
+    mainEntity: clubFaqItems(club, locale).map((item) => ({
       "@type": "Question",
       name: item.question,
       acceptedAnswer: { "@type": "Answer", text: item.answer },

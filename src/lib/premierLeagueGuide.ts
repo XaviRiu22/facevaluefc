@@ -27,7 +27,10 @@ export type PremierLeagueGuide = {
 
 export const premierLeagueGuide = guideData as PremierLeagueGuide;
 export const premierLeagueGuidePath = `/guides/${premierLeagueGuide.slug}`;
-export const premierLeagueGuideTitle = "Premier League tickets without a membership: 18 clubs checked";
+export const premierLeagueGuideTitle: Localized = {
+  en: "Premier League tickets without a membership: 18 clubs checked",
+  es: "Entradas de la Premier League sin ser socio: 18 clubes revisados",
+};
 export const premierLeagueGuideClubIds = new Set(
   premierLeagueGuide.clubs.flatMap((club) => (club.club_id ? [club.club_id] : [])),
 );

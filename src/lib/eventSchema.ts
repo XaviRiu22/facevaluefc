@@ -1,8 +1,8 @@
-import { isPriceVerified, priceCurrency, priceForTier } from "@/lib/clubs";
+import { cityLabel, isPriceVerified, priceCurrency, priceForTier } from "@/lib/clubs";
 import { getClubMedia, type Fixture } from "@/lib/media";
-import { canonicalUrl, parsePriceRange } from "@/lib/seo";
+import { localizedUrl, parsePriceRange } from "@/lib/seo";
 import { site } from "@/lib/site";
-import type { Club } from "@/lib/types";
+import type { Club, Locale } from "@/lib/types";
 
 const COUNTRY_ISO: Record<string, string> = {
   England: "GB",
@@ -34,13 +34,16 @@ function officialOffers(club: Club, fixture: Fixture): Record<string, unknown> |
 export function sportsEventJsonLd(
   fixture: Fixture,
   club: Club | undefined,
-  options?: { includeContext?: boolean },
+  options?: { includeContext?: boolean; locale?: Locale },
 ): Record<string, unknown> {
-  const clubUrl = canonicalUrl(`/clubs/${fixture.home_club_id}/`);
+  const locale = options?.locale ?? "en";
+  const clubUrl = localizedUrl(`/clubs/${fixture.home_club_id}/`, locale);
   const media = getClubMedia(fixture.home_club_id);
   const country = club?.country;
   const offers = club ? officialOffers(club, fixture) : undefined;
-  const description = `${fixture.home_team} vs ${fixture.away_team} at ${fixture.stadium} in ${fixture.city}. Official face-value ticket guide for this ${fixture.competition} fixture.`;
+  const description = locale === "es"
+    ? `${fixture.home_team} - ${fixture.away_team} en ${fixture.stadium}, ${cityLabel(fixture.city, locale)}. Guía de entradas a precio oficial para este partido de ${fixture.competition}.`
+    : `${fixture.home_team} vs ${fixture.away_team} at ${fixture.stadium} in ${fixture.city}. Official face-value ticket guide for this ${fixture.competition} fixture.`;
 
   const event: Record<string, unknown> = {
     "@type": "SportsEvent",
