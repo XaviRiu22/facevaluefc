@@ -1,0 +1,496 @@
+{
+  "slug": "boxing-day-football-tickets",
+  "checked": "2026-12-23",
+  "matches": [
+    {
+      "date_iso": "2026-12-26T12:30:00Z",
+      "home": "Aston Villa",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "away": "Leeds United",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "venue": "Villa Park",
+      "city": "Birmingham",
+      "competition": "Premier League",
+      "status": "restricted",
+      "price": "£61–£86.50",
+      "club_id": "aston-villa",
+      "note": {
+        "en": "On sale to members since 30 November.",
+        "es": "A la venta para socios desde el 30 de noviembre."
+      },
+      "buy_url": "https://www.avfc.co.uk/news/2026/november/27/ticketing-leeds-home-ticket-details-26-27/",
+      "source_url": "https://www.avfc.co.uk/news/2026/november/27/ticketing-leeds-home-ticket-details-26-27/"
+    },
+    {
+      "date_iso": "2026-12-26T15:00:00Z",
+      "home": "West Ham United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "away": "Norwich City",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
+      "venue": "London Stadium",
+      "city": "London",
+      "competition": "Championship",
+      "status": "general",
+      "price": "£30–£50",
+      "club_id": "west-ham",
+      "note": {
+        "en": "General sale opened on 4 November.",
+        "es": "Venta general abierta desde el 4 de noviembre."
+      },
+      "buy_url": "https://www.whufc.com/en/tickets/home-matches/norwich-city-h",
+      "source_url": "https://www.whufc.com/en/tickets/home-matches/norwich-city-h"
+    },
+    {
+      "date_iso": "2026-12-26T15:00:00Z",
+      "home": "Ipswich Town",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "away": "Brentford",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "venue": "Portman Road",
+      "city": "Ipswich",
+      "competition": "Premier League",
+      "status": "general",
+      "price": "£43",
+      "note": {
+        "en": "Extra safe-standing tickets (block VU3) went on general sale on 16 December, one per person. We could not see how many are left.",
+        "es": "El 16 de diciembre salieron a venta general entradas extra de pie (bloque VU3), una por persona. No hemos podido ver cuántas quedan."
+      },
+      "buy_url": "https://tickets.itfc.co.uk/",
+      "source_url": "https://www.itfc.co.uk/news/2026/december/16/additional-brentford-tickets-available/"
+    },
+    {
+      "date_iso": "2026-12-26T15:00:00Z",
+      "home": "Everton",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "away": "Sunderland",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "venue": "Hill Dickinson Stadium",
+      "city": "Liverpool",
+      "competition": "Premier League",
+      "status": "restricted",
+      "price": null,
+      "note": {
+        "en": "Members only: ballot on 30 November, then any seats left from 4 December.",
+        "es": "Solo socios: sorteo el 30 de noviembre y, si quedaban entradas, venta desde el 4 de diciembre."
+      },
+      "buy_url": "https://www.evertonfc.com/tickets/on-sale-dates",
+      "source_url": "https://www.evertonfc.com/tickets/on-sale-dates"
+    },
+    {
+      "date_iso": "2026-12-26T15:00:00Z",
+      "home": "Tottenham Hotspur",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "away": "AFC Bournemouth",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "venue": "Tottenham Hotspur Stadium",
+      "city": "London",
+      "competition": "Premier League",
+      "status": "restricted",
+      "price": null,
+      "club_id": "tottenham-hotspur",
+      "note": {
+        "en": "Members only. Members can also buy up to four seats on the club's Ticket Exchange.",
+        "es": "Solo socios. También pueden comprar hasta cuatro asientos en el Ticket Exchange del club."
+      },
+      "buy_url": "https://www.tottenhamhotspur.com/tickets/mens-home-tickets/",
+      "source_url": "https://www.tottenhamhotspur.com/tickets/mens-home-tickets/"
+    },
+    {
+      "date_iso": "2026-12-26T15:00:00Z",
+      "home": "Fulham",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "away": "Brighton & Hove Albion",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "venue": "Craven Cottage",
+      "city": "London",
+      "competition": "Premier League",
+      "status": "sold_out",
+      "price": null,
+      "note": {
+        "en": "Official Ticket Exchange open until 2pm on 26 December.",
+        "es": "Ticket Exchange oficial abierto hasta las 14:00 del 26 de diciembre."
+      },
+      "buy_url": "https://www.fulhamfc.com/news/2026/december/08/brighton-sold-out-ticket-exchange-open/",
+      "source_url": "https://www.fulhamfc.com/news/2026/december/08/brighton-sold-out-ticket-exchange-open/"
+    },
+    {
+      "date_iso": "2026-12-26T15:00:00Z",
+      "home": "Celtic",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+      "away": "Motherwell",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
+      "venue": "Celtic Park",
+      "city": "Glasgow",
+      "competition": "Scottish Premiership",
+      "status": "sold_out",
+      "price": null,
+      "club_id": "celtic",
+      "note": {
+        "en": "The club lists it as sold out.",
+        "es": "El club lo da por agotado."
+      },
+      "buy_url": "https://www.celticfc.com/tickets/celtic-v-motherwell/",
+      "source_url": "https://www.celticfc.com/tickets/celtic-v-motherwell/"
+    },
+    {
+      "date_iso": "2026-12-26T17:30:00Z",
+      "home": "Hull City",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "away": "Liverpool",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "venue": "MKM Stadium",
+      "city": "Hull",
+      "competition": "Premier League",
+      "status": "sold_out",
+      "price": null,
+      "note": {
+        "en": "Ticket Exchange purchases close at 5:30pm on 25 December.",
+        "es": "Las compras en el Ticket Exchange cierran a las 17:30 del 25 de diciembre."
+      },
+      "buy_url": "https://www.wearehullcity.co.uk/news/2026/november/17/sold-out-liverpool-h/",
+      "source_url": "https://www.wearehullcity.co.uk/news/2026/november/17/sold-out-liverpool-h/"
+    },
+    {
+      "date_iso": "2026-12-26T20:00:00Z",
+      "home": "Newcastle United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "away": "Manchester City",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "venue": "St James' Park",
+      "city": "Newcastle",
+      "competition": "Premier League",
+      "status": "restricted",
+      "price": null,
+      "club_id": "newcastle-united",
+      "note": {
+        "en": "Members only. Member sale open since 30 November.",
+        "es": "Solo socios. Venta para socios abierta desde el 30 de noviembre."
+      },
+      "buy_url": "https://www.newcastleunited.com/en/tickets/ticket-information/on-sale-dates",
+      "source_url": "https://www.newcastleunited.com/en/tickets/ticket-information/on-sale-dates"
+    },
+    {
+      "date_iso": "2026-12-27T12:00:00Z",
+      "home": "Heart of Midlothian",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+      "away": "Hibernian",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
+      "venue": "Tynecastle Park",
+      "city": "Edinburgh",
+      "competition": "Scottish Premiership",
+      "status": "restricted",
+      "price": null,
+      "note": {
+        "en": "Ticket Exchange only, with Roseburn Stand season-ticket holders first. The club will announce a general sale only if seats remain.",
+        "es": "Solo Ticket Exchange, primero para abonados de la Roseburn Stand. El club anunciará venta general solo si quedan entradas."
+      },
+      "buy_url": "https://www.heartsfc.co.uk/pages/matchday-information",
+      "source_url": "https://www.heartsfc.co.uk/pages/matchday-information"
+    },
+    {
+      "date_iso": "2026-12-27T14:00:00Z",
+      "home": "Coventry City",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "away": "Chelsea",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "venue": "Coventry Building Society Arena",
+      "city": "Coventry",
+      "competition": "Premier League",
+      "status": "sold_out",
+      "price": null,
+      "note": {
+        "en": "Ticket Exchange open until kick-off, only for people who have bought a Coventry ticket since 2016/17.",
+        "es": "Ticket Exchange abierto hasta el inicio, solo para quien haya comprado una entrada del Coventry desde 2016/17."
+      },
+      "buy_url": "https://www.ccfc.co.uk/news/2026/november/23/ticket-exchange-open-for-chelsea-h",
+      "source_url": "https://www.ccfc.co.uk/news/2026/november/23/ticket-exchange-open-for-chelsea-h"
+    },
+    {
+      "date_iso": "2026-12-27T19:00:00Z",
+      "home": "Crystal Palace",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "away": "Arsenal",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "venue": "Selhurst Park",
+      "city": "London",
+      "competition": "Premier League",
+      "status": "sold_out",
+      "price": null,
+      "note": {
+        "en": "Official resale open to all members since 18 December.",
+        "es": "Reventa oficial abierta a todos los socios desde el 18 de diciembre."
+      },
+      "buy_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/",
+      "source_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/"
+    },
+    {
+      "date_iso": "2026-12-29T19:30:00Z",
+      "home": "Tottenham Hotspur",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "away": "Brighton & Hove Albion",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "venue": "Tottenham Hotspur Stadium",
+      "city": "London",
+      "competition": "Premier League",
+      "status": "restricted",
+      "price": null,
+      "club_id": "tottenham-hotspur",
+      "note": {
+        "en": "Members only. Members can also buy up to four seats on the club's Ticket Exchange.",
+        "es": "Solo socios. También pueden comprar hasta cuatro asientos en el Ticket Exchange del club."
+      },
+      "buy_url": "https://www.tottenhamhotspur.com/tickets/mens-home-tickets/",
+      "source_url": "https://www.tottenhamhotspur.com/tickets/mens-home-tickets/"
+    },
+    {
+      "date_iso": "2026-12-29T19:30:00Z",
+      "home": "Hull City",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "away": "Leeds United",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "venue": "MKM Stadium",
+      "city": "Hull",
+      "competition": "Premier League",
+      "status": "sold_out",
+      "price": null,
+      "note": {
+        "en": "The club lists it as sold out.",
+        "es": "El club lo da por agotado."
+      },
+      "buy_url": "https://www.wearehullcity.co.uk/matches",
+      "source_url": "https://www.wearehullcity.co.uk/matches"
+    },
+    {
+      "date_iso": "2026-12-29T20:15:00Z",
+      "home": "Everton",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "away": "Manchester City",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "venue": "Hill Dickinson Stadium",
+      "city": "Liverpool",
+      "competition": "Premier League",
+      "status": "restricted",
+      "price": null,
+      "note": {
+        "en": "Members only: ballot on 7 December, then any seats left from 11 December.",
+        "es": "Solo socios: sorteo el 7 de diciembre y, si quedaban entradas, venta desde el 11 de diciembre."
+      },
+      "buy_url": "https://www.evertonfc.com/tickets/on-sale-dates",
+      "source_url": "https://www.evertonfc.com/tickets/on-sale-dates"
+    },
+    {
+      "date_iso": "2026-12-30T19:30:00Z",
+      "home": "Newcastle United",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "away": "Nottingham Forest",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+      "venue": "St James' Park",
+      "city": "Newcastle",
+      "competition": "Premier League",
+      "status": "restricted",
+      "price": null,
+      "club_id": "newcastle-united",
+      "note": {
+        "en": "Members only. Member sale open since 7 December.",
+        "es": "Solo socios. Venta para socios abierta desde el 7 de diciembre."
+      },
+      "buy_url": "https://www.newcastleunited.com/en/tickets/ticket-information/on-sale-dates",
+      "source_url": "https://www.newcastleunited.com/en/tickets/ticket-information/on-sale-dates"
+    },
+    {
+      "date_iso": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "away": "AFC Bournemouth",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "venue": "Selhurst Park",
+      "city": "London",
+      "competition": "Premier League",
+      "status": "restricted",
+      "price": null,
+      "note": {
+        "en": "Members only. Official resale open to all members since 22 December.",
+        "es": "Solo socios. Reventa oficial abierta a todos los socios desde el 22 de diciembre."
+      },
+      "buy_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/",
+      "source_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/"
+    },
+    {
+      "date_iso": "2026-12-30T19:30:00Z",
+      "home": "Coventry City",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "away": "Brentford",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "venue": "Coventry Building Society Arena",
+      "city": "Coventry",
+      "competition": "Premier League",
+      "status": "restricted",
+      "price": null,
+      "note": {
+        "en": "Members first, then past buyers. Since 25 November a past buyer can add new supporters to the booking.",
+        "es": "Primero socios y luego antiguos compradores. Desde el 25 de noviembre, un antiguo comprador puede añadir a aficionados nuevos."
+      },
+      "buy_url": "https://www.ccfc.co.uk/news/2026/november/17/aston-villa--chelsea---brentford--h--fixtures--ticket-details-revealed/",
+      "source_url": "https://www.ccfc.co.uk/news/2026/november/17/aston-villa--chelsea---brentford--h--fixtures--ticket-details-revealed/"
+    },
+    {
+      "date_iso": "2026-12-30T19:30:00Z",
+      "home": "Fulham",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "away": "Arsenal",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "venue": "Craven Cottage",
+      "city": "London",
+      "competition": "Premier League",
+      "status": "sold_out",
+      "price": null,
+      "note": {
+        "en": "Fulham confirmed the sell-out again on 22 December.",
+        "es": "El Fulham volvió a confirmar el 22 de diciembre que está agotado."
+      },
+      "buy_url": "https://www.fulhamfc.com/news/2026/december/22/ticket-update-spurs",
+      "source_url": "https://www.fulhamfc.com/news/2026/december/22/ticket-update-spurs"
+    },
+    {
+      "date_iso": "2026-12-30T19:45:00Z",
+      "home": "Hibernian",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
+      "away": "St Mirren",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
+      "venue": "Easter Road",
+      "city": "Edinburgh",
+      "competition": "Scottish Premiership",
+      "status": "general",
+      "price": "£10",
+      "note": {
+        "en": "Every general admission ticket costs £10.",
+        "es": "Todas las entradas de admisión general cuestan 10 £."
+      },
+      "buy_url": "https://www.eticketing.co.uk/hibernianfc/EDP/Event/Index/4572",
+      "source_url": "https://www.hibernianfc.co.uk/news/2026/december/09/tickets-for-a-tenner-against-st-mirren/"
+    },
+    {
+      "date_iso": "2026-12-30T20:15:00Z",
+      "home": "Aston Villa",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "away": "Liverpool",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "venue": "Villa Park",
+      "city": "Birmingham",
+      "competition": "Premier League",
+      "status": "restricted",
+      "price": "£61–£86.50",
+      "club_id": "aston-villa",
+      "note": {
+        "en": "Members who have bought a home league ticket since 2016/17.",
+        "es": "Socios que hayan comprado alguna entrada de liga en casa desde 2016/17."
+      },
+      "buy_url": "https://www.avfc.co.uk/news/2026/december/03/ticketing-liverpool-home-ticket-details-26-27/",
+      "source_url": "https://www.avfc.co.uk/news/2026/december/03/ticketing-liverpool-home-ticket-details-26-27/"
+    }
+  ],
+  "travel": [
+    {
+      "place": {
+        "en": "Most of Britain",
+        "es": "Casi toda Gran Bretaña"
+      },
+      "text": {
+        "en": "Most train companies run nothing on 26 December. Only Chiltern, Merseyrail, London Overground, ScotRail, Southern and Stansted Express run, on some routes.",
+        "es": "La mayoría de compañías no tiene trenes el 26 de diciembre. Solo circulan Chiltern, Merseyrail, London Overground, ScotRail, Southern y Stansted Express, en algunas rutas."
+      },
+      "source_url": "https://www.nationalrail.co.uk/travel-information/christmas/"
+    },
+    {
+      "place": {
+        "en": "Birmingham (Villa Park)",
+        "es": "Birmingham (Villa Park)"
+      },
+      "text": {
+        "en": "No trains in the region on 26 December. Aston Villa run extra coaches, £7 return at most for adults. Birmingham New Street has no trains from 24 to 28 December.",
+        "es": "Sin trenes en la zona el 26 de diciembre. El Aston Villa pone autocares extra, 7 £ ida y vuelta como máximo por adulto. Birmingham New Street no tiene trenes del 24 al 28 de diciembre."
+      },
+      "source_url": "https://www.avfc.co.uk/news/2026/december/18/ticketing-boxing-day-travel-information"
+    },
+    {
+      "place": {
+        "en": "Liverpool (Everton)",
+        "es": "Liverpool (Everton)"
+      },
+      "text": {
+        "en": "Merseyrail runs a special service on 26 December from about 09:30 to 19:00, with extra trains for the Everton match.",
+        "es": "Merseyrail tiene un servicio especial el 26 de diciembre, de 09:30 a 19:00 aproximadamente, con trenes extra para el partido del Everton."
+      },
+      "source_url": "https://www.nationalrail.co.uk/travel-information/bank-holiday-information-merseyrail/"
+    },
+    {
+      "place": {
+        "en": "Glasgow and Edinburgh",
+        "es": "Glasgow y Edimburgo"
+      },
+      "text": {
+        "en": "ScotRail runs a revised service on 26 December, including Glasgow–Edinburgh. No trains from Edinburgh to Dundee or Aberdeen that day.",
+        "es": "ScotRail tiene un servicio modificado el 26 de diciembre, con trenes Glasgow–Edimburgo. Ese día no hay trenes de Edimburgo a Dundee ni a Aberdeen."
+      },
+      "source_url": "https://www.nationalrail.co.uk/travel-information/bank-holiday-information-scotrail/"
+    },
+    {
+      "place": {
+        "en": "London to Ipswich",
+        "es": "De Londres a Ipswich"
+      },
+      "text": {
+        "en": "Greater Anglia has no trains to Ipswich on 26 December. From 27 December to 3 January, none run between Liverpool Street and Shenfield.",
+        "es": "Greater Anglia no tiene trenes a Ipswich el 26 de diciembre. Del 27 de diciembre al 3 de enero no circulan entre Liverpool Street y Shenfield."
+      },
+      "source_url": "https://www.nationalrail.co.uk/travel-information/bank-holiday-information-greater-anglia/"
+    }
+  ],
+  "faq": [
+    {
+      "question": {
+        "en": "Can you buy Boxing Day football tickets without a membership?",
+        "es": "¿Se pueden comprar entradas de fútbol para el Boxing Day sin ser socio?"
+      },
+      "answer": {
+        "en": "Yes, for some matches. West Ham v Norwich City is on general sale at £30–£50 for adults. Ipswich Town put extra tickets for Brentford on general sale on 16 December at £43 for adults. Check the club site before you travel, because tickets can sell out.",
+        "es": "Sí, en algunos partidos. West Ham - Norwich City está en venta general a 30–50 £ por adulto. El Ipswich Town sacó a venta general el 16 de diciembre entradas extra contra el Brentford, a 43 £ por adulto. Mira la web del club antes de viajar, porque se pueden agotar."
+      }
+    },
+    {
+      "question": {
+        "en": "Which Boxing Day matches are sold out?",
+        "es": "¿Qué partidos del Boxing Day están agotados?"
+      },
+      "answer": {
+        "en": "On 23 December, the clubs listed Fulham v Brighton, Hull City v Liverpool and Celtic v Motherwell as sold out. Fulham and Hull City also have an official ticket exchange.",
+        "es": "El 23 de diciembre, los clubes daban por agotados Fulham - Brighton, Hull City - Liverpool y Celtic - Motherwell. Fulham y Hull City tienen además reventa oficial."
+      }
+    },
+    {
+      "question": {
+        "en": "Are there trains on Boxing Day 2026?",
+        "es": "¿Hay trenes el Boxing Day de 2026?"
+      },
+      "answer": {
+        "en": "Very few. National Rail says most operators have no service on Saturday 26 December. Chiltern, Merseyrail, London Overground, ScotRail, Southern and Stansted Express run on some routes only.",
+        "es": "Muy pocos. National Rail dice que la mayoría de compañías no tiene servicio el sábado 26 de diciembre. Chiltern, Merseyrail, London Overground, ScotRail, Southern y Stansted Express circulan solo en algunas rutas."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the cheapest ticket that week?",
+        "es": "¿Cuál es la entrada más barata de esa semana?"
+      },
+      "answer": {
+        "en": "Of the prices we confirmed, Hibernian v St Mirren on 30 December: every general admission ticket at Easter Road is £10.",
+        "es": "De los precios que hemos confirmado, Hibernian - St Mirren el 30 de diciembre: todas las entradas de admisión general en Easter Road cuestan 10 £."
+      }
+    }
+  ],
+  "not_checked": [
+    "Manchester United",
+    "Rangers",
+    "Ipswich Town v Chelsea"
+  ]
+}

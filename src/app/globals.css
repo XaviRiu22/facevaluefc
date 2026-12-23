@@ -1231,12 +1231,14 @@ img { max-width: 100%; display: block; }
 .london-faq dt { font-weight: 700; font-size: 1.05rem; }
 .london-faq dd { margin: 6px 0 0; max-width: 68ch; color: #cbd5e1; }
 .london-guide .ghost-btn { display: inline-flex; }
+.london-match .ghost-btn { justify-content: center; }
+.london-guide .access-sold_out { background: #334155; }
 
 @media (max-width: 859px) {
   .london-hero-copy { padding: 32px 0 24px; }
   .london-match { grid-template-columns: 52px minmax(0, 1fr); align-items: start; gap: 10px 14px; }
   .london-sale { grid-column: 2; }
-  .london-match .lime-btn { grid-column: 2; min-height: 44px; }
+  .london-match .lime-btn, .london-match .ghost-btn { grid-column: 2; align-items: center; min-height: 44px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

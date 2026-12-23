@@ -10,6 +10,7 @@ import { SafeImage } from "@/components/SafeImage";
 import { TripFinder } from "@/components/TripFinder";
 import { useLanguage } from "@/components/LanguageProvider";
 import { forumPain } from "@/lib/i18n";
+import { boxingDayGuideEndsMs } from "@/lib/boxingDayGuide";
 import { calendarDateLocal, laterDate } from "@/lib/freshness";
 import { emptyFilters, forumIntents, media, upcomingFixtureList, type FixtureFilters } from "@/lib/media";
 import { useUpcomingNow } from "@/lib/useUpcomingNow";
@@ -62,6 +63,12 @@ export function HomePage() {
       </section>
 
       <div className="wrap home-stack">
+        {boxingDayGuideEndsMs > nowMs ? (
+          <Link href="/guides/boxing-day-football-tickets" className="guide-teaser">
+            <span>{copy.boxingDayTeaser}</span>
+            <span aria-hidden="true">→</span>
+          </Link>
+        ) : null}
         <Link href="/guides/football-in-london-january" className="guide-teaser">
           <span>{copy.londonTeaser}</span>
           <span aria-hidden="true">→</span>

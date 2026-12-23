@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { clubs, clubsDataset } from "@/lib/clubs";
+import { boxingDayGuide, boxingDayGuidePath } from "@/lib/boxingDayGuide";
 import { londonGuide, londonGuidePath } from "@/lib/londonGuide";
 import { canonicalUrl } from "@/lib/seo";
 
@@ -17,6 +18,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: canonicalUrl(londonGuidePath),
       lastModified: new Date(`${londonGuide.checked}T00:00:00Z`),
       changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: canonicalUrl(boxingDayGuidePath),
+      lastModified: new Date(`${boxingDayGuide.checked}T00:00:00Z`),
+      changeFrequency: "daily",
       priority: 0.9,
     },
     ...clubs.map((club) => ({
