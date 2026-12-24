@@ -15,7 +15,10 @@ const COUNTRY_ISO: Record<string, string> = {
   Portugal: "PT",
 };
 
+// Search engines expect every offer to state its availability. A confirmed sell-out is the only
+// status we verify and show per match, so any other fixture gets no offer instead of a guessed one.
 function officialOffers(club: Club, fixture: Fixture): Record<string, unknown> | undefined {
+  if (!fixture.sold_out) return undefined;
   if (!fixture.face_value && !isPriceVerified(club, fixture.match_tier)) return undefined;
   const rangeText = fixture.face_value ?? priceForTier(club, fixture.match_tier);
   const range = parsePriceRange(rangeText);
@@ -26,8 +29,7 @@ function officialOffers(club: Club, fixture: Fixture): Record<string, unknown> |
     priceCurrency: priceCurrency(club),
     lowPrice: range.lowPrice,
     highPrice: range.highPrice,
-    // Live stock is unknown, so only a confirmed sell-out is stated.
-    ...(fixture.sold_out ? { availability: "https://schema.org/SoldOut" } : {}),
+    availability: "https://schema.org/SoldOut",
   };
 }
 
