@@ -724,7 +724,8 @@
       "date_iso": "2027-01-04T20:00:00Z",
       "city": "Seville",
       "stadium": "Estadio de La Cartuja (temporary home during Benito Villamarín rebuild)",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "€26–€52"
     },
     {
       "id": "espn-401879177",
