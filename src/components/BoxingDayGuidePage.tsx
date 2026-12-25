@@ -17,7 +17,7 @@ const text = {
     title: "Boxing Day & Festive UK Football Tickets (26–30 Dec 2026):",
     titleSub: "Official Face Value Guide",
     answer:
-      "Most Premier League games are members only or sold out. On 23 December, two Boxing Day games were on general sale: West Ham v Norwich (£30–£50) and Ipswich v Brentford (£43). In Edinburgh, Hibernian v St Mirren on 30 December costs £10. Very few trains run on 26 December.",
+      "Most Premier League games are members only or sold out. On 25 December, two Boxing Day games were on general sale: West Ham v Norwich (£30–£50) and Ipswich v Brentford (£43). In Edinburgh, Hibernian v St Mirren on 30 December costs £10. Very few trains run on 26 December.",
     checked: "Checked on official sites on",
     general: "On general sale",
     generalLead: "No membership needed. Being on sale does not mean seats are left, so check before you book travel.",
@@ -50,7 +50,7 @@ const text = {
     title: "Entradas de fútbol para Boxing Day y Navidad en Reino Unido (26–30 dic 2026):",
     titleSub: "guía de precios oficiales",
     answer:
-      "Casi toda la Premier es solo para socios o está agotada. El 23 de diciembre había dos partidos del Boxing Day en venta general: West Ham - Norwich (30–50 £) e Ipswich - Brentford (43 £). En Edimburgo, Hibernian - St Mirren del 30 de diciembre cuesta 10 £. El 26 de diciembre hay muy pocos trenes.",
+      "Casi toda la Premier es solo para socios o está agotada. El 25 de diciembre había dos partidos del Boxing Day en venta general: West Ham - Norwich (30–50 £) e Ipswich - Brentford (43 £). En Edimburgo, Hibernian - St Mirren del 30 de diciembre cuesta 10 £. El 26 de diciembre hay muy pocos trenes.",
     checked: "Comprobado en webs oficiales el",
     general: "En venta general",
     generalLead: "Sin ser socio. Que esté a la venta no significa que queden entradas: míralo antes de reservar viaje.",
