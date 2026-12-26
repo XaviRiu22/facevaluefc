@@ -155,8 +155,8 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
       "group": "members",
       "cost": {
-        "en": "£45 a season, £35 until 24 December",
-        "es": "45 £ por temporada, 35 £ hasta el 24 de diciembre"
+        "en": "£45 a season",
+        "es": "45 £ por temporada"
       },
       "rule": {
         "en": "Members only. Category B games need no loyalty points, so a new member can buy.",

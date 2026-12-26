@@ -150,8 +150,8 @@
       "status": "sold_out",
       "price": null,
       "note": {
-        "en": "Ticket Exchange purchases close at 5:30pm on 25 December.",
-        "es": "Las compras en el Ticket Exchange cierran a las 17:30 del 25 de diciembre."
+        "en": "Ticket Exchange closed at 5:30pm on 25 December.",
+        "es": "El Ticket Exchange cerró a las 17:30 del 25 de diciembre."
       },
       "buy_url": "https://www.wearehullcity.co.uk/news/2026/november/17/sold-out-liverpool-h/",
       "source_url": "https://www.wearehullcity.co.uk/news/2026/november/17/sold-out-liverpool-h/"
