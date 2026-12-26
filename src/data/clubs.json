@@ -1734,7 +1734,7 @@
       "last_verified": "2026-12-22",
       "face_value_range": {
         "normal_match": "€7–€150",
-        "big_match": "€90–€399",
+        "big_match": "€59–€399",
         "european_match": "€50–€210"
       },
       "p1_travel_page": "organizer",

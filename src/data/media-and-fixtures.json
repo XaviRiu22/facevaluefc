@@ -524,7 +524,8 @@
       "city": "London",
       "stadium": "Tottenham Hotspur Stadium",
       "match_tier": "normal_league",
-      "face_value": "£49–£96"
+      "face_value": "£49–£96",
+      "members_only": true
     },
     {
       "id": "espn-401879188",
@@ -657,7 +658,7 @@
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
       "match_tier": "normal_league",
-      "face_value": "€7–€159"
+      "face_value": "€7–€150"
     },
     {
       "id": "espn-401878286",
@@ -912,7 +913,7 @@
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
       "match_tier": "big_derby",
-      "face_value": "€90–€399"
+      "face_value": "€59–€399"
     },
     {
       "id": "espn-401882738",
