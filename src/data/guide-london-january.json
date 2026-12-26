@@ -1,6 +1,6 @@
 {
   "slug": "football-in-london-january",
-  "checked": "2026-12-22",
+  "checked": "2026-12-25",
   "matches": [
     {
       "date_iso": "2027-01-01T12:30:00Z",
@@ -52,6 +52,23 @@
       },
       "buy_url": "https://www.bromleyfc.co.uk/ticket-information",
       "source_url": "https://www.bromleyfc.co.uk/ticket-information"
+    },
+    {
+      "date_iso": "2027-01-06T19:30:00Z",
+      "home": "Fulham",
+      "home_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "away": "Tottenham Hotspur",
+      "away_crest": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "venue": "Craven Cottage",
+      "competition": "Premier League",
+      "status": "general",
+      "price": null,
+      "note": {
+        "en": "General sale opened on 15 December.",
+        "es": "Venta general abierta desde el 15 de diciembre."
+      },
+      "buy_url": "https://www.eticketing.co.uk/fulhamfc/EDP/Event/Index/1164",
+      "source_url": "https://www.fulhamfc.com/news/2026/december/22/ticket-update-spurs"
     },
     {
       "date_iso": "2027-01-10T14:30:00Z",
@@ -389,8 +406,8 @@
         "es": "¿Puedo ver al Arsenal, Chelsea o Tottenham sin ser socio?"
       },
       "answer": {
-        "en": "Not with a standard Premier League ticket: all three sell those to members. Official hospitality is the legal route without a membership, and it costs more.",
-        "es": "Con una entrada normal de Premier, no: los tres las venden a socios. La hospitalidad oficial es la vía legal sin membresía, y cuesta más."
+        "en": "Not at their home games with a standard Premier League ticket: all three sell those to members. You can see Tottenham away at Fulham on 6 January, which is on general sale. Official hospitality is the legal route without a membership, and it costs more.",
+        "es": "En sus partidos de Premier en casa con entrada normal, no: los tres las venden a socios. Al Tottenham puedes verlo en el campo del Fulham el 6 de enero, que está en venta general. La hospitalidad oficial es la vía legal sin membresía, y cuesta más."
       }
     },
     {
@@ -405,7 +422,6 @@
     }
   ],
   "not_checked": [
-    "Fulham",
     "Leyton Orient",
     "Barnet"
   ]
