@@ -55,7 +55,14 @@ const londonFaq = london.faq.map((item) => `**${item.question.en}** ${item.answe
 
 const boxing = JSON.parse(readFileSync(join(root, "src/data/guide-boxing-day.json"), "utf8"));
 const boxingStatus = { general: "General sale", restricted: "Members or past buyers only", sold_out: "Sold out" };
+const ukDay = (date) => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London" }).format(date);
+const isPlayed = (match) => ukDay(new Date(match.date_iso)) < ukDay(new Date());
+const boxingPlayed = boxing.matches
+  .filter(isPlayed)
+  .map((match) => `- ${match.date_iso.slice(0, 10)}: ${match.home} v ${match.away} (${match.competition}, ${match.venue}).`)
+  .join("\n");
 const boxingMatches = boxing.matches
+  .filter((match) => !isPlayed(match))
   .map(
     (match) =>
       `- ${match.date_iso.slice(0, 10)}: ${match.home} v ${match.away} (${match.competition}, ${match.venue}). ${boxingStatus[match.status]}${
@@ -111,7 +118,7 @@ https://facevaluefc.com/guides/${boxing.slug}/ (checked on official sites on ${b
 ${boxingFaq}
 
 ${boxingMatches}
-
+${boxingPlayed ? `\nAlready played:\n\n${boxingPlayed}\n` : ""}
 Unofficial resale: ${boxing.resale.text.en} Sources: ${boxing.resale.sources.map((source) => source.url).join(" , ")}
 
 ## Guide: football in London in January 2027 without a membership
