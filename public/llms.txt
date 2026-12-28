@@ -68,9 +68,6 @@ https://facevaluefc.com/guides/boxing-day-football-tickets/ (checked on official
 
 **What is the cheapest ticket that week?** Of the prices we confirmed, Hibernian v St Mirren on 30 December: every general admission ticket at Easter Road is £10.
 
-- 2026-12-27: Heart of Midlothian v Hibernian (Scottish Premiership, Tynecastle Park). Members or past buyers only. Ticket Exchange only, with Roseburn Stand season-ticket holders first. The club will announce a general sale only if seats remain. Source: https://www.heartsfc.co.uk/pages/matchday-information
-- 2026-12-27: Coventry City v Chelsea (Premier League, Coventry Building Society Arena). Sold out. Ticket Exchange open until kick-off, only for people who have bought a Coventry ticket since 2016/17. Source: https://www.ccfc.co.uk/news/2026/november/23/ticket-exchange-open-for-chelsea-h
-- 2026-12-27: Crystal Palace v Arsenal (Premier League, Selhurst Park). Sold out. Adult membership £25. Official resale open to all members since 18 December. Source: https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/
 - 2026-12-29: Tottenham Hotspur v Brighton & Hove Albion (Premier League, Tottenham Hotspur Stadium). Members or past buyers only. Adult membership £45. Members only. Members can also buy up to four seats on the club's Ticket Exchange. Source: https://www.tottenhamhotspur.com/tickets/mens-home-tickets/
 - 2026-12-29: Hull City v Leeds United (Premier League, MKM Stadium). Sold out. The club lists it as sold out. Source: https://www.wearehullcity.co.uk/matches
 - 2026-12-29: Everton v Manchester City (Premier League, Hill Dickinson Stadium). Members or past buyers only. Adult membership £35. Members only: ballot on 7 December, then any seats left from 11 December. Source: https://www.evertonfc.com/tickets/on-sale-dates
@@ -93,6 +90,9 @@ Already played:
 - 2026-12-26: Celtic v Motherwell (Scottish Premiership, Celtic Park).
 - 2026-12-26: Hull City v Liverpool (Premier League, MKM Stadium).
 - 2026-12-26: Newcastle United v Manchester City (Premier League, St James' Park).
+- 2026-12-27: Heart of Midlothian v Hibernian (Scottish Premiership, Tynecastle Park).
+- 2026-12-27: Coventry City v Chelsea (Premier League, Coventry Building Society Arena).
+- 2026-12-27: Crystal Palace v Arsenal (Premier League, Selhurst Park).
 
 Unofficial resale: The Premier League warns that a ticket from an unofficial seller may be fake, duplicated or cancelled, and that you could be refused entry. In England and Wales it is an offence to sell a ticket for these matches without the organiser's permission. Use the club site or its official exchange. Sources: https://www.premierleague.com/en/news/4790445/stb , https://www.legislation.gov.uk/ukpga/1994/33/section/166
 
@@ -348,7 +348,7 @@ https://facevaluefc.com/guides/football-in-london-january/ (checked on official 
 - Official ticket portal: https://www.inter.it/en/tickets
 - General-sale window: Usually opens 2–4 weeks before kickoff on inter.it/en/tickets after season-ticket and Siamo Noi phases.
 - Membership: not mandatory; €15/6 years (Siamo Noi Card, optional for priority)
-- EUR guide price, not confirmed on the club website: €7–€150 (normal match); €59–€399 (big match); €50–€210 (European match)
+- EUR guide price, not confirmed on the club website: €7–€150 (normal match); €59–€399 (big match); €50–€249 (European match)
 - General-sale odds for tourists (normal league match): easy
 - Official Authorised Hospitality (P1 Travel): https://www.p1travel.com/en/organizer/fc-internazionale-milano
 
@@ -358,9 +358,9 @@ https://facevaluefc.com/guides/football-in-london-january/ (checked on official 
 - Stadium: Allianz Stadium, Turin, Italy
 - League: Serie A
 - Official ticket portal: https://www.juventus.com/en/tickets/standard/first-team-men/
-- General-sale window: Typically opens 2–4 weeks before kickoff after J1897 and Black & White Member priority phases.
+- General-sale window: Recent home league games opened to general sale 4–7 weeks before kickoff, after the member phases.
 - Membership: not mandatory; from €45 (Black&White), J1897 €189.70; optional priority
-- EUR guide price, not confirmed on the club website: €45–€135 (normal match); €50–€285 (big match)
+- EUR guide price, not confirmed on the club website: €29–€135 (normal match); €50–€285 (big match)
 - General-sale odds for tourists (normal league match): moderate
 - Official Authorised Hospitality (P1 Travel): https://www.p1travel.com/en/organizer/juventus
 

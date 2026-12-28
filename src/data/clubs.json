@@ -1735,7 +1735,7 @@
       "face_value_range": {
         "normal_match": "€7–€150",
         "big_match": "€59–€399",
-        "european_match": "€50–€210"
+        "european_match": "€50–€249"
       },
       "p1_travel_page": "organizer",
       "p1_travel_url": "https://www.p1travel.com/en/organizer/fc-internazionale-milano",
@@ -1764,8 +1764,8 @@
         }
       },
       "general_sale_window": {
-        "en": "Typically opens 2–4 weeks before kickoff after J1897 and Black & White Member priority phases.",
-        "es": "Suele abrir 2–4 semanas antes del partido tras las fases prioritarias de socios J1897 y Black & White."
+        "en": "Recent home league games opened to general sale 4–7 weeks before kickoff, after the member phases.",
+        "es": "Los últimos partidos de liga en casa abrieron la venta general 4–7 semanas antes, tras las fases de socios."
       },
       "id_check_strictness": {
         "level": "strict",
@@ -1829,7 +1829,7 @@
       "p1_travel_partner": true,
       "last_verified": "2026-12-22",
       "face_value_range": {
-        "normal_match": "€45–€135",
+        "normal_match": "€29–€135",
         "big_match": "€50–€285"
       },
       "p1_travel_page": "organizer",
