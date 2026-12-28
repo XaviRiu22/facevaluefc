@@ -524,7 +524,8 @@
       "city": "London",
       "stadium": "Tottenham Hotspur Stadium",
       "match_tier": "normal_league",
-      "face_value": "£49–£96"
+      "face_value": "£49–£96",
+      "members_only": true
     },
     {
       "id": "espn-401879188",
@@ -657,7 +658,7 @@
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
       "match_tier": "normal_league",
-      "face_value": "€7–€159"
+      "face_value": "€7–€150"
     },
     {
       "id": "espn-401878286",
@@ -725,7 +726,7 @@
       "city": "Seville",
       "stadium": "Estadio de La Cartuja (temporary home during Benito Villamarín rebuild)",
       "match_tier": "normal_league",
-      "face_value": "€26–€52"
+      "face_value": "€42"
     },
     {
       "id": "espn-401879177",
@@ -912,7 +913,7 @@
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
       "match_tier": "big_derby",
-      "face_value": "€90–€399"
+      "face_value": "€59–€399"
     },
     {
       "id": "espn-401882738",
@@ -1110,7 +1111,8 @@
       "date_iso": "2027-01-17T19:45:00Z",
       "city": "Turin",
       "stadium": "Allianz Stadium",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "€29–€120"
     },
     {
       "id": "espn-401882736",
@@ -1179,7 +1181,7 @@
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
       "match_tier": "ucl_knockout",
-      "face_value": "€50–€210"
+      "face_value": "€50–€249"
     },
     {
       "id": "espn-401915280",
@@ -1285,7 +1287,7 @@
       "city": "Milan",
       "stadium": "Stadio Giuseppe Meazza (San Siro)",
       "match_tier": "normal_league",
-      "face_value": "€10–€135"
+      "face_value": "€10–€70"
     },
     {
       "id": "espn-401878720",
@@ -1311,7 +1313,8 @@
       "date_iso": "2027-01-23T19:45:00Z",
       "city": "Rome",
       "stadium": "Stadio Olimpico",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "€33–€110"
     },
     {
       "id": "espn-401876344",
@@ -1350,7 +1353,8 @@
       "date_iso": "2027-01-24T19:45:00Z",
       "city": "Turin",
       "stadium": "Allianz Stadium",
-      "match_tier": "normal_league"
+      "match_tier": "normal_league",
+      "face_value": "€29–€135"
     },
     {
       "id": "espn-401882725",
@@ -1458,7 +1462,8 @@
       "date_iso": "2027-01-27T20:00:00Z",
       "city": "Rome",
       "stadium": "Stadio Olimpico",
-      "match_tier": "ucl_knockout"
+      "match_tier": "ucl_knockout",
+      "face_value": "€50–€175"
     },
     {
       "id": "espn-401915347",

@@ -93,7 +93,7 @@ const saleDropShort: Record<string, { en: string; es: string }> = {
   "aston-villa": { en: "3–4 weeks, members", es: "3–4 sem., socios" },
   "ac-milan": { en: "6–7 weeks before", es: "6–7 sem. antes" },
   "inter-milan": { en: "2–4 weeks before", es: "2–4 sem. antes" },
-  juventus: { en: "2–4 weeks before", es: "2–4 sem. antes" },
+  juventus: { en: "4–7 weeks before", es: "4–7 sem. antes" },
   "as-roma": { en: "3–6 weeks before", es: "3–6 sem. antes" },
   napoli: { en: "Shortly before, cards first", es: "Poco antes; tarjeta primero" },
   "bayern-munich": { en: "Ballot months ahead", es: "Sorteo meses antes" },
