@@ -4,7 +4,7 @@ import Link from "@/components/LocaleLink";
 import { PhotoCredit } from "@/components/PhotoCredit";
 import { SafeImage } from "@/components/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
-import { boxingDayGuide, type BoxingDayMatch, type BoxingDayStatus } from "@/lib/boxingDayGuide";
+import { boxingDayGuide, isPlayed, playedDates, type BoxingDayMatch, type BoxingDayStatus } from "@/lib/boxingDayGuide";
 import { fixtureAdrefDate, hasP1TravelEvent, p1TravelFixtureLink } from "@/config/affiliates";
 import { formatPriceRange, formatVerifiedDate, getClub } from "@/lib/clubs";
 import { fixtures, formatFixtureDay, formatFixtureTime, getClubMedia } from "@/lib/media";
@@ -17,7 +17,7 @@ const text = {
     title: "Boxing Day & Festive UK Football Tickets (26–30 Dec 2026):",
     titleSub: "Official Face Value Guide",
     answer:
-      "Most Premier League games are members only or sold out. On 25 December, two Boxing Day games were on general sale: West Ham v Norwich (£30–£50) and Ipswich v Brentford (£43). In Edinburgh, Hibernian v St Mirren on 30 December costs £10. Very few trains run on 26 December.",
+      "Most Premier League games are members only or sold out. In Edinburgh, Hibernian v St Mirren on 30 December costs £10. The 26 December games have been played.",
     checked: "Checked on official sites on",
     general: "On general sale",
     generalLead: "No membership needed. Being on sale does not mean seats are left, so check before you book travel.",
@@ -25,6 +25,8 @@ const text = {
     restrictedLead: "You need a membership or an earlier purchase from the club.",
     sold_out: "Sold out",
     sold_outLead: "The club has no tickets left. Some clubs resell season-ticket holders' seats on an official exchange.",
+    played: "Already played",
+    playedOn: "Played on",
     empty: "All the matches in this section have been played.",
     seePrice: "Price on club site",
     adult: "adult",
@@ -50,7 +52,7 @@ const text = {
     title: "Entradas de fútbol para Boxing Day y Navidad en Reino Unido (26–30 dic 2026):",
     titleSub: "guía de precios oficiales",
     answer:
-      "Casi toda la Premier es solo para socios o está agotada. El 25 de diciembre había dos partidos del Boxing Day en venta general: West Ham - Norwich (30–50 £) e Ipswich - Brentford (43 £). En Edimburgo, Hibernian - St Mirren del 30 de diciembre cuesta 10 £. El 26 de diciembre hay muy pocos trenes.",
+      "Casi toda la Premier es solo para socios o está agotada. En Edimburgo, Hibernian - St Mirren del 30 de diciembre cuesta 10 £. Los partidos del 26 de diciembre ya se han jugado.",
     checked: "Comprobado en webs oficiales el",
     general: "En venta general",
     generalLead: "Sin ser socio. Que esté a la venta no significa que queden entradas: míralo antes de reservar viaje.",
@@ -58,6 +60,8 @@ const text = {
     restrictedLead: "Necesitas ser socio o haber comprado antes en el club.",
     sold_out: "Agotados",
     sold_outLead: "Al club no le quedan entradas. Algunos clubes revenden asientos de abonados en su reventa oficial.",
+    played: "Ya jugados",
+    playedOn: "Jugado el",
     empty: "Todos los partidos de esta sección ya se han jugado.",
     seePrice: "Precio en la web del club",
     adult: "adulto",
@@ -187,12 +191,31 @@ function MatchRow({ match, locale }: { match: BoxingDayMatch; locale: Locale }) 
   );
 }
 
+/** Compact row for a finished match: no price and no ticket button. */
+function PlayedRow({ match, locale }: { match: BoxingDayMatch; locale: Locale }) {
+  return (
+    <li>
+      <h3>
+        <SafeImage src={match.home_crest} alt="" kind="crest" className="crest-md" width={28} height={28} />
+        <SafeImage src={match.away_crest} alt="" kind="crest" className="crest-md" width={28} height={28} />
+        <span>
+          {match.home} {locale === "es" ? "-" : "v"} {match.away}
+        </span>
+      </h3>
+      <p>
+        {text[locale].playedOn} <time dateTime={match.date_iso}>{playedDates([match], locale)}</time>
+      </p>
+    </li>
+  );
+}
+
 export function BoxingDayGuidePage() {
   const { locale } = useLanguage();
   const c = text[locale];
   const nowMs = useUpcomingNow();
   const heroPhoto = getClubMedia("west-ham");
   const upcoming = boxingDayGuide.matches.filter((match) => Date.parse(match.date_iso) > nowMs);
+  const played = boxingDayGuide.matches.filter((match) => isPlayed(match, nowMs));
 
   const planB = upcoming.find((match) => match.home === "Hibernian" && match.status === "general");
 
@@ -253,6 +276,21 @@ export function BoxingDayGuidePage() {
         <p className="fine-print">
           {c.missing} {boxingDayGuide.not_checked.join(", ")}.
         </p>
+
+        {played.length > 0 ? (
+          <details className="guide-method boxing-played">
+            <summary>
+              <h2>
+                {c.played} ({playedDates(played, locale)})
+              </h2>
+            </summary>
+            <ul>
+              {played.map((match) => (
+                <PlayedRow key={`${match.home}-${match.date_iso}`} match={match} locale={locale} />
+              ))}
+            </ul>
+          </details>
+        ) : null}
 
         <section aria-labelledby="boxing-travel">
           <h2 id="boxing-travel">{c.travel}</h2>

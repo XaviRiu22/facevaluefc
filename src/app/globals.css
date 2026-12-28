@@ -1240,6 +1240,12 @@ img { max-width: 100%; display: block; }
 .boxing-plan-b p { margin: 6px 0 0; color: #cbd5e1; }
 .boxing-plan-b .boxing-plan-b-price { margin: 0; color: var(--lime); font-size: clamp(3rem, 9vw, 5rem); font-weight: 900; font-stretch: 125%; line-height: 1; }
 .boxing-plan-b .boxing-plan-b-label { margin: 0 0 4px; color: #fff; font-weight: 700; }
+.boxing-played summary h2 { display: inline; font-size: 1.2rem; }
+.boxing-played ul { list-style: none; margin: 14px 0 0; padding: 0; border-top: 1px solid rgba(255, 255, 255, 0.14); }
+.boxing-played li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px; padding: 10px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.14); }
+.boxing-played h3 { display: flex; align-items: center; gap: 6px; margin: 0; font-size: 0.95rem; font-stretch: 100%; font-weight: 600; letter-spacing: 0; }
+.boxing-played .crest-md { width: 28px; height: 28px; padding: 3px; border-radius: 999px; background: #fff; flex: 0 0 auto; }
+.boxing-played p { margin: 0; color: #94a3b8; font-size: 0.86rem; line-height: 28px; }
 .boxing-resale-text { max-width: 68ch; margin: 8px 0; color: #cbd5e1; }
 
 @media (max-width: 859px) {
